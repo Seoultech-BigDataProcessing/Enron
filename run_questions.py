@@ -5,6 +5,7 @@
   python run_questions.py --only Q03 Q05 --level 0         # 일부만, 싼 설정(0층)으로
   python run_questions.py                                  # 질문 문서의 모든 문항, 2층 (문항 수와 예상 비용은 --dry-run으로 확인)
   python run_questions.py --out results/20261124-1530_L2   # 중단된 실행을 이어서 (끝난 문항은 건너뛴다)
+  python run_questions.py --pruning --only Q07             # 가지치기와 조기 멈춤을 넣은 방식으로 (pruning_search.py)
 
 결과는 results/<시각>_L<층>/ 에 남는다.
   answers.md        사람이 읽는 기록: 질문, 응답, 인용한 보고서
@@ -362,6 +363,10 @@ def count_reports(tables: dict, level: int) -> int:
 async def run_all(args, config, tables, todo, common, out_dir: Path, settings: dict, finalize_cb) -> None:
     import graphrag.api as api
 
+    if args.pruning:
+        import pruning_search
+        index = pruning_search.load_index(tables, args.level)
+
     consecutive_errors = 0
     for n, q in enumerate(todo, 1):
         prompt = build_prompt(q, common, args.plain)
@@ -370,18 +375,23 @@ async def run_all(args, config, tables, todo, common, out_dir: Path, settings: d
         started = datetime.now().astimezone().isoformat(timespec="seconds")
         t0 = time.perf_counter()
         try:
-            response, context = await api.global_search(
-                config=config,
-                entities=tables["entities"],
-                communities=tables["communities"],
-                community_reports=tables["community_reports"],
-                community_level=args.level,
-                dynamic_community_selection=args.dynamic,
-                response_type=args.response_type,
-                query=prompt,
-                callbacks=[collector],
-                verbose=False,
-            )
+            if args.pruning:
+                response, pruning = await pruning_search.search(config, tables, args.level, args.response_type, prompt,
+                                                                q["question"], index, [collector])
+                context = {"reports": {"id": [i for c in collector.chunks for i in batch_report_ids(c)]}}
+            else:
+                response, context = await api.global_search(
+                    config=config,
+                    entities=tables["entities"],
+                    communities=tables["communities"],
+                    community_reports=tables["community_reports"],
+                    community_level=args.level,
+                    dynamic_community_selection=args.dynamic,
+                    response_type=args.response_type,
+                    query=prompt,
+                    callbacks=[collector],
+                    verbose=False,
+                )
         except Exception as e:  # noqa: BLE001 - 한 문항의 실패가 전체를 막지 않게 한다
             consecutive_errors += 1
             err = {"id": q["id"], "error": f"{type(e).__name__}: {e}", "traceback": traceback.format_exc(), "prompt": prompt}
@@ -394,6 +404,8 @@ async def run_all(args, config, tables, todo, common, out_dir: Path, settings: d
         consecutive_errors = 0
 
         rec = build_record(q, prompt, response, context, collector, time.perf_counter() - t0, started, settings, args.usd_per_mtok)
+        if args.pruning:
+            rec["pruning"] = pruning
         write_json(out_dir / "records" / f"{q['id']}.json", rec)
         (out_dir / "records" / f"{q['id']}.error.json").unlink(missing_ok=True)
         finalize_cb()
@@ -415,6 +427,8 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--response-type", default="Multiple Paragraphs", help="graphrag query의 --response-type과 같다")
     ap.add_argument("--only", nargs="+", metavar="Q", help="일부만 실행. 예: Q03 Q05 또는 Q01-Q10")
     ap.add_argument("--plain", action="store_true", help="지시문 없이 질문만 보낸다")
+    ap.add_argument("--pruning", action="store_true",
+                    help="가지치기와 조기 멈춤을 넣은 방식으로 실행한다 (pruning_search.py). --data, --dynamic과 함께 쓸 수 없다")
     ap.add_argument("--out", help="결과 폴더. 기본은 results/<시각>_L<층>. 기존 폴더를 주면 이어서 실행한다")
     ap.add_argument("--force", action="store_true", help="이미 끝난 문항도 다시 돌린다 (돈이 든다)")
     ap.add_argument("--dry-run", action="store_true", help="API를 부르지 않고 계획만 출력한다")
@@ -435,7 +449,10 @@ def main() -> None:
     # load_config가 작업 폴더를 바꾸므로, 상대 경로는 그 전에 모두 절대 경로로 바꿔 둔다.
     root = Path(args.root).resolve()
     data = Path(args.data).resolve() if args.data else None
-    out_dir = Path(args.out).resolve() if args.out else HERE / "results" / f"{datetime.now():%Y%m%d-%H%M%S}_L{args.level}"
+    out_dir = (Path(args.out).resolve() if args.out else
+               HERE / "results" / f"{datetime.now():%Y%m%d-%H%M%S}_L{args.level}{'_pruning' if args.pruning else ''}")
+    if args.pruning and (data or args.dynamic):
+        sys.exit("--pruning은 --data, --dynamic과 함께 쓸 수 없다.")
     questions_path = Path(args.questions).resolve()
 
     common, questions = parse_questions(questions_path)
@@ -455,6 +472,9 @@ def main() -> None:
         "community_level": args.level, "dynamic": args.dynamic, "response_type": args.response_type, "plain": args.plain,
         "data_dir": str(data) if data else None, "model": mi["model"], "call_args": mi["call_args"],
     }
+    if args.pruning:
+        import pruning_search
+        settings["pruning"] = pruning_search.SETTINGS
     rep_index = {int(r.community): (int(r.level), str(r.title)) for r in tables["community_reports"].itertuples()}
 
     n_reports = None if args.dynamic else count_reports(tables, args.level)
@@ -465,8 +485,8 @@ def main() -> None:
     run_path = out_dir / "run.json"
     prev_run = json.loads(run_path.read_text(encoding="utf-8")) if run_path.exists() else None
     if prev_run and not args.force:
-        keys = ("community_level", "dynamic", "response_type", "plain", "data_dir")
-        diff = [k for k in keys if prev_run["settings"].get(k) != settings[k]]
+        keys = ("community_level", "dynamic", "response_type", "plain", "data_dir", "pruning")
+        diff = [k for k in keys if prev_run["settings"].get(k) != settings.get(k)]
         if diff:
             sys.exit(f"이 폴더의 이전 실행과 설정이 다르다 ({', '.join(diff)}). 새 --out 폴더를 쓰거나, 다시 돌릴 거면 --force.")
 

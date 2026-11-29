@@ -10,8 +10,8 @@ LLM도 임베딩 API도 부르지 않는다. 질문 임베딩은 results/pruning
 계산 방법
   순서 규칙     보고서마다 질문과의 유사도를 세 가지로 잰다. R: 보고서 본문의 임베딩, T: 그 커뮤니티에 속한 메일 조각
                 가운데 가장 높은 것, E: 그 커뮤니티에 속한 엔티티 설명 가운데 가장 높은 것. 세 순위를
-                1 / (60 + 순위)로 바꿔 더하고(RRF), 값이 큰 보고서부터 읽는다. 임베딩은 그래프를 만들 때
-                enron/output/lancedb에 저장된 것을 쓴다.
+                1 / (60 + 순위)로 바꿔 더하고(RRF), 값이 큰 보고서부터 읽는다. 유사도가 같은 보고서는 같은 순위를
+                받는다. 임베딩은 그래프를 만들 때 enron/output/lancedb에 저장된 것을 쓴다.
   묶음          graphrag와 같은 방식으로 만든다. 보고서를 순서대로 넣다가 12,000토큰을 넘으면 새 묶음을 시작한다.
   문장이 모이는 때  핵심 문장이 인용한 보고서([Data: Reports (...)])를 모두 읽었을 때 그 문장이 나온다고 가정한다.
                 인용이 없거나 "+more"로 잘린 문장은 작업 전에 그 문장이 나온 묶음의 보고서를 모두 읽어야 나온다고 본다.
@@ -107,10 +107,14 @@ class Graph:
         }
         total = np.zeros(len(self.coms))
         for p in parts:
-            rank = np.empty(len(self.coms), dtype=int)
-            rank[np.argsort(-sims[p](), kind="stable")] = np.arange(1, len(self.coms) + 1)
-            total += 1.0 / (k + rank)
+            # 유사도가 같은 보고서는 같은 순위(그 가운데 가장 앞 순위)를 받는다. 저장된 순서에 따라 순위가 달라지지 않게 한다
+            _, group, size = np.unique(-sims[p](), return_inverse=True, return_counts=True)
+            total += 1.0 / (k + (np.cumsum(size) - size + 1)[group])
         return total
+
+    def order(self, q: np.ndarray, parts: str = "RTE", k: int = RRF_K) -> np.ndarray:
+        """읽는 순서대로 보고서의 위치를 돌려준다. 값이 같으면 번호가 작은 보고서가 먼저다."""
+        return np.lexsort((self.coms, -self.scores(q, parts, k)))
 
     def pack(self, order) -> np.ndarray:
         """order 순서로 묶음을 만들고, 보고서마다 몇 번째 묶음에 들어가는지 돌려준다 (1부터)."""
@@ -211,14 +215,14 @@ def print_orders(questions: list[dict], g: Graph, emb: dict) -> None:
     orders = [
         ("지금 순서", lambda q: current),
         ("위층 먼저 (0층, 1층, 2층 순서)", lambda q: np.argsort(g.level, kind="stable")),
-        ("보고서 임베딩 (한국어 질문)", lambda q: np.argsort(-g.scores(emb["ko"][q["id"]], "R"), kind="stable")),
-        ("세 임베딩 (한국어 질문)", lambda q: np.argsort(-g.scores(emb["ko"][q["id"]]), kind="stable")),
-        ("보고서 임베딩 (영어 질문)", lambda q: np.argsort(-g.scores(emb["en"][q["id"]], "R"), kind="stable")),
-        ("메일 조각 임베딩 (영어 질문)", lambda q: np.argsort(-g.scores(emb["en"][q["id"]], "T"), kind="stable")),
-        ("엔티티 임베딩 (영어 질문)", lambda q: np.argsort(-g.scores(emb["en"][q["id"]], "E"), kind="stable")),
-        ("세 임베딩 (영어 질문) ← 고른 규칙", lambda q: np.argsort(-g.scores(emb["en"][q["id"]]), kind="stable")),
-        ("세 임베딩 (영어 질문), RRF 상수 10", lambda q: np.argsort(-g.scores(emb["en"][q["id"]], k=10), kind="stable")),
-        ("세 임베딩 (영어 질문), RRF 상수 100", lambda q: np.argsort(-g.scores(emb["en"][q["id"]], k=100), kind="stable")),
+        ("보고서 임베딩 (한국어 질문)", lambda q: g.order(emb["ko"][q["id"]], "R")),
+        ("세 임베딩 (한국어 질문)", lambda q: g.order(emb["ko"][q["id"]])),
+        ("보고서 임베딩 (영어 질문)", lambda q: g.order(emb["en"][q["id"]], "R")),
+        ("메일 조각 임베딩 (영어 질문)", lambda q: g.order(emb["en"][q["id"]], "T")),
+        ("엔티티 임베딩 (영어 질문)", lambda q: g.order(emb["en"][q["id"]], "E")),
+        ("세 임베딩 (영어 질문) ← 고른 규칙", lambda q: g.order(emb["en"][q["id"]])),
+        ("세 임베딩 (영어 질문), RRF 상수 10", lambda q: g.order(emb["en"][q["id"]], k=10)),
+        ("세 임베딩 (영어 질문), RRF 상수 100", lambda q: g.order(emb["en"][q["id"]], k=100)),
     ]
     need = lambda q: np.bincount(np.concatenate([s["cites"] for s in q["sents"][:q["n_reduce"]]]), minlength=len(g.coms))
     orders.append(("가장 좋은 순서 (결과를 알아야 만들 수 있는 한도)", lambda q: np.argsort(-need(q), kind="stable")))
@@ -300,7 +304,7 @@ def main() -> None:
     print("표 1. 순서 규칙별로 작업 전 reduce 입력의 90%, 100%가 모일 때까지의 map 호출 수 (답이 나온 41문항)\n")
     print_orders(questions, g, emb)
 
-    runs = {q["id"]: read_in_order(q, g.pack(np.argsort(-g.scores(emb["en"][q["id"]]), kind="stable"))) for q in questions}
+    runs = {q["id"]: read_in_order(q, g.pack(g.order(emb["en"][q["id"]]))) for q in questions}
     print("\n표 2. 고른 순서에 멈춤 규칙을 적용했을 때 (45문항)\n")
     print_settings(questions, runs, (args.wave, args.window, args.gain))
 
