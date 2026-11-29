@@ -1,0 +1,1187 @@
+{
+  "id": "Q23",
+  "topic": "PG&E 파산 절차와 사업 분리",
+  "section": "추세",
+  "question": "4월 PG&E의 Chapter 11 신청 직후 법원이 영업 지속을 위해 허용한 조치는 무엇이었나? 9월 제출된 재편안에서는 배전·가스 배급과 발전·전력 송전·가스 수송을 어떻게 배분했고, 캘리포니아 당국은 왜 반대했나?",
+  "prompt": "[답변 지침]\n제공된 커뮤니티 보고서에서 확인할 수 있는 내용으로 답하라. 별도 연도가 없는 날짜는 2001년으로 해석하라. 메일을 기준으로 범위를 정한 질문은 발신일을, 보도·발표·결정을 기준으로 범위를 정한 질문은 해당 사건이나 자료의 날짜를 적용하라. 기간의 양 끝을 포함한다. 각 답변 항목 또는 시기별 설명에 이를 뒷받침하는 보고서 ID를 붙여라. 전망·초안·권고·보도는 그 성격을 밝히고, 나중에 정정된 명칭이나 수치는 문항이 지정한 마지막 자료까지 반영하라.\n같은 주제에 대해 시기별로 무엇이 달라졌는지 쓰고, 각 단계의 주체와 조치를 밝혀라.\n\n[질문]\n4월 PG&E의 Chapter 11 신청 직후 법원이 영업 지속을 위해 허용한 조치는 무엇이었나? 9월 제출된 재편안에서는 배전·가스 배급과 발전·전력 송전·가스 수송을 어떻게 배분했고, 캘리포니아 당국은 왜 반대했나?",
+  "settings": {
+    "community_level": 2,
+    "dynamic": false,
+    "response_type": "Multiple Paragraphs",
+    "plain": false,
+    "data_dir": null,
+    "model": "gpt-6-luna",
+    "call_args": {
+      "service_tier": "default"
+    },
+    "pruning": {
+      "wave": 25,
+      "window": 25,
+      "gain": 0.01,
+      "rrf_k": 60
+    }
+  },
+  "started_at": "2026-11-29T21:33:10+09:00",
+  "seconds": 27.8,
+  "status": "answered",
+  "response": "### 4월 Chapter 11 신청 직후\n\nPG&E는 2001년 4월 6일 Chapter 11을 신청했다. 신청 직후 파산법원에서는 영업을 계속하기 위한 임시 현금담보(interim cash collateral) 사용 문제가 다뤄졌지만, 보고서에는 법원이 이를 실제로 허가했는지는 나와 있지 않다. 따라서 허가된 구체적 조치가 무엇이었는지는 확인할 수 없다. [Data: Reports (1777, 1439, 1784)]\n\n### 9월 재편안과 캘리포니아 당국의 반대\n\nPG&E와 PG&E Corporation은 2001년 9월 20일 재편안을 공동 제출했다. 제안된 배분은 배전 사업을 캘리포니아 공공요금위원회(CPUC)의 규제를 받는 별도 유틸리티에 남기고, 발전·전력 송전·가스 수송 사업은 PG&E Corporation 또는 비규제 계열사 쪽으로 분리하는 것이었다. 이는 제출된 재편안의 구상이었으며, 자료는 최종 승인이나 시행을 확인하지 않는다. [Data: Reports (1777, 1434, 1485, 1797)]\n\n캘리포니아 당국, 특히 PUC는 자산이 비규제 계열사로 옮겨지면 주의 규제 권한과 감독이 약화될 수 있다고 우려해 반대했다. PUC 측은 자산 이전에 PUC 승인이 필요하다고 주장했고, 자산 가치 평가에도 문제를 제기했으며, 법적 이의를 제기할 가능성도 거론했다. 이는 당시의 반대와 우려를 설명하는 것이며, 법원이 재편안의 위법성을 확정했다는 뜻은 아니다. [Data: Reports (1417, 1485)]",
+  "cited": {
+    "by_kind": {
+      "Reports": [
+        1777,
+        1439,
+        1784,
+        1434,
+        1485,
+        1797,
+        1417
+      ]
+    },
+    "has_more": false
+  },
+  "context": {
+    "n_reports": 522,
+    "n_batches": 50,
+    "n_batches_failed": 0,
+    "n_batches_unparsed": 0,
+    "n_key_points": 9
+  },
+  "key_points": [
+    {
+      "analyst": 1,
+      "score": 96,
+      "answer": "9월 제출된 재편안은 배전 사업을 캘리포니아 공공요금위원회(CPUC)의 규제를 받는 별도 유틸리티에 남기고, 발전·전력 송전·가스 수송 사업은 PG&E Corp. 또는 비규제 계열사 쪽으로 분리하는 구상이었다. 이는 제안된 배분이며, 자료는 재편안이 최종 확정·시행됐다고 말하지 않는다. 캘리포니아 당국은 자산을 비규제 계열사로 옮기면 주의 규제·감독이 약화될 수 있다고 우려해 반대하거나 법적 대응을 검토했다. [Data: Reports (1777, 1434, 1485)]"
+    },
+    {
+      "analyst": 2,
+      "score": 90,
+      "answer": "캘리포니아 당국, 특히 PUC는 자산이 주 규제 밖으로 옮겨지면 규제 권한과 감독이 약화될 수 있다고 우려해 반대했습니다. PUC 측은 제안된 자산 이전에 PUC 승인이 필요하다고 주장했고, 자산 가치 평가에도 문제를 제기했으며, 재편안에 법적으로 이의를 제기할 가능성도 거론했습니다. 이는 당시의 반대와 우려를 설명하는 내용이지, 법원이 위법성을 확정했다는 뜻은 아닙니다 [Data: Reports (1417)]."
+    },
+    {
+      "analyst": 1,
+      "score": 88,
+      "answer": "4월 Chapter 11 신청 직후에는 PG&E의 영업을 계속하기 위한 임시 현금담보(interim cash collateral) 사용 문제가 파산법원에서 다뤄졌다. 다만 제공된 보고서는 법원이 그 사용을 실제로 허가했는지까지 명시하지 않으므로, 허가된 조치라고 단정할 수는 없다. [Data: Reports (1777)]"
+    },
+    {
+      "analyst": 2,
+      "score": 85,
+      "answer": "질문에서 말한 9월 제출 재편안에 관해서, 보고서는 PG&E가 발전소와 가스 인프라를 포함한 유틸리티 자산을 주 규제에서 벗어난 회사로 이전하려 했다고 설명합니다. 다만 제공된 보고서만으로는 전력·가스 배전은 규제받는 유틸리티에 남기고 발전·전력 송전·가스 수송을 이전하는 식의 세부 배분을 모두 확인할 수 없습니다. 재편안은 법원의 승인을 받아야 효력이 생기는 제안으로 설명되어 있습니다 [Data: Reports (1415, 1417)]."
+    },
+    {
+      "analyst": 3,
+      "score": 85,
+      "answer": "2001년 9월 20일 PG&E와 PG&E Corporation은 파산법원에 재편안을 공동 제출했다. 보고서는 재편안이 회사들의 구조조정과 채권자 청구 처리를 다루고, 공식 채권자위원회가 이를 지지했으며, 대부분의 담보채권자는 허용된 청구액을 현금으로 전액 받도록 했다고 설명한다. 그러나 배전·가스 배급과 발전·전력 송전·가스 수송을 어떤 방식으로 나누었는지는 제공된 내용에 없다. [Data: Reports (1797)]"
+    },
+    {
+      "analyst": 3,
+      "score": 80,
+      "answer": "재편안과 관련해 회사들은 주법을 무효화하거나 적용을 배제할 승인을 구한 것으로 보고되어 있다. 다만 캘리포니아 당국이 반대한 구체적 이유와, 질문에 언급된 사업 부문별 배분에 대한 당국의 입장은 보고서에 제시되어 있지 않으므로 확인할 수 없다. [Data: Reports (1797)]"
+    },
+    {
+      "analyst": 3,
+      "score": 75,
+      "answer": "PG&E는 2001년 4월 6일 Chapter 11을 신청했지만, 제공된 보고서는 신청 직후 법원이 영업 지속을 위해 허용한 구체적 조치를 밝히지 않는다. 별도로, 은행 대출기관이 PG&E 전력사업부에 10억 달러의 회전신용한도를 제공하고 기존 채무불이행에 대한 조치를 3월 6일까지 보류하기로 했다는 내용은 있으나, 이는 법원의 허가로 설명되어 있지 않다. [Data: Reports (1439, 1784)]"
+    },
+    {
+      "analyst": 10,
+      "score": 40,
+      "answer": "제공된 보고서는 PG&E가 파산 신청을 했고, 캘리포니아 법무장관 Bill Lockyer가 이에 대응해 납세자 보호, 에너지 대금 지급, 가능한 집행 조치에 관한 성명을 냈다고 설명합니다. 그러나 신청 직후 법원이 영업 지속을 위해 허용한 구체적인 조치는 보고서에 나오지 않아 확인할 수 없습니다 [Data: Reports (1873)]."
+    },
+    {
+      "analyst": 15,
+      "score": 20,
+      "answer": "제공된 보고서에는 The Bee가 PG&E의 재편 제안을 보도했다는 내용과, PG&E·SCE의 미회수 비용 회수 관련 소송 및 요금 인상 가능성에 관한 설명은 있습니다. 그러나 PG&E가 4월 Chapter 11을 신청한 직후 법원이 영업 지속을 위해 허용한 조치가 무엇인지는 확인되지 않습니다 [Data: Reports (1881, 1587)]."
+    }
+  ],
+  "batches": [
+    {
+      "index": 1,
+      "report_ids": [
+        5,
+        238,
+        275,
+        1787,
+        1777,
+        1788,
+        1434,
+        1485
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 11512,
+      "output_tokens": 423,
+      "seconds": 7.35,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 2,
+      "report_ids": [
+        277,
+        1415,
+        267,
+        1654,
+        1776,
+        244,
+        1790,
+        1417
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12042,
+      "output_tokens": 595,
+      "seconds": 11.15,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 3,
+      "report_ids": [
+        266,
+        4,
+        289,
+        251,
+        1632,
+        1439,
+        1785,
+        1784,
+        1797
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12509,
+      "output_tokens": 602,
+      "seconds": 6.61,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 4,
+      "report_ids": [
+        1617,
+        292,
+        269,
+        271,
+        240,
+        1616,
+        291,
+        1531
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12302,
+      "output_tokens": 245,
+      "seconds": 4.01,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 5,
+      "report_ids": [
+        0,
+        245,
+        1576,
+        1826,
+        1900,
+        1480,
+        1683,
+        1536,
+        2453
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12021,
+      "output_tokens": 321,
+      "seconds": 4.51,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 6,
+      "report_ids": [
+        1615,
+        270,
+        268,
+        1488,
+        1518,
+        1720,
+        243,
+        1721,
+        1442
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12762,
+      "output_tokens": 231,
+      "seconds": 3.8,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 7,
+      "report_ids": [
+        1,
+        276,
+        239,
+        237,
+        1719,
+        1822,
+        1811,
+        1753,
+        1420
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12169,
+      "output_tokens": 327,
+      "seconds": 3.36,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 8,
+      "report_ids": [
+        10,
+        274,
+        278,
+        1820,
+        1896,
+        1893,
+        1870,
+        1658,
+        1792
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12380,
+      "output_tokens": 346,
+      "seconds": 4.61,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 9,
+      "report_ids": [
+        1746,
+        1815,
+        1813,
+        282,
+        1892,
+        1457,
+        1698,
+        1680,
+        1807
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12773,
+      "output_tokens": 279,
+      "seconds": 4.15,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 10,
+      "report_ids": [
+        272,
+        261,
+        1487,
+        248,
+        1642,
+        1685,
+        1741,
+        1511,
+        1873
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12260,
+      "output_tokens": 332,
+      "seconds": 4.97,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 11,
+      "report_ids": [
+        263,
+        1594,
+        897,
+        385,
+        290,
+        438,
+        1763,
+        1871,
+        1418,
+        1780
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12124,
+      "output_tokens": 322,
+      "seconds": 4.34,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 12,
+      "report_ids": [
+        105,
+        980,
+        1814,
+        1798,
+        1694,
+        1513,
+        1659,
+        1668,
+        256
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11628,
+      "output_tokens": 256,
+      "seconds": 3.22,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 13,
+      "report_ids": [
+        1443,
+        1819,
+        1703,
+        1884,
+        1801,
+        1695,
+        247,
+        1830,
+        1585
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11676,
+      "output_tokens": 376,
+      "seconds": 4.59,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 14,
+      "report_ids": [
+        85,
+        13,
+        2759,
+        1773,
+        252,
+        676,
+        1400,
+        1476,
+        1852
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11902,
+      "output_tokens": 282,
+      "seconds": 3.76,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 15,
+      "report_ids": [
+        53,
+        131,
+        1127,
+        1702,
+        1808,
+        1740,
+        293,
+        1881,
+        1641,
+        1587
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12787,
+      "output_tokens": 291,
+      "seconds": 4.48,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 16,
+      "report_ids": [
+        9,
+        2406,
+        1633,
+        1745,
+        260,
+        280,
+        1845,
+        1450,
+        1885,
+        1486,
+        1436
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12574,
+      "output_tokens": 393,
+      "seconds": 4.56,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 17,
+      "report_ids": [
+        1650,
+        350,
+        1710,
+        1618,
+        1667,
+        1841,
+        1734,
+        1454,
+        1628,
+        1431,
+        1789
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12799,
+      "output_tokens": 242,
+      "seconds": 3.98,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 18,
+      "report_ids": [
+        1816,
+        253,
+        407,
+        1496,
+        1727,
+        3172,
+        1533,
+        1709,
+        1781,
+        1416
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12007,
+      "output_tokens": 240,
+      "seconds": 3.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 19,
+      "report_ids": [
+        19,
+        279,
+        246,
+        382,
+        2238,
+        1821,
+        1635,
+        1451,
+        2613
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12221,
+      "output_tokens": 237,
+      "seconds": 3.56,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 20,
+      "report_ids": [
+        80,
+        3,
+        15,
+        383,
+        1458,
+        1516,
+        1783,
+        1752,
+        1726,
+        45,
+        1427
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12826,
+      "output_tokens": 252,
+      "seconds": 4.22,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 21,
+      "report_ids": [
+        14,
+        12,
+        1503,
+        403,
+        1803,
+        1818,
+        1897,
+        1684,
+        1693
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12598,
+      "output_tokens": 268,
+      "seconds": 3.42,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 22,
+      "report_ids": [
+        59,
+        523,
+        1692,
+        1812,
+        285,
+        1669,
+        1655,
+        1574,
+        1800,
+        1700
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12868,
+      "output_tokens": 243,
+      "seconds": 4.39,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 23,
+      "report_ids": [
+        3198,
+        498,
+        1828,
+        519,
+        1614,
+        3093,
+        1869,
+        1534,
+        2401,
+        1598
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11889,
+      "output_tokens": 294,
+      "seconds": 4.22,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 24,
+      "report_ids": [
+        83,
+        84,
+        1701,
+        758,
+        2423,
+        1872,
+        695,
+        1806,
+        1369,
+        1770
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11927,
+      "output_tokens": 357,
+      "seconds": 4.55,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 25,
+      "report_ids": [
+        457,
+        1681,
+        1691,
+        401,
+        1445,
+        1539,
+        227,
+        2242,
+        1905
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11896,
+      "output_tokens": 166,
+      "seconds": 3.64,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 26,
+      "report_ids": [
+        348,
+        2195,
+        396,
+        1403,
+        1517,
+        1817,
+        1901,
+        391,
+        3790,
+        1440
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12609,
+      "output_tokens": 241,
+      "seconds": 3.29,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 27,
+      "report_ids": [
+        7,
+        90,
+        88,
+        417,
+        2660,
+        703,
+        363,
+        249,
+        969,
+        2316
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12633,
+      "output_tokens": 123,
+      "seconds": 2.83,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 28,
+      "report_ids": [
+        94,
+        2529,
+        1856,
+        1867,
+        1880,
+        242,
+        2405,
+        1537,
+        2454,
+        3795,
+        1671
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11933,
+      "output_tokens": 360,
+      "seconds": 4.95,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 29,
+      "report_ids": [
+        381,
+        941,
+        2853,
+        91,
+        1838,
+        994,
+        359,
+        1525,
+        3891
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11688,
+      "output_tokens": 252,
+      "seconds": 3.44,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 30,
+      "report_ids": [
+        456,
+        1656,
+        1639,
+        876,
+        2576,
+        1093,
+        3907,
+        1547,
+        1850,
+        2294,
+        1581,
+        79
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12102,
+      "output_tokens": 252,
+      "seconds": 4.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 31,
+      "report_ids": [
+        1732,
+        826,
+        1021,
+        1704,
+        1799,
+        461,
+        2461,
+        1474,
+        1512,
+        1666
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12193,
+      "output_tokens": 346,
+      "seconds": 5.39,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 32,
+      "report_ids": [
+        2352,
+        1464,
+        677,
+        2426,
+        529,
+        297,
+        1471,
+        1359,
+        1527,
+        1899
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11903,
+      "output_tokens": 209,
+      "seconds": 3.08,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 33,
+      "report_ids": [
+        399,
+        419,
+        2563,
+        952,
+        555,
+        1708,
+        2899,
+        3161,
+        1545,
+        1739,
+        1793,
+        296
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12868,
+      "output_tokens": 266,
+      "seconds": 3.86,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 34,
+      "report_ids": [
+        880,
+        223,
+        361,
+        2894,
+        2510,
+        1444,
+        1670,
+        1840,
+        1853,
+        1886,
+        1419
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12263,
+      "output_tokens": 220,
+      "seconds": 3.38,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 35,
+      "report_ids": [
+        81,
+        2850,
+        1837,
+        1762,
+        1863,
+        517,
+        1778,
+        2415,
+        1604,
+        1829,
+        2201,
+        1660,
+        2359,
+        1519
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12565,
+      "output_tokens": 177,
+      "seconds": 4.08,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 36,
+      "report_ids": [
+        400,
+        220,
+        116,
+        316,
+        2444,
+        1855,
+        3280,
+        281,
+        1316,
+        470,
+        2459,
+        1889,
+        1483
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12636,
+      "output_tokens": 161,
+      "seconds": 2.99,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 37,
+      "report_ids": [
+        24,
+        208,
+        2530,
+        1876,
+        1479,
+        2403,
+        1888,
+        2160,
+        1805,
+        3801,
+        1722,
+        1653,
+        1411
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11675,
+      "output_tokens": 236,
+      "seconds": 3.44,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 38,
+      "report_ids": [
+        393,
+        460,
+        518,
+        226,
+        1459,
+        1705,
+        1729,
+        3137,
+        1426,
+        71,
+        1584,
+        1335,
+        1437
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12887,
+      "output_tokens": 309,
+      "seconds": 4.02,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 39,
+      "report_ids": [
+        508,
+        2623,
+        1738,
+        3040,
+        1866,
+        1697,
+        683,
+        3831,
+        1661,
+        2579,
+        1543,
+        1402,
+        1541
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12662,
+      "output_tokens": 168,
+      "seconds": 3.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 40,
+      "report_ids": [
+        1432,
+        241,
+        445,
+        2240,
+        1528,
+        1509,
+        255,
+        1540,
+        1861,
+        1421,
+        1686,
+        1772,
+        1782
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12758,
+      "output_tokens": 295,
+      "seconds": 4.01,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 41,
+      "report_ids": [
+        743,
+        411,
+        962,
+        235,
+        1208,
+        2217,
+        1887,
+        3167,
+        2682,
+        1894
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12411,
+      "output_tokens": 211,
+      "seconds": 4.08,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 42,
+      "report_ids": [
+        830,
+        1839,
+        1619,
+        1495,
+        3173,
+        1904,
+        1714,
+        1379,
+        2810,
+        1862,
+        1643,
+        3176
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12561,
+      "output_tokens": 246,
+      "seconds": 3.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 43,
+      "report_ids": [
+        938,
+        384,
+        458,
+        911,
+        3236,
+        1606,
+        2580,
+        273,
+        2578,
+        2305,
+        50,
+        1758,
+        1428
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12468,
+      "output_tokens": 230,
+      "seconds": 2.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 44,
+      "report_ids": [
+        406,
+        416,
+        236,
+        440,
+        2410,
+        2239,
+        1571,
+        2608,
+        1554,
+        1672,
+        2757
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12481,
+      "output_tokens": 145,
+      "seconds": 3.7,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 45,
+      "report_ids": [
+        6,
+        205,
+        2624,
+        231,
+        488,
+        1435,
+        1520,
+        967,
+        2372,
+        2581,
+        2500,
+        536
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12082,
+      "output_tokens": 210,
+      "seconds": 4.6,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 46,
+      "report_ids": [
+        878,
+        395,
+        343,
+        1544,
+        390,
+        1409,
+        2625,
+        2504,
+        1364,
+        1532,
+        1473,
+        1398
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12616,
+      "output_tokens": 196,
+      "seconds": 3.06,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 47,
+      "report_ids": [
+        2895,
+        971,
+        2559,
+        674,
+        2241,
+        2172,
+        2596,
+        1596,
+        3200,
+        1875,
+        1600,
+        1490
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11892,
+      "output_tokens": 161,
+      "seconds": 3.58,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 48,
+      "report_ids": [
+        484,
+        339,
+        834,
+        531,
+        1843,
+        3134,
+        1754,
+        2540,
+        1560,
+        1463,
+        1605,
+        1441
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11984,
+      "output_tokens": 209,
+      "seconds": 3.23,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 49,
+      "report_ids": [
+        93,
+        329,
+        2449,
+        347,
+        972,
+        925,
+        2285,
+        3037,
+        2629
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11898,
+      "output_tokens": 240,
+      "seconds": 2.89,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 50,
+      "report_ids": [
+        203,
+        691,
+        520,
+        257,
+        2493,
+        3983,
+        1595,
+        2535,
+        1648,
+        1851,
+        2547
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12185,
+      "output_tokens": 177,
+      "seconds": 3.11,
+      "failed": false,
+      "unparsed": false
+    }
+  ],
+  "usage_estimate": {
+    "prompt_tokens": 614405,
+    "output_tokens": 13560,
+    "cost_usd": 0.0678,
+    "note": "map 단계 호출의 토큰 추정치. reduce 단계는 포함하지 않는다."
+  },
+  "warnings": [],
+  "pruning": {
+    "question_en": "What measures did the court allow to keep operations going immediately after PG&E’s Chapter 11 filing in April? In the reorganization plan submitted in September, how were electricity distribution and gas distribution allocated compared with power generation, electricity transmission, and gas transportation, and why did California authorities oppose it?",
+    "n_batches_total": 276,
+    "stop_reason": "no_gain",
+    "gains": [
+      659,
+      659
+    ],
+    "order_seconds": 2.0
+  }
+}

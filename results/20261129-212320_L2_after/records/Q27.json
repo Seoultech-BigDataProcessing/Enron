@@ -1,0 +1,2587 @@
+{
+  "id": "Q27",
+  "topic": "퇴직급여 검토와 인력 감축 후 지원",
+  "section": "추세",
+  "question": "11월 후반 엔론은 직원 감축에 대비해 퇴직급여와 안내 방식을 어떻게 검토했나? 12월 초 감축 뒤에는 남은 조직에서 HR 문의와 비상 연락을 어떻게 이어가려 했나?",
+  "prompt": "[답변 지침]\n제공된 커뮤니티 보고서에서 확인할 수 있는 내용으로 답하라. 별도 연도가 없는 날짜는 2001년으로 해석하라. 메일을 기준으로 범위를 정한 질문은 발신일을, 보도·발표·결정을 기준으로 범위를 정한 질문은 해당 사건이나 자료의 날짜를 적용하라. 기간의 양 끝을 포함한다. 각 답변 항목 또는 시기별 설명에 이를 뒷받침하는 보고서 ID를 붙여라. 전망·초안·권고·보도는 그 성격을 밝히고, 나중에 정정된 명칭이나 수치는 문항이 지정한 마지막 자료까지 반영하라.\n같은 주제에 대해 시기별로 무엇이 달라졌는지 쓰고, 각 단계의 주체와 조치를 밝혀라.\n\n[질문]\n11월 후반 엔론은 직원 감축에 대비해 퇴직급여와 안내 방식을 어떻게 검토했나? 12월 초 감축 뒤에는 남은 조직에서 HR 문의와 비상 연락을 어떻게 이어가려 했나?",
+  "settings": {
+    "community_level": 2,
+    "dynamic": false,
+    "response_type": "Multiple Paragraphs",
+    "plain": false,
+    "data_dir": null,
+    "model": "gpt-6-luna",
+    "call_args": {
+      "service_tier": "default"
+    },
+    "pruning": {
+      "wave": 25,
+      "window": 25,
+      "gain": 0.01,
+      "rrf_k": 60
+    }
+  },
+  "started_at": "2026-11-29T21:35:56+09:00",
+  "seconds": 42.3,
+  "status": "answered",
+  "response": "### 11월 후반: 감축 대비와 퇴직급여·직원 안내 검토\n\n11월 20일로 계획된 Dynegy 회의의 안건에는 감축·구조조정, 직원 유지, 퇴직급여가 포함됐다. David Oxley는 기존안과 수정안을 비교하고, 근속연수에 따른 기본 급여와 급여 수준에 따른 추가 지급 주수, 최저·최고 한도를 두는 절충안의 산출을 확인해 달라고 요청했다. 검토 자료에는 약 3,500만 달러와 4,500만 달러로 추산된 대안도 있었으며, NETCO 관련 직원 안내 시점은 유지 프로그램과 함께 검토됐다. 일부 참석자는 그 프로그램이 마련될 때까지 안내를 미루는 방안을 선호했다. 다만 회의가 실제 열렸는지, 어느 안이 채택됐는지, 안내가 실제 발송됐는지는 확인되지 않는다. [Data: Reports (140, 1130)]\n\n실제 감축·퇴직 기록도 있지만, 퇴직급여나 전사 안내 방식을 확정했다는 증거는 아니다. 상파울루 사무소는 11월 27일 인원 감축을 시작했고, Richard Shapiro 그룹의 직원 3명은 퇴직일을 11월 30일로 앞당겨 분리합의서에 서명하고 면담을 예정했다. 이 기록들은 감축 일정과 개별 퇴직 절차를 보여줄 뿐, 구체적인 퇴직급여 조건이나 공지 방식을 밝히지 않는다. [Data: Reports (1105, 3570)]\n\n별도의 2002년 예산 감축 계획에는 표준 퇴직급여 적용과 추가 급여 가능성 검토, 직원 안내에 대한 Sheila Walton의 조언이 기록돼 있다. 그러나 추가 급여는 최종 승인 전 미정이었고, 이 자료만으로 해당 검토를 11월 후반의 조치로 특정할 수는 없다. [Data: Reports (2032)]\n\n### 12월 초 이후: 남은 조직의 HR 문의와 비상 연락\n\n감축 이후 남은 조직에서 HR 문의를 누가 맡고 어떤 절차로 처리할지, 비상 연락망을 어떻게 유지할지에 관한 구체적인 계획이나 시행 결과는 확인되지 않는다. 관련 자료에는 최근 이틀간 감축이 있었고 운영 축소로 HR 인력 추가 감축이 예상됐다는 내용이 있지만, 그 뒤의 문의·연락 체계는 설명하지 않는다. [Data: Reports (1197, 2141)]\n\n제한적으로, 상파울루 관련 기록에서는 교육지원 신청이 사업 진행에 대한 추가 지침을 기다리며 보류됐고, 신청 절차 질문은 HR Service Connection으로 안내됐다. 하지만 이것이 12월 초 감축 뒤 모든 직원의 HR 문의 창구로 지정됐다는 근거는 아니다. [Data: Reports (98, 1105)] Randy Lord가 시설 비상 연락 목록을 수정·배포하고 수신자에게 변경 사항을 요청한 기록도 있으나, 그 조치의 시점이나 감축 후 체계와의 관련성은 확인되지 않는다. [Data: Reports (149)]",
+  "cited": {
+    "by_kind": {
+      "Reports": [
+        140,
+        1130,
+        1105,
+        3570,
+        2032,
+        1197,
+        2141,
+        98,
+        149
+      ]
+    },
+    "has_more": false
+  },
+  "context": {
+    "n_reports": 1158,
+    "n_batches": 100,
+    "n_batches_failed": 0,
+    "n_batches_unparsed": 0,
+    "n_key_points": 51
+  },
+  "key_points": [
+    {
+      "analyst": 9,
+      "score": 100,
+      "answer": "12월 초 감축 이후 남은 조직에서 HR 문의를 어떻게 처리하고 비상 연락을 어떻게 이어가려 했는지에 관한 기록은 제공된 보고서에서 확인되지 않는다. 따라서 담당 주체, 연락 수단, 실제 운영 여부도 특정할 수 없다. [Data: Reports (2141)]"
+    },
+    {
+      "analyst": 25,
+      "score": 100,
+      "answer": "제공된 보고서에서 확인되는 것은 Enron Metals가 유럽 전역 감축 프로그램의 일부로 직원 약 10%를 줄일 계획이었다는 보도뿐이다. 이 계획의 날짜가 11월 후반인지, 퇴직급여나 직원 안내 방식을 어떻게 검토했는지는 나오지 않는다. 또한 12월 초 감축이 실제로 이뤄졌는지, 이후 남은 조직에서 HR 문의와 비상 연락을 어떤 방식으로 이어가려 했는지도 확인할 수 없다. [Data: Reports (3685)]"
+    },
+    {
+      "analyst": 6,
+      "score": 92,
+      "answer": "11월 후반의 감축 준비와 관련해, 2001년 11월 27일 Enron 상파울루 사무소는 Enron의 문제를 이유로 인원 감축을 시작했다. 별도의 퇴직급여 관련 메일에서는 2002년 1월 1일 시행 예정인 퇴직급여제도 개정이 ‘복리후생 변경’에 해당해 직원에게 안내해야 하는지, 어떤 직원이 영향을 받는지를 검토하고 과거에도 안내가 필요할 수 있다고 논의했음을 기록한다. 다만 최종 판단이나 안내 방식이 확정됐다는 내용은 없다. [Data: Reports (1105, 1133)]"
+    },
+    {
+      "analyst": 7,
+      "score": 92,
+      "answer": "11월 후반의 퇴직급여 검토나 감축 대상 직원에게 안내하는 방식을 구체적으로 기록한 내용은 제공된 보고서에서 확인되지 않는다. 다만 Enron Europe에서 비용 절감과 이익 증대를 위해 최대 500명, 유럽 인력의 5~10%를 감축할 계획이었고, 별도로 감원이 진행 중이었다는 기록은 있다. 이는 계획 및 감축 상황에 대한 설명이지, 퇴직급여나 안내 절차가 검토·확정됐다는 근거는 아니다. [Data: Reports (1084)]"
+    },
+    {
+      "analyst": 1,
+      "score": 90,
+      "answer": "11월 20일로 계획된 Dynegy와의 회의 안건에는 채용 절차, 퇴직급여, 인원 감축, 구조조정 및 직원 유지가 포함됐다. Oxley는 퇴직급여 조건을 제안하고 산출액을 확인해 달라고 요청했으며, 한 대안은 약 3,500만 달러로 추산됐다. 이는 검토·계획 단계의 내용으로, 최종 채택이나 회의 결과는 확인되지 않는다. [Data: Reports (140)]"
+    },
+    {
+      "analyst": 3,
+      "score": 90,
+      "answer": "2001년 11월 20일로 계획된 Dynegy 회의에서 David Oxley는 채용 절차, 인원 감축·구조조정, 직원 유지와 퇴직급여를 논의 안건으로 올렸다. 퇴직급여는 기존안과 수정안을 비교하도록 했고, Oxley는 근속연수에 따른 기본 급여와 급여 수준에 따른 추가 주수, 최저·최고 한도를 포함한 절충안을 제안하며 계산 확인을 요청했다. 별도로 약 3,500만 달러와 4,500만 달러로 추산한 대안들도 검토 자료에 있었지만, 이는 제안·추산이며 채택이나 지급을 뜻하지 않는다. NETCO 관련 안내는 직원 유지 프로그램과의 시점을 함께 검토했고, 일부 참석자는 프로그램이 마련될 때까지 안내를 미루는 쪽을 선호한 것으로 기록되어 있다. 회의가 실제 열렸거나 최종안이 결정됐다는 내용은 확인되지 않는다. [Data: Reports (1130)]"
+    },
+    {
+      "analyst": 5,
+      "score": 90,
+      "answer": "감축에 대비한 퇴직급여 검토로는 Enron Corporate Development의 Joseph Phelan이 퇴직급여 산식을 수정해 장기근속 직원에게 유리하게 하면서 총비용은 제한하는 방안을 제안한 내용이 확인된다. 이는 제안이며, 보고서는 이를 11월 후반에 검토했다고 특정하거나 최종 채택 여부를 밝히지 않는다. [Data: Reports (1051)]"
+    },
+    {
+      "analyst": 32,
+      "score": 90,
+      "answer": "11월 후반 퇴직급여와 직원 안내 방식을 어떻게 검토했는지는 제공된 보고서만으로 확인할 수 없다. 보고서는 구조조정 계획이 확정된 뒤 직원들에게 일관된 정보를 전달하려는 계획이 있었다고 설명하지만, 검토 시점이 11월 후반이었는지, 퇴직급여 조건이나 안내 방식이 무엇이었는지는 밝히지 않는다. [Data: Reports (109)]"
+    },
+    {
+      "analyst": 59,
+      "score": 90,
+      "answer": "12월 초 감축 이후 남은 조직에서 HR 문의를 누가 어떻게 처리하고 비상 연락을 어떻게 유지하려 했는지는 제공된 보고서에서 확인할 수 없습니다. 로이터 보도 범위에 엔론의 일자리 감축이 포함됐다는 언급은 있으나, 해당 감축의 날짜나 후속 HR·비상 연락 계획은 제시되지 않습니다. [Data: Reports (2658)]"
+    },
+    {
+      "analyst": 1,
+      "score": 85,
+      "answer": "별도로, 2002년 예산을 줄이기 위한 비자발적 인원 감축 계획에서는 대상 직원에게 표준 퇴직급여를 적용할 예정이었다. 추가 급여를 제공할 가능성도 검토됐지만, 그 규모와 방식은 최종 승인 전이라 미정이었다. Sheila Walton은 감축 및 급여 내용을 직원에게 어떻게 안내할지 조언했다. 이 자료는 계획과 안내 방안 검토를 보여줄 뿐, 최종 결정이나 실제 발송을 확인해 주지는 않는다. [Data: Reports (2032)]"
+    },
+    {
+      "analyst": 7,
+      "score": 85,
+      "answer": "감축 이후인 12월 초 남은 조직에서 HR 문의를 어떻게 처리하려 했는지는 보고서에 나오지 않는다. 별도 HR 기록에는 Jo Ann Hill이 Richard Shapiro의 퇴직 합의서가 체결됐다고 알리고 퇴직일이 가까워지면 공식 면담을 준비할 계획이었다고 되어 있으나, 이는 특정인의 퇴직 절차이며 감축 후 조직의 문의 대응 방침을 보여주지는 않는다. [Data: Reports (325)]"
+    },
+    {
+      "analyst": 32,
+      "score": 85,
+      "answer": "12월 초 감축 뒤 남은 조직의 HR 문의 처리나 비상 연락을 어떻게 이어가려 했는지도 보고서에서 확인되지 않는다. 별도로, 프로그램 운영 관련 기록에는 적절한 HR 담당자를 참조해 명단·스프레드시트를 갱신하라는 요청과 특정 직원의 퇴직 처리를 요청한 사례가 있지만, 그 기록의 시점이나 감축 후 문의·비상 연락 체계와의 관련성은 제시되지 않는다. [Data: Reports (170)]"
+    },
+    {
+      "analyst": 59,
+      "score": 85,
+      "answer": "11월 후반의 퇴직급여 검토 내용이나 직원들에게 안내할 방식을 확인할 수 있는 구체적인 기록은 제공된 보고서에 없습니다. 보고서는 케네스 레이의 여러 업무 관련 소통 주제 중 퇴직급여를 언급하지만, 검토한 방안·담당자·결정 또는 안내 절차를 밝히지 않습니다. [Data: Reports (737)]"
+    },
+    {
+      "analyst": 5,
+      "score": 82,
+      "answer": "직원 안내 방식으로는 Mary Clark이 직원 대상 인트라넷 영상인 ‘Jeff’s Corner’를 주간 또는 월간으로 운영하고, 첫 영상에서 Ken과 Jeff가 Enron의 현황과 미래에 관한 직원 우려를 다루는 방안을 제안했다. 주가 하락, 재배치, 고용안정 우려도 가능한 안내 주제로 거론됐지만, 영상은 제안 단계였고 감축 공지에 실제 사용됐다는 기록은 없다. [Data: Reports (1046)]"
+    },
+    {
+      "analyst": 7,
+      "score": 78,
+      "answer": "비상 연락과 관련해서는 Randy Lord가 시설 비상 연락 목록을 수정·배포하고 수신자에게 수정 및 추가 사항을 요청한 기록이 있다. 그러나 그 기록은 감원 뒤 남은 조직의 비상 연락 체계로 시행됐다는 점이나 시기를 밝히지 않으므로, 12월 초 감축 후의 조치로 단정할 수 없다. [Data: Reports (149)]"
+    },
+    {
+      "analyst": 6,
+      "score": 76,
+      "answer": "감축 뒤에도 상파울루 규제팀은 사무소에서 업무를 계속할 예정이었다. HR 문의와 관련해서는 교육지원 신청이 Enron의 사업 진행에 관한 추가 지침을 기다리며 보류됐고, 신청 절차에 관한 질문은 HR Service Connection으로 안내된 기록이 있다. 그러나 이 자료만으로 이 연락 창구가 감축 이후 남은 모든 직원의 문의를 담당하도록 정해졌다고 단정할 수는 없다. [Data: Reports (1105, 98)]"
+    },
+    {
+      "analyst": 1,
+      "score": 75,
+      "answer": "12월 초 감축 이후의 HR 문의 처리나 비상 연락 체계에 관해서는 제공된 자료가 구체적인 담당자·연락처·절차를 밝히지 않는다. 자료에는 최근 이틀간 인원 감축이 있었고 운영 축소로 HR 인력 추가 감축이 예상됐다는 내용만 있다. 별도의 HR 인수인계 사례로 Walton의 부재 중 Frank DeJesus가 HR 대표 역할을 맡기로 했다는 기록은 있으나, 이것이 12월 초 감축 이후의 문의 대응이나 비상 연락을 위한 조치였다고 확인되지는 않는다. [Data: Reports (1197, 2032)]"
+    },
+    {
+      "analyst": 2,
+      "score": 75,
+      "answer": "11월 후반 감축 대비와 관련해, 보고서에는 Shapiro가 자신의 그룹을 20% 줄일 계획이었고 상당한 규모의 해고가 예상됐다고 기록돼 있다. 인사 관련 기록에는 퇴직 패키지, 재취업 지원(outplacement), 미지급 누적 비용, 급여·보상 조정 등이 다뤄졌지만, 이 항목들을 11월 후반에 구체적으로 검토했다거나 직원들에게 어떤 방식으로 안내하기로 했는지는 확인되지 않는다. 따라서 해당 내용은 감축 계획과 인사 업무의 범위를 보여주며, 확정된 감축 결과나 안내 절차로 단정할 수 없다. [Data: Reports (323)]"
+    },
+    {
+      "analyst": 5,
+      "score": 75,
+      "answer": "남은 조직의 HR 문의 창구로는 Cindy Olson이 이끌고 Office of the Chairman에 직접 보고하도록 계획된 Employee Relations 기능이 직원의 의견과 우려를 제기할 추가 자원으로 설명된다. 별도로 직원 준수 확인 절차에서는 문의 지원을 Integrated Solution Center Help Desk에 연결하도록 안내했지만, 이 두 내용이 12월 초 감축 이후 HR 문의를 처리하기 위해 마련된 조치라고 보고서는 명시하지 않는다. [Data: Reports (1042)]"
+    },
+    {
+      "analyst": 9,
+      "score": 75,
+      "answer": "제공된 보고서에서 퇴직급여와 관련해 확인되는 내용은 엔론의 비자발적 퇴직 정책 검토다. 조직개편·사업매각·성과 미달이 비자발적 퇴직 사유로 제시됐으며, 특히 사업매각 상황에서 기득권 주식옵션 행사 기간을 연장하면 잠재적 소송을 줄이는 데 도움이 될 수 있다는 고려가 기록돼 있다. 이는 검토된 정책 고려사항이지, 현금 퇴직급여나 11월 후반의 실제 결정으로 확인된 내용은 아니다. [Data: Reports (2141)]"
+    },
+    {
+      "analyst": 12,
+      "score": 75,
+      "answer": "11월 후반에는 리처드 샤피로 그룹의 일부 직원 퇴직을 앞당겨 2001년 11월 30일자로 처리하고, 관련 퇴직 합의서에 서명했으며 퇴직 면담을 예정한 것으로 기록돼 있다. 다만 퇴직급여의 액수·산정 방식을 검토했는지, 직원들에게 어떤 안내를 했는지는 보고서에 나오지 않는다. [Data: Reports (621)]"
+    },
+    {
+      "analyst": 38,
+      "score": 75,
+      "answer": "11월 후반 엔론의 감축 대비와 관련해 확인되는 것은 Paul Dawson이 구조조정 과정을 관리하고, 주요 고객 우선순위 회의를 계획해 절충점을 파악하고 자원을 배분하려 했다는 점, 그리고 전략 검토와 잔류하지 않을 팀원들의 전환 계획이 언급됐다는 점이다. 다만 보고서는 퇴직급여를 어떻게 검토했는지, 직원들에게 어떤 안내 방식을 검토했는지 또는 그 결정이 무엇이었는지는 설명하지 않는다. [Data: Reports (1083)]"
+    },
+    {
+      "analyst": 43,
+      "score": 75,
+      "answer": "11월 후반 자료에는 퇴직급여의 검토 내용이나 직원 감축 안내 방식을 정했다는 기록은 없다. 확인되는 것은 Richard Shapiro 그룹 직원 3명의 퇴직일이 2001년 11월 30일로 앞당겨졌고, John Hardy Jr.와 Lara Leibman은 11월 26일, Janel Guerrero는 화요일에 퇴직 면담이 예정됐다는 점이다. 세 사람은 분리합의서에 서명했고 원본은 보관을 위해 전달됐다. 따라서 확인 가능한 조치는 감축 일정과 면담·합의서 처리이며, 급여 조건이나 안내 방식을 어떻게 검토했는지는 알 수 없다. [Data: Reports (3570)]"
+    },
+    {
+      "analyst": 67,
+      "score": 75,
+      "answer": "12월 초 감축 이후 남은 조직이 인사 문의를 처리하거나 비상 연락을 이어가기 위해 어떤 담당자·절차·연락망을 두려 했는지도 제공된 보고서에서 확인되지 않습니다. 보고서 2765에는 로언의 사직 및 인사부 연락이 언급되지만, 감축 이후 HR 문의 대응이나 비상 연락 계획은 설명되어 있지 않습니다 [Data: Reports (2765)]."
+    },
+    {
+      "analyst": 8,
+      "score": 72,
+      "answer": "보고서에는 Enron Government Affairs가 감원에 대비해 인원을 20% 줄일 계획이었다고 나오며, 별도 퇴직급여 기록에는 표준 플랜 혜택에 더해 개인 기본급의 30%를 추가하는 방안이 설명돼 있다. 다만 이 기록만으로는 두 조치가 11월 후반에 검토됐는지, 전사 감원에 적용됐는지 확인할 수 없다. [Data: Reports (2029)]"
+    },
+    {
+      "analyst": 18,
+      "score": 72,
+      "answer": "제공된 보고서만으로는 11월 후반 엔론이 직원 감축을 앞두고 퇴직급여나 직원 안내 방식을 어떻게 검토했는지 확인할 수 없습니다. 별도로, 보상 관련 기록에는 AESOP·LTIP·이연 보너스의 주식옵션 행사 기간을 퇴직·자발적 퇴사·은퇴·성과 문제에 따른 해고 상황별로 검토한 내용이 있으며, 비자발적 해고의 경우 8월 옵션을 3년 안에 행사할 수 있다는 조건부 언급도 있습니다. 하지만 이는 감축 대비 검토였다고 확인되지 않고, 완전한 플랜 조건도 제시되지 않습니다. [Data: Reports (2142)]"
+    },
+    {
+      "analyst": 5,
+      "score": 70,
+      "answer": "감축과 전환 계획에 관해서는 Enron–Dynegy 결합이 성사될 경우 전환 초기에 상당한 인력 감축을 추진하고, 합병 후 조직을 염두에 두고 계획한다는 내용이 있다. 다만 보고서는 이를 예상·계획으로 기술하며, 감축 규모나 실제 시행 시점 및 결과를 확인해 주지 않는다. [Data: Reports (1013)]"
+    },
+    {
+      "analyst": 6,
+      "score": 70,
+      "answer": "질문에 언급된 12월 초 감축 이후의 비상 연락 체계—예를 들어 연락 담당자, 연락망 또는 운영 절차—가 어떻게 유지되도록 계획됐는지는 제공된 보고서에서 확인되지 않는다. 따라서 HR 문의 창구에 관한 제한된 기록과 비상 연락 계획은 구분해 보아야 한다. [Data: Reports (98, 1105, 1133)]"
+    },
+    {
+      "analyst": 38,
+      "score": 70,
+      "answer": "감축 후 조직 운영과 관련해 보고서는 계획된 합병 전환을 위해 기능별 전환팀을 구성할 예정이었다고 기록하고, Allan Sommer가 그 전환에 참여하고 싶다는 뜻을 밝혔다고 설명한다. 그러나 12월 초 감축 이후 남은 조직에서 HR 문의를 누가 어떻게 처리할지, 비상 연락을 어떤 체계로 이어갈지는 제공된 보고서에서 확인되지 않는다. [Data: Reports (1154)]"
+    },
+    {
+      "analyst": 43,
+      "score": 70,
+      "answer": "12월 초 감축 이후 남은 조직에서 HR 문의를 어떻게 처리하고 비상 연락을 어떻게 이어가려 했는지에 관한 내용은 제공된 보고서에 없다. 따라서 문의 담당자나 연락 체계, 운영 방식을 특정할 수 없다. [Data: Reports (3570)]"
+    },
+    {
+      "analyst": 2,
+      "score": 65,
+      "answer": "감축 이후 조직 운영과 관련해, Lara Leibman과 Scott Bolton은 11월 30일자로 퇴사한다고 밝혔고 Maggy Huson이 EBS 지원을 맡아 미결 사안을 처리했다는 기록이 있다. 이는 업무 지원 책임의 이관을 보여주지만, 12월 초 남은 조직에서 HR 문의를 어떤 담당자·창구로 계속 받거나 비상 연락망을 어떻게 유지하려 했는지는 제공된 보고서에서 확인되지 않는다. [Data: Reports (33)]"
+    },
+    {
+      "analyst": 9,
+      "score": 65,
+      "answer": "보고서는 감축 대상 직원에게 퇴직 조건을 어떤 방식으로 안내하려 했는지, 또는 그 안내 방식을 11월 후반에 검토했는지는 밝히지 않는다. 별도 보고서에는 11월 22일자 보도가 엔론 일본 사업부의 축소 결정을 전했다고 나오지만, 직원 감축이나 직원 안내 방식에 관한 내용은 아니다. [Data: Reports (2141, 627)]"
+    },
+    {
+      "analyst": 67,
+      "score": 65,
+      "answer": "제공된 보고서에는 11월 후반 엔론이 직원 감축에 대비해 퇴직급여를 검토했는지, 감축 대상자에게 어떤 안내 방식을 마련했는지에 관한 내용이 없습니다. 확인되는 것은 마이클 로언이 제임스에게 사직서를 전달했다고 셸리 피어스에게 알렸고, 인사부 소속이라고 밝힌 피어스가 사본을 요청했다는 개별 사직 관련 연락뿐입니다. 이 기록만으로 회사 차원의 감축 준비나 퇴직급여 검토를 확인할 수 없습니다 [Data: Reports (2765)]."
+    },
+    {
+      "analyst": 5,
+      "score": 60,
+      "answer": "12월 초 감축 이후 남은 조직의 비상 연락망을 어떻게 유지하려 했는지, 또는 HR 문의와 비상 연락을 실제로 어떻게 이어갔는지에 관한 구체적인 계획이나 조치, 시행 결과는 제공된 보고서에서 확인되지 않는다. 따라서 그 부분은 단정할 수 없다. [Data: Reports (1013, 1042)]"
+    },
+    {
+      "analyst": 8,
+      "score": 55,
+      "answer": "감원 후 남은 조직이 HR 문의나 비상 연락을 어떻게 이어가려 했는지는 제공된 보고서에서 확인되지 않는다. 별도 HR 기록은 Jo Ann Hill이 Richard Shapiro의 분리 합의서 원본을 보내고 퇴직일이 가까워지면 퇴직 면담을 마련할 계획이었다고 전하지만, 이는 일반 문의 대응이나 비상 연락 체계에 관한 내용이 아니며 실행 여부도 확인되지 않는다. [Data: Reports (2087)]"
+    },
+    {
+      "analyst": 11,
+      "score": 55,
+      "answer": "11월 후반과 관련해 확인되는 내용은 Enron Europe이 예산·조직 변경과 맞물려 인력 감축과 직원 이탈에 직면했고 향후 사무실 운영에도 불확실성이 있었다는 점이다. 다만 보고서는 퇴직급여를 어떻게 검토했는지, 직원들에게 어떤 방식으로 안내할지에 관한 조치나 구체적 날짜를 밝히지 않는다. [Data: Reports (115)]"
+    },
+    {
+      "analyst": 16,
+      "score": 55,
+      "answer": "11월 후반 감축 대비와 관련해 확인되는 것은 Mary Joyce의 HR 이메일에 퇴직급여 시나리오가 포함됐다는 점뿐이다. 누가 어떤 퇴직급여 조건이나 직원 안내 방식을 검토했는지, 구체적으로 어떤 결론을 냈는지, 그리고 그 검토가 11월 후반에 이뤄졌는지는 보고서에 나와 있지 않다. [Data: Reports (1131)]"
+    },
+    {
+      "analyst": 18,
+      "score": 46,
+      "answer": "별도 기록에는 Richard Shapiro의 퇴직금이 퇴직일 뒤 첫 급여 지급 때 지급될 예정이라는 내용이 있습니다. 다만 이 기록은 직원 감축과의 관련성, 검토 시점, 직원에게 안내할 방식은 밝히지 않습니다. [Data: Reports (2142)]"
+    },
+    {
+      "analyst": 16,
+      "score": 45,
+      "answer": "12월 초 감축 이후 남은 조직에서 HR 문의를 어떻게 처리하거나 비상 연락을 어떻게 이어가려 했는지는 제공된 보고서에서 확인할 수 없다. 따라서 감축 전 퇴직급여 검토와 감축 후 문의·연락 체계 사이의 변화를 구체적으로 비교하거나 담당 주체와 조치를 밝히기에는 정보가 부족하다. [Data: Reports (1131, 1050)]"
+    },
+    {
+      "analyst": 29,
+      "score": 45,
+      "answer": "11월 후반에 퇴직급여를 어떻게 검토했는지, 직원 안내 방식을 어떤 절차로 정했는지는 제공된 보고서에서 확인되지 않는다. 보고서는 Kelly Kimberly가 Enron Broadband Services의 대변인으로 인력 감축과 영향을 받는 직원의 선택지를 다뤘다고만 설명하며, 해당 활동의 날짜나 구체적인 퇴직급여·안내 검토 내용은 제시하지 않는다. [Data: Reports (1176)]"
+    },
+    {
+      "analyst": 29,
+      "score": 40,
+      "answer": "12월 초 감축 이후 남은 조직이 HR 문의를 처리하거나 비상 연락을 이어가려 한 구체적 계획은 보고서에 없다. 다만 Kimberly는 위기 대응 전화가 가동되면 Brindle 그룹에서 처음 연락을 받는 홍보 담당자가 될 것으로 예상됐고, 위기관리·위기 커뮤니케이션 회의 진행도 제안했다. 이는 일반적인 위기 대응 역할을 설명할 뿐, 감축 뒤 HR 문의나 비상 연락 체계를 마련했다는 증거는 아니다. [Data: Reports (1176)]"
+    },
+    {
+      "analyst": 13,
+      "score": 35,
+      "answer": "제공된 자료에는 Enron Broadband Services가 구조조정과 비용 절감을 추진했다는 내용, 그리고 2001년 Enron 전반에서 직원 이탈이 크게 늘었다는 내용이 있다. 다만 11월 후반에 퇴직급여나 직원 안내 방식을 어떻게 검토했는지는 확인되지 않는다 [Data: Reports (623)]."
+    },
+    {
+      "analyst": 26,
+      "score": 35,
+      "answer": "제공된 보고서에는 11월 후반 직원 감축에 대비해 퇴직급여나 직원 안내 방식을 검토했다는 기록이 없습니다. 다만 시점이 특정되지 않은 별도 HR 관련 기록에는 Richard Shapiro가 Billy Lemmons에게 Jennifer Thome의 예정된 퇴직 처리를 요청했고, Lemmons가 Terry에게 직원 관련 목록과 스프레드시트를 갱신하고 적절한 HR 담당자를 참조하도록 요청한 내용이 있습니다. 이 기록만으로는 해당 조치가 11월 후반 감축 준비와 관련됐다고 볼 수 없습니다. [Data: Reports (1167)]"
+    },
+    {
+      "analyst": 4,
+      "score": 25,
+      "answer": "배경으로, 2001년 자발적·비자발적 직원 이탈이 크게 늘었다고 보고되며, HPL·구 EE&CC·EBS 등 일부 조직의 재편과 높은 성과를 낸 직원의 이탈이 함께 언급된다. 다만 해당 보고서는 11월 후반이나 12월 초의 구체적인 일정, 감축 규모, 퇴직급여 또는 HR·비상 연락 조치를 제시하지 않는다. [Data: Reports (3588)]"
+    },
+    {
+      "analyst": 10,
+      "score": 25,
+      "answer": "11월 후반(2001년) 자료에는 전 직원 회의를 위한 날짜·장소를 검토한 내용이 있으며, 회의가 회사 전망과 직원들의 향후 상황을 다룰 수 있다고만 나옵니다. 퇴직급여를 어떻게 검토했는지, 감축 관련 안내를 어떤 방식으로 할지에 관한 내용은 확인되지 않습니다. [Data: Reports (733)]"
+    },
+    {
+      "analyst": 28,
+      "score": 25,
+      "answer": "제공된 보고서에는 Sarah Davis가 Worklife, Click at Home, 인사부서 내 재배치 업무를 맡았고 EES 인사 업무와도 연결됐다고 나옵니다. 그러나 이 내용만으로는 11월 후반 퇴직급여나 감축 안내 방식을 검토했는지, 또는 그 검토의 주체와 조치를 확인할 수 없습니다 [Data: Reports (3744)]."
+    },
+    {
+      "analyst": 15,
+      "score": 20,
+      "answer": "개별 퇴직 관련 기록으로는 Richard Shapiro의 퇴직금이 퇴직일 이후 첫 급여 지급 때 지급될 예정이었다는 내용이 있다. 다만 퇴직일이나 이 지급이 11월 후반 감축 계획과 관련됐는지, 직원에게 어떤 안내가 제공됐는지는 보고서에 나타나지 않는다. [Data: Reports (332)]"
+    },
+    {
+      "analyst": 34,
+      "score": 20,
+      "answer": "확인 가능한 관련 내용은 Chris Rahaim이 2001년 8월 Enron의 Benefits Director로 합류해 Health & Wellness Plans와 Pension and Savings Plans의 일상 운영·관리를 맡았고, Maryann Roman de Mezza가 Health & Wellness Plans 관리 업무를 추가로 맡아 Rahaim에게 보고했다는 것이다. 그러나 이 보고서는 감원 대비 검토, 감원 후 HR 문의 대응 또는 비상 연락 체계를 언급하지 않는다. [Data: Reports (2252)]"
+    },
+    {
+      "analyst": 44,
+      "score": 20,
+      "answer": "11월 후반의 퇴직급여나 직원 안내 방식을 검토했다는 내용은 제공된 보고서에서 확인되지 않는다. 관련 기록은 Jeff가 감축 대상이 될 가능성이 높았다고만 하며, 그 시점이나 검토 주체·조치는 밝히지 않는다. [Data: Reports (2052)]"
+    },
+    {
+      "analyst": 99,
+      "score": 20,
+      "answer": "가장 가까운 관련 기록은 2001년 4월 20일 회의 일정 요청으로, Eric Benson이 Ginger에게 Richard Shapiro와 인원수(headcount), 출장·전화 정책, 예산 절감에 관한 논의를 잡아 달라고 했습니다. 이 기록은 11월의 퇴직급여·안내 검토나 12월 감축 이후 HR·비상 연락 계획을 보여주지는 않습니다. [Data: Reports (2040)]"
+    },
+    {
+      "analyst": 48,
+      "score": 15,
+      "answer": "관련된 내용으로, Tom Briggs의 보고서에는 정부업무팀에서 한 직원이 떠날 예정이며 규제 담당 인력을 지난 한 해 동안 잃었고 일부만 대체했다고 적혀 있습니다. 그러나 이는 감축 시점이나 퇴직급여·안내, HR 문의 또는 비상 연락 계획을 밝히지 않습니다. [Data: Reports (981)]"
+    }
+  ],
+  "batches": [
+    {
+      "index": 1,
+      "report_ids": [
+        1,
+        108,
+        183,
+        140,
+        2631,
+        1129,
+        2032,
+        1196,
+        1135,
+        1197
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12737,
+      "output_tokens": 678,
+      "seconds": 10.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 2,
+      "report_ids": [
+        105,
+        980,
+        7,
+        323,
+        9,
+        33,
+        1155,
+        124,
+        1124
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12134,
+      "output_tokens": 486,
+      "seconds": 8.0,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 3,
+      "report_ids": [
+        12,
+        1035,
+        340,
+        413,
+        626,
+        1045,
+        1138,
+        1130,
+        1139,
+        3608
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12833,
+      "output_tokens": 631,
+      "seconds": 7.47,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 4,
+      "report_ids": [
+        2195,
+        423,
+        1201,
+        347,
+        1034,
+        339,
+        2164,
+        2698,
+        3588,
+        2158,
+        1001
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12817,
+      "output_tokens": 606,
+      "seconds": 7.59,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 5,
+      "report_ids": [
+        348,
+        167,
+        1051,
+        122,
+        2188,
+        3605,
+        1037,
+        1042,
+        1046,
+        112,
+        1013
+      ],
+      "n_key_points": 5,
+      "prompt_tokens": 12271,
+      "output_tokens": 881,
+      "seconds": 9.95,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 6,
+      "report_ids": [
+        0,
+        15,
+        324,
+        1105,
+        173,
+        654,
+        1140,
+        1133,
+        98
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 11642,
+      "output_tokens": 642,
+      "seconds": 7.04,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 7,
+      "report_ids": [
+        83,
+        1080,
+        149,
+        306,
+        1084,
+        325,
+        1198,
+        4005,
+        3943,
+        2206,
+        1313
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12440,
+      "output_tokens": 592,
+      "seconds": 7.01,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 8,
+      "report_ids": [
+        2029,
+        14,
+        381,
+        220,
+        648,
+        2087,
+        1150,
+        3743,
+        2364,
+        2637
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 11523,
+      "output_tokens": 369,
+      "seconds": 5.8,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 9,
+      "report_ids": [
+        10,
+        3,
+        873,
+        176,
+        627,
+        209,
+        351,
+        3724,
+        2141
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12271,
+      "output_tokens": 577,
+      "seconds": 5.38,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 10,
+      "report_ids": [
+        75,
+        203,
+        38,
+        459,
+        2884,
+        106,
+        1163,
+        1959,
+        733
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11922,
+      "output_tokens": 333,
+      "seconds": 5.46,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 11,
+      "report_ids": [
+        266,
+        81,
+        115,
+        484,
+        998,
+        1036,
+        217,
+        1194,
+        2208,
+        2216
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12065,
+      "output_tokens": 288,
+      "seconds": 3.96,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 12,
+      "report_ids": [
+        5,
+        84,
+        2696,
+        1180,
+        485,
+        349,
+        2225,
+        621,
+        3116
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11938,
+      "output_tokens": 356,
+      "seconds": 6.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 13,
+      "report_ids": [
+        1615,
+        6,
+        32,
+        623,
+        1118,
+        1044,
+        2202,
+        1028,
+        1145
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12159,
+      "output_tokens": 243,
+      "seconds": 4.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 14,
+      "report_ids": [
+        113,
+        830,
+        168,
+        1327,
+        380,
+        1199,
+        661,
+        3720,
+        2194,
+        2253
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12709,
+      "output_tokens": 319,
+      "seconds": 3.99,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 15,
+      "report_ids": [
+        722,
+        3935,
+        1072,
+        3021,
+        2247,
+        2285,
+        2068,
+        1179,
+        504,
+        332
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11515,
+      "output_tokens": 713,
+      "seconds": 7.94,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 16,
+      "report_ids": [
+        2352,
+        1087,
+        2047,
+        1050,
+        611,
+        1131,
+        3027,
+        1151,
+        1147,
+        1078,
+        1017
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12891,
+      "output_tokens": 366,
+      "seconds": 4.69,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 17,
+      "report_ids": [
+        837,
+        2050,
+        59,
+        1203,
+        3535,
+        3616,
+        652,
+        1146,
+        1141,
+        2348
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12290,
+      "output_tokens": 335,
+      "seconds": 4.73,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 18,
+      "report_ids": [
+        743,
+        3936,
+        223,
+        355,
+        1262,
+        836,
+        3719,
+        364,
+        989,
+        2142,
+        1007,
+        373
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12900,
+      "output_tokens": 532,
+      "seconds": 6.57,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 19,
+      "report_ids": [
+        80,
+        2254,
+        25,
+        110,
+        3569,
+        1159,
+        216,
+        2097,
+        2163,
+        39,
+        160
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12445,
+      "output_tokens": 335,
+      "seconds": 3.93,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 20,
+      "report_ids": [
+        477,
+        1204,
+        1123,
+        2239,
+        3994,
+        1039,
+        3097,
+        2713,
+        234,
+        352,
+        1033,
+        151,
+        51
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12628,
+      "output_tokens": 295,
+      "seconds": 4.87,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 21,
+      "report_ids": [
+        326,
+        609,
+        350,
+        1086,
+        1260,
+        1193,
+        425,
+        3684,
+        2063
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12108,
+      "output_tokens": 232,
+      "seconds": 3.96,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 22,
+      "report_ids": [
+        90,
+        82,
+        886,
+        1076,
+        344,
+        583,
+        1071,
+        1192,
+        678
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12554,
+      "output_tokens": 181,
+      "seconds": 3.21,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 23,
+      "report_ids": [
+        874,
+        53,
+        2945,
+        3455,
+        1200,
+        1359,
+        1174,
+        499,
+        2317,
+        3686,
+        1049,
+        1008,
+        999,
+        2236
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12693,
+      "output_tokens": 171,
+      "seconds": 3.33,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 24,
+      "report_ids": [
+        4,
+        13,
+        622,
+        88,
+        1074,
+        3593,
+        3811,
+        3745,
+        117,
+        3898,
+        2212
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12603,
+      "output_tokens": 242,
+      "seconds": 4.04,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 25,
+      "report_ids": [
+        828,
+        941,
+        691,
+        891,
+        441,
+        3577,
+        1352,
+        2319,
+        3685,
+        3746,
+        986
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12705,
+      "output_tokens": 231,
+      "seconds": 4.4,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 26,
+      "report_ids": [
+        85,
+        2093,
+        353,
+        334,
+        1149,
+        1259,
+        1167,
+        2034,
+        1314,
+        1009,
+        995,
+        206
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12607,
+      "output_tokens": 394,
+      "seconds": 4.88,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 27,
+      "report_ids": [
+        3868,
+        1576,
+        1090,
+        1048,
+        488,
+        1059,
+        1142,
+        1312,
+        646,
+        2191,
+        2186
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12692,
+      "output_tokens": 218,
+      "seconds": 4.52,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 28,
+      "report_ids": [
+        720,
+        94,
+        985,
+        731,
+        1195,
+        365,
+        1175,
+        3673,
+        988,
+        3744,
+        3524,
+        134
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12805,
+      "output_tokens": 292,
+      "seconds": 4.47,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 29,
+      "report_ids": [
+        261,
+        386,
+        2178,
+        982,
+        734,
+        1176,
+        514,
+        3683,
+        1098,
+        175,
+        984,
+        2635
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12709,
+      "output_tokens": 418,
+      "seconds": 5.47,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 30,
+      "report_ids": [
+        3926,
+        417,
+        2169,
+        650,
+        2647,
+        1309,
+        1132,
+        2346,
+        2711,
+        4011,
+        1043
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12247,
+      "output_tokens": 298,
+      "seconds": 5.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 31,
+      "report_ids": [
+        415,
+        569,
+        726,
+        624,
+        3521,
+        218,
+        1315,
+        210,
+        3613,
+        1570,
+        3704
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12822,
+      "output_tokens": 258,
+      "seconds": 3.1,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 32,
+      "report_ids": [
+        938,
+        109,
+        327,
+        3581,
+        3585,
+        863,
+        170,
+        2590,
+        3039,
+        2140,
+        2211
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 11779,
+      "output_tokens": 406,
+      "seconds": 5.81,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 33,
+      "report_ids": [
+        24,
+        298,
+        1617,
+        983,
+        686,
+        3028,
+        2286,
+        2633,
+        2148,
+        2264
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12876,
+      "output_tokens": 229,
+      "seconds": 3.53,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 34,
+      "report_ids": [
+        2119,
+        2463,
+        3576,
+        3378,
+        2781,
+        118,
+        3631,
+        3224,
+        1030,
+        2790,
+        2252,
+        3158
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12353,
+      "output_tokens": 344,
+      "seconds": 4.01,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 35,
+      "report_ids": [
+        898,
+        1006,
+        1052,
+        343,
+        1002,
+        643,
+        3682,
+        1152,
+        36,
+        139,
+        2392
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12372,
+      "output_tokens": 186,
+      "seconds": 3.62,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 36,
+      "report_ids": [
+        322,
+        245,
+        1082,
+        3842,
+        1137,
+        2174,
+        647,
+        894,
+        259,
+        598
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12499,
+      "output_tokens": 170,
+      "seconds": 3.3,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 37,
+      "report_ids": [
+        383,
+        2406,
+        1021,
+        992,
+        1143,
+        1308,
+        3574,
+        3114,
+        1054,
+        1226,
+        44
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12544,
+      "output_tokens": 167,
+      "seconds": 3.06,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 38,
+      "report_ids": [
+        942,
+        93,
+        2832,
+        1083,
+        1154,
+        2323,
+        3360,
+        1961,
+        1341,
+        2961,
+        135,
+        158,
+        2084
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12637,
+      "output_tokens": 437,
+      "seconds": 5.53,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 39,
+      "report_ids": [
+        329,
+        1227,
+        3614,
+        416,
+        253,
+        3967,
+        653,
+        2322,
+        2135,
+        169
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11834,
+      "output_tokens": 290,
+      "seconds": 3.82,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 40,
+      "report_ids": [
+        944,
+        2020,
+        87,
+        826,
+        825,
+        1064,
+        1156,
+        1311,
+        2702,
+        3130,
+        2256
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12799,
+      "output_tokens": 274,
+      "seconds": 3.79,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 41,
+      "report_ids": [
+        909,
+        965,
+        2217,
+        923,
+        839,
+        2652,
+        3718,
+        3893,
+        3456,
+        1178,
+        2192,
+        3877,
+        1169
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12041,
+      "output_tokens": 200,
+      "seconds": 4.24,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 42,
+      "report_ids": [
+        89,
+        2025,
+        3925,
+        902,
+        990,
+        4023,
+        3702,
+        443,
+        136,
+        3944,
+        26
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11819,
+      "output_tokens": 179,
+      "seconds": 3.04,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 43,
+      "report_ids": [
+        879,
+        1092,
+        630,
+        330,
+        3694,
+        363,
+        592,
+        1963,
+        1119,
+        3586,
+        663,
+        155,
+        3570
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12809,
+      "output_tokens": 413,
+      "seconds": 5.52,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 44,
+      "report_ids": [
+        897,
+        1081,
+        2052,
+        724,
+        581,
+        4026,
+        723,
+        1004,
+        1463,
+        4015,
+        2337,
+        3467,
+        3582
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12659,
+      "output_tokens": 279,
+      "seconds": 4.52,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 45,
+      "report_ids": [
+        878,
+        899,
+        396,
+        1055,
+        651,
+        3948,
+        360,
+        1177,
+        189,
+        3481,
+        664
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12541,
+      "output_tokens": 182,
+      "seconds": 3.06,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 46,
+      "report_ids": [
+        267,
+        204,
+        946,
+        829,
+        1128,
+        1070,
+        2189,
+        126,
+        187,
+        1264,
+        184,
+        3679,
+        1173
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11634,
+      "output_tokens": 209,
+      "seconds": 3.29,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 47,
+      "report_ids": [
+        1487,
+        418,
+        1103,
+        895,
+        2324,
+        585,
+        1236,
+        2650,
+        1624,
+        2205,
+        2272,
+        16,
+        3693,
+        138
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11914,
+      "output_tokens": 154,
+      "seconds": 2.5,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 48,
+      "report_ids": [
+        238,
+        981,
+        419,
+        2660,
+        1125,
+        738,
+        1075,
+        214,
+        1011,
+        599
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11878,
+      "output_tokens": 335,
+      "seconds": 4.45,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 49,
+      "report_ids": [
+        759,
+        91,
+        2108,
+        2530,
+        1085,
+        562,
+        3705,
+        2315,
+        1157,
+        1183,
+        3660,
+        142
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12126,
+      "output_tokens": 218,
+      "seconds": 4.46,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 50,
+      "report_ids": [
+        399,
+        479,
+        3018,
+        422,
+        403,
+        697,
+        426,
+        1923,
+        1095
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12386,
+      "output_tokens": 219,
+      "seconds": 3.54,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 51,
+      "report_ids": [
+        268,
+        888,
+        2780,
+        3964,
+        3592,
+        317,
+        1182,
+        2314,
+        1114,
+        447,
+        45,
+        3671,
+        2105
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12764,
+      "output_tokens": 176,
+      "seconds": 3.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 52,
+      "report_ids": [
+        1488,
+        1323,
+        1667,
+        315,
+        1160,
+        2714,
+        1171,
+        1027,
+        1998,
+        680,
+        286,
+        197
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12097,
+      "output_tokens": 158,
+      "seconds": 2.59,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 53,
+      "report_ids": [
+        1681,
+        962,
+        987,
+        2678,
+        564,
+        1057,
+        505,
+        2207,
+        1547,
+        1354,
+        3821,
+        157
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12766,
+      "output_tokens": 158,
+      "seconds": 2.42,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 54,
+      "report_ids": [
+        123,
+        439,
+        2094,
+        2347,
+        2736,
+        2299,
+        3572,
+        3348,
+        31,
+        2755,
+        1065,
+        2639,
+        3678
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12036,
+      "output_tokens": 373,
+      "seconds": 5.36,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 55,
+      "report_ids": [
+        2668,
+        526,
+        695,
+        1077,
+        3990,
+        1020,
+        2703,
+        1136,
+        2257,
+        1353,
+        58,
+        4006,
+        4007
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12292,
+      "output_tokens": 327,
+      "seconds": 4.95,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 56,
+      "report_ids": [
+        131,
+        2095,
+        241,
+        304,
+        1790,
+        3931,
+        3991,
+        3725,
+        665,
+        162,
+        2061
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12061,
+      "output_tokens": 178,
+      "seconds": 3.3,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 57,
+      "report_ids": [
+        1415,
+        875,
+        926,
+        1642,
+        833,
+        308,
+        1969,
+        2117,
+        3676,
+        1591,
+        147
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12079,
+      "output_tokens": 310,
+      "seconds": 4.81,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 58,
+      "report_ids": [
+        277,
+        237,
+        2624,
+        827,
+        282,
+        402,
+        1107,
+        3347,
+        2059,
+        2467,
+        1299
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12843,
+      "output_tokens": 158,
+      "seconds": 3.72,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 59,
+      "report_ids": [
+        240,
+        2658,
+        737,
+        433,
+        1093,
+        2785,
+        1401,
+        150,
+        847,
+        145,
+        1015,
+        3119
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 11563,
+      "output_tokens": 341,
+      "seconds": 4.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 60,
+      "report_ids": [
+        239,
+        219,
+        438,
+        943,
+        442,
+        3996,
+        2159,
+        736,
+        2089,
+        2198,
+        2353
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12438,
+      "output_tokens": 191,
+      "seconds": 3.66,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 61,
+      "report_ids": [
+        19,
+        263,
+        864,
+        1127,
+        3033,
+        3450,
+        3453,
+        1168,
+        1056,
+        1213,
+        904,
+        1950,
+        2079
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12740,
+      "output_tokens": 172,
+      "seconds": 2.41,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 62,
+      "report_ids": [
+        1109,
+        2679,
+        2438,
+        1024,
+        3888,
+        3946,
+        3808,
+        3995,
+        955,
+        40,
+        1106,
+        130,
+        3723,
+        69
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12045,
+      "output_tokens": 344,
+      "seconds": 4.81,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 63,
+      "report_ids": [
+        452,
+        930,
+        331,
+        758,
+        3578,
+        3656,
+        1096,
+        715,
+        2948,
+        3703,
+        111,
+        161,
+        3459
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11816,
+      "output_tokens": 153,
+      "seconds": 3.1,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 64,
+      "report_ids": [
+        1922,
+        1633,
+        384,
+        2644,
+        876,
+        3937,
+        2699,
+        1960,
+        3717,
+        2350,
+        2042
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12019,
+      "output_tokens": 269,
+      "seconds": 3.04,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 65,
+      "report_ids": [
+        947,
+        456,
+        565,
+        367,
+        1073,
+        1361,
+        1079,
+        1364,
+        2190,
+        2067,
+        3645,
+        1412,
+        2185
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12829,
+      "output_tokens": 158,
+      "seconds": 3.78,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 66,
+      "report_ids": [
+        2437,
+        834,
+        21,
+        2241,
+        1068,
+        1512,
+        2682,
+        2007,
+        1202,
+        1161,
+        2160,
+        3707,
+        193
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12490,
+      "output_tokens": 231,
+      "seconds": 3.12,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 67,
+      "report_ids": [
+        2765,
+        354,
+        2553,
+        560,
+        628,
+        950,
+        2596,
+        958,
+        1188,
+        545,
+        1502
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 11716,
+      "output_tokens": 431,
+      "seconds": 4.04,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 68,
+      "report_ids": [
+        1776,
+        411,
+        2462,
+        757,
+        2556,
+        2670,
+        357,
+        1952,
+        1428,
+        121,
+        3680
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12067,
+      "output_tokens": 157,
+      "seconds": 3.0,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 69,
+      "report_ids": [
+        275,
+        2139,
+        2651,
+        939,
+        116,
+        2278,
+        2240,
+        3748,
+        1186,
+        1099,
+        2757,
+        2418,
+        2909,
+        41
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12406,
+      "output_tokens": 182,
+      "seconds": 4.25,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 70,
+      "report_ids": [
+        900,
+        269,
+        2792,
+        952,
+        2284,
+        226,
+        2777,
+        633,
+        2196,
+        2077
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11905,
+      "output_tokens": 180,
+      "seconds": 3.57,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 71,
+      "report_ids": [
+        1091,
+        2776,
+        2965,
+        2689,
+        407,
+        414,
+        1190,
+        2613,
+        967,
+        2804,
+        597,
+        128,
+        2203
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12908,
+      "output_tokens": 180,
+      "seconds": 3.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 72,
+      "report_ids": [
+        1594,
+        1654,
+        1432,
+        3015,
+        1115,
+        3692,
+        3024,
+        584,
+        1265,
+        996,
+        2204
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12284,
+      "output_tokens": 182,
+      "seconds": 3.5,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 73,
+      "report_ids": [
+        248,
+        2850,
+        954,
+        994,
+        1126,
+        1698,
+        1022,
+        1144,
+        1296,
+        1849,
+        3675,
+        2193
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12596,
+      "output_tokens": 154,
+      "seconds": 3.53,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 74,
+      "report_ids": [
+        2490,
+        1544,
+        1111,
+        543,
+        3479,
+        1854,
+        2516,
+        3696,
+        657,
+        374,
+        1101,
+        1328,
+        171,
+        3537,
+        2258
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12818,
+      "output_tokens": 147,
+      "seconds": 3.06,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 75,
+      "report_ids": [
+        880,
+        835,
+        3596,
+        49,
+        1948,
+        336,
+        3538,
+        1324,
+        3945,
+        2280,
+        2275,
+        1216,
+        177
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11680,
+      "output_tokens": 180,
+      "seconds": 3.32,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 76,
+      "report_ids": [
+        389,
+        395,
+        2646,
+        1458,
+        440,
+        356,
+        2291,
+        2110,
+        3610,
+        2818,
+        1340,
+        698,
+        2214
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12393,
+      "output_tokens": 350,
+      "seconds": 5.14,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 77,
+      "report_ids": [
+        444,
+        231,
+        257,
+        940,
+        453,
+        2841,
+        224,
+        1351,
+        3220,
+        843,
+        2213,
+        153
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12334,
+      "output_tokens": 171,
+      "seconds": 2.61,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 78,
+      "report_ids": [
+        1815,
+        251,
+        247,
+        1694,
+        435,
+        629,
+        3363,
+        2874,
+        2774
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12027,
+      "output_tokens": 253,
+      "seconds": 3.3,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 79,
+      "report_ids": [
+        388,
+        3899,
+        472,
+        1040,
+        2737,
+        2339,
+        2969,
+        1088,
+        3709,
+        1170,
+        1061,
+        2298,
+        1332
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11861,
+      "output_tokens": 210,
+      "seconds": 3.28,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 80,
+      "report_ids": [
+        400,
+        361,
+        1325,
+        2680,
+        1531,
+        4025,
+        2088,
+        2771,
+        369,
+        1094,
+        709,
+        2440
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12277,
+      "output_tokens": 178,
+      "seconds": 2.94,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 81,
+      "report_ids": [
+        1516,
+        1931,
+        3622,
+        860,
+        3231,
+        2542,
+        1783,
+        1298,
+        3626,
+        707,
+        152,
+        1498,
+        2082
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12446,
+      "output_tokens": 251,
+      "seconds": 4.19,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 82,
+      "report_ids": [
+        235,
+        1464,
+        300,
+        3118,
+        1003,
+        3325,
+        478,
+        3020,
+        3889,
+        1592,
+        132,
+        3526,
+        3630,
+        114
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12466,
+      "output_tokens": 174,
+      "seconds": 2.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 83,
+      "report_ids": [
+        1443,
+        1820,
+        1618,
+        2576,
+        905,
+        3324,
+        861,
+        3583,
+        649,
+        667,
+        2215,
+        1924,
+        1014
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12896,
+      "output_tokens": 233,
+      "seconds": 4.35,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 84,
+      "report_ids": [
+        556,
+        2423,
+        3928,
+        908,
+        1320,
+        2146,
+        1641,
+        613,
+        1520,
+        2643,
+        2985,
+        1484,
+        3568
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12246,
+      "output_tokens": 285,
+      "seconds": 3.99,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 85,
+      "report_ids": [
+        276,
+        1403,
+        523,
+        971,
+        1434,
+        1784,
+        2150,
+        881,
+        2412,
+        739,
+        2328,
+        2373
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12550,
+      "output_tokens": 188,
+      "seconds": 3.01,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 86,
+      "report_ids": [
+        503,
+        1719,
+        732,
+        699,
+        3461,
+        3159,
+        1908,
+        507,
+        2587,
+        2778,
+        3852,
+        2075
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12609,
+      "output_tokens": 230,
+      "seconds": 3.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 87,
+      "report_ids": [
+        605,
+        393,
+        2484,
+        328,
+        3895,
+        1569,
+        3359,
+        3689,
+        1089,
+        2078,
+        2592,
+        2210
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11643,
+      "output_tokens": 219,
+      "seconds": 4.38,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 88,
+      "report_ids": [
+        1439,
+        2623,
+        2162,
+        2636,
+        2243,
+        3482,
+        3225,
+        2789,
+        3117,
+        1148,
+        779,
+        466,
+        2260,
+        3871
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12584,
+      "output_tokens": 234,
+      "seconds": 3.53,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 89,
+      "report_ids": [
+        271,
+        604,
+        1777,
+        2747,
+        1842,
+        2168,
+        1661,
+        2200,
+        1438,
+        2547,
+        3211,
+        342,
+        1914,
+        1467
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12148,
+      "output_tokens": 146,
+      "seconds": 4.19,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 90,
+      "report_ids": [
+        292,
+        644,
+        957,
+        1838,
+        2687,
+        3635,
+        3290,
+        2640,
+        3157,
+        708,
+        1337,
+        3721
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12372,
+      "output_tokens": 209,
+      "seconds": 2.5,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 91,
+      "report_ids": [
+        2529,
+        3663,
+        3634,
+        1166,
+        1562,
+        3655,
+        1063,
+        3110,
+        2287,
+        3229,
+        2531,
+        2673,
+        1423,
+        2100,
+        163
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11739,
+      "output_tokens": 224,
+      "seconds": 3.0,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 92,
+      "report_ids": [
+        2177,
+        920,
+        3594,
+        3059,
+        4014,
+        533,
+        594,
+        1514,
+        3108,
+        76,
+        3454,
+        3919,
+        133
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12553,
+      "output_tokens": 233,
+      "seconds": 4.13,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 93,
+      "report_ids": [
+        481,
+        1732,
+        2677,
+        2487,
+        506,
+        1067,
+        2024,
+        1000,
+        3897,
+        2941,
+        2374
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12234,
+      "output_tokens": 190,
+      "seconds": 3.77,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 94,
+      "report_ids": [
+        3501,
+        385,
+        3494,
+        1614,
+        2782,
+        1031,
+        690,
+        375,
+        3607,
+        2591,
+        1507
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12246,
+      "output_tokens": 220,
+      "seconds": 3.72,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 95,
+      "report_ids": [
+        672,
+        208,
+        458,
+        252,
+        207,
+        377,
+        593,
+        2788,
+        2227,
+        43,
+        182,
+        194,
+        2069
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12482,
+      "output_tokens": 138,
+      "seconds": 2.78,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 96,
+      "report_ids": [
+        270,
+        279,
+        498,
+        844,
+        1208,
+        769,
+        1459,
+        2522,
+        2167,
+        125,
+        2877
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12096,
+      "output_tokens": 164,
+      "seconds": 2.52,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 97,
+      "report_ids": [
+        1812,
+        2759,
+        2555,
+        1806,
+        2238,
+        2249,
+        3766,
+        1172,
+        1426,
+        3181,
+        3560,
+        2035,
+        3670
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12311,
+      "output_tokens": 204,
+      "seconds": 3.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 98,
+      "report_ids": [
+        272,
+        492,
+        205,
+        1813,
+        1302,
+        693,
+        921,
+        1297,
+        3998,
+        1610
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12248,
+      "output_tokens": 149,
+      "seconds": 4.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 99,
+      "report_ids": [
+        3030,
+        2302,
+        2040,
+        475,
+        838,
+        2738,
+        679,
+        1108,
+        1378,
+        3597,
+        2331,
+        199
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11837,
+      "output_tokens": 341,
+      "seconds": 4.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 100,
+      "report_ids": [
+        278,
+        694,
+        401,
+        2683,
+        1263,
+        359,
+        2564,
+        3870,
+        2184,
+        2187
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11951,
+      "output_tokens": 178,
+      "seconds": 2.6,
+      "failed": false,
+      "unparsed": false
+    }
+  ],
+  "usage_estimate": {
+    "prompt_tokens": 1231982,
+    "output_tokens": 28265,
+    "cost_usd": 0.1361,
+    "note": "map 단계 호출의 토큰 추정치. reduce 단계는 포함하지 않는다."
+  },
+  "warnings": [],
+  "pruning": {
+    "question_en": "In late November, how did Enron review severance benefits and communication methods in preparation for staff reductions? After the reductions in early December, how did they plan to handle HR inquiries and emergency contacts within the remaining organization?",
+    "n_batches_total": 276,
+    "stop_reason": "no_gain",
+    "gains": [
+      2270,
+      2935,
+      3250,
+      3270
+    ],
+    "order_seconds": 1.7
+  }
+}

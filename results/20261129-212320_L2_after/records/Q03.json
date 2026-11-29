@@ -1,0 +1,1270 @@
+{
+  "id": "Q03",
+  "topic": "캘리포니아 전력 환급 논의 금액",
+  "section": "상위 몇 개",
+  "question": "7월 CAISO의 캘리포니아 전력 환급 추정 하향 보도에서 주정부 주장, CAISO가 FERC에 제출한 수정 추정, FERC 행정판사 전망, 전력공급자 합의 제안의 금액을 비교하라. 금액이 큰 세 항목의 주체·금액·성격을 밝혀라.",
+  "prompt": "[답변 지침]\n제공된 커뮤니티 보고서에서 확인할 수 있는 내용으로 답하라. 별도 연도가 없는 날짜는 2001년으로 해석하라. 메일을 기준으로 범위를 정한 질문은 발신일을, 보도·발표·결정을 기준으로 범위를 정한 질문은 해당 사건이나 자료의 날짜를 적용하라. 기간의 양 끝을 포함한다. 각 답변 항목 또는 시기별 설명에 이를 뒷받침하는 보고서 ID를 붙여라. 전망·초안·권고·보도는 그 성격을 밝히고, 나중에 정정된 명칭이나 수치는 문항이 지정한 마지막 자료까지 반영하라.\n지정된 자료에서 같은 기준으로 수치를 비교하라. 각 문항에서 요구한 개수만큼 큰 값부터 적고, 동률인 항목은 같은 순위로 표시하라.\n\n[질문]\n7월 CAISO의 캘리포니아 전력 환급 추정 하향 보도에서 주정부 주장, CAISO가 FERC에 제출한 수정 추정, FERC 행정판사 전망, 전력공급자 합의 제안의 금액을 비교하라. 금액이 큰 세 항목의 주체·금액·성격을 밝혀라.",
+  "settings": {
+    "community_level": 2,
+    "dynamic": false,
+    "response_type": "Multiple Paragraphs",
+    "plain": false,
+    "data_dir": null,
+    "model": "gpt-6-luna",
+    "call_args": {
+      "service_tier": "default"
+    },
+    "pruning": {
+      "wave": 25,
+      "window": 25,
+      "gain": 0.01,
+      "rrf_k": 60
+    }
+  },
+  "started_at": "2026-11-29T21:24:07+09:00",
+  "seconds": 27.9,
+  "status": "answered",
+  "response": "제공된 보고서만으로는 질문에 나온 네 금액을 같은 기준으로 비교해 큰 순서의 세 항목을 확정할 수 없습니다. 특히 CAISO가 FERC에 제출한 수정 추정액과 FERC 행정판사의 전망액은 해당 7월 보도와 연결되는 구체적인 금액이 확인되지 않습니다. [Data: Reports (1632, 385, 2461, 1400)]\n\n확인되는 주정부 측 금액은 환급 주장 89억 달러이며, 일부 자료는 이를 약 90억 달러로 반올림해 표현합니다. 별도 보고서에는 98억 달러라는 수치도 나오지만, 자료만으로는 수치 차이가 정정이나 산정 기준의 차이 때문인지 판단할 수 없습니다. 이 금액들은 주장이지 확정된 과다 청구액이나 환급액은 아닙니다. [Data: Reports (382, 2405, 1753, 1635, 79)]\n\nCAISO의 잠재적 초과청구 추정액으로 약 63억 달러가 보도된 사례가 있으나, 이것이 질문에서 지정한 7월 FERC 제출 수정 추정액과 같은 수치인지는 확인되지 않습니다. 전력공급자들의 합의 제안액은 7억 1,610만 달러로 보고되어 있으며, 협상은 합의 없이 끝났습니다. [Data: Reports (1753, 2401, 382)]\n\n따라서 주정부 주장액, CAISO 수정 추정액, 행정판사 전망액, 공급자 합의 제안액 중 금액이 큰 세 항목을 정확히 순위화할 근거는 부족합니다. 위 금액들은 확인되는 관련 수치일 뿐, 요청된 네 항목을 동일한 기준으로 비교한 순위가 아닙니다. [Data: Reports (1635, 79, 1879, 1457, 2598, +more)]",
+  "cited": {
+    "by_kind": {
+      "Reports": [
+        1632,
+        385,
+        2461,
+        1400,
+        382,
+        2405,
+        1753,
+        1635,
+        79,
+        2401,
+        1879,
+        1457,
+        2598
+      ]
+    },
+    "has_more": true
+  },
+  "context": {
+    "n_reports": 534,
+    "n_batches": 50,
+    "n_batches_failed": 0,
+    "n_batches_unparsed": 0,
+    "n_key_points": 22
+  },
+  "key_points": [
+    {
+      "analyst": 2,
+      "score": 100,
+      "answer": "나머지 비교 금액은 제공된 보고서에서 확인되지 않는다. 보고서는 CAISO·Cal PX 시장의 환급 재산정 및 행정판사의 권고 절차를 설명하지만 CAISO의 FERC 제출 수정 추정액이나 판사의 전망액은 제시하지 않는다. 업계가 환급 분쟁 합의를 위해 다섯 차례 제안했고 주정부가 모두 거절했다는 내용과 2001년 7월 5일 수석판사의 제안이 거절됐다는 내용도 있으나, 제안 금액은 없다. 따라서 금액이 큰 세 항목의 주체·금액·성격을 비교 순위로 완성할 근거가 부족하다. [Data: Reports (1632, 385, 2461)]"
+    },
+    {
+      "analyst": 3,
+      "score": 100,
+      "answer": "제공된 보고서에는 질문에서 비교하라고 한 주정부 주장액, CAISO가 FERC에 제출한 수정 추정액, FERC 행정판사의 전망액, 전력공급자의 합의 제안액이 제시되어 있지 않습니다. 따라서 네 금액을 비교하거나 큰 값부터 세 항목을 순위화할 수 없습니다."
+    },
+    {
+      "analyst": 5,
+      "score": 100,
+      "answer": "제공된 보고서만으로는 요청한 네 금액을 동일한 기준으로 비교해 큰 순서의 세 항목을 확정할 수 없습니다. CAISO가 FERC에 제출한 수정 추정액과 FERC 행정판사의 전망액이 보고서에 구체적으로 제시되어 있지 않습니다. [Data: Reports (1635, 79, 1879)]"
+    },
+    {
+      "analyst": 11,
+      "score": 100,
+      "answer": "확인 가능한 금액은 주정부 측 주장인 90억 달러다. 데이비스 주지사는 의회 증언에서 발전사업자들이 캘리포니아에 90억 달러를 과다 청구했다고 주장하며 FERC에 환급을 명령해 달라고 요청했다. 이는 당시 제기된 주장이지, 자료에서 확정된 과다 청구액이나 환급액은 아니다 [Data: Reports (278)]."
+    },
+    {
+      "analyst": 14,
+      "score": 100,
+      "answer": "제공된 자료만으로는 요청한 네 금액을 같은 기준으로 비교해 큰 순서의 세 항목을 정할 수 없습니다. 7월 보도에 나온 주정부 주장, CAISO가 FERC에 제출한 수정 추정, FERC 행정판사의 전망은 보고서에 금액이 제시되어 있지 않습니다. [Data: Reports (1400)]"
+    },
+    {
+      "analyst": 1,
+      "score": 95,
+      "answer": "제공된 보고서에서 금액이 확인되는 항목 중 가장 큰 것은 캘리포니아 주정부의 환급 주장 89억 달러다. 다른 보고서에는 이를 반올림해 90억 달러로 표현한 사례도 있다. [Data: Reports (382, 2405, 1753)]"
+    },
+    {
+      "analyst": 11,
+      "score": 95,
+      "answer": "CAISO가 FERC에 제출한 수정 추정액, FERC 행정판사의 전망액, 전력공급자들의 합의 제안액은 제공된 보고서에 금액이 기재되어 있지 않다. 따라서 네 금액을 같은 기준으로 비교하거나 금액이 큰 세 항목의 순위를 정할 수 없다. 보고서는 환급 추구와 합의 논의가 있었다고 설명하지만 액수는 제시하지 않는다 [Data: Reports (1457, 2598, 1800)]."
+    },
+    {
+      "analyst": 1,
+      "score": 90,
+      "answer": "두 번째로 확인되는 금액은 캘리포니아 독립전력망운영자(CAISO)가 잠재적 초과청구액으로 추산했다고 보도된 약 63억 달러다. 다만 제공된 자료만으로는 이 금액이 질문에 나온 7월 보도 속 FERC 제출 수정 추정치와 동일한지 확인할 수 없다. [Data: Reports (1753)]"
+    },
+    {
+      "analyst": 5,
+      "score": 90,
+      "answer": "주정부 관련 금액은 보고서에 서로 다르게 기록되어 있습니다. 한 보고서는 그레이 데이비스 주지사가 환급을 요구하며 제시한 금액을 98억 달러로 설명하고, 다른 보고서는 발전사와의 협상에서 캘리포니아가 주장한 금액을 89억 달러로 설명합니다. 자료만으로는 두 수치의 차이가 정정이나 기준 차이 때문인지 확인할 수 없습니다. [Data: Reports (1635, 79)]"
+    },
+    {
+      "analyst": 1,
+      "score": 88,
+      "answer": "FERC 행정판사 커티스 와그너의 환급 관련 판단은 주정부의 89억 달러 주장을 뒷받침할 근거를 인정하지 않았고, 발전업체가 환급액보다 주정부로부터 받아야 할 돈이 더 많다고 밝혔다. 그러나 제공된 보고서에는 그 전망의 금액이 없어, 위 세 금액과 비교해 전체 네 항목의 정확한 상위 3개를 확정할 수 없다. 따라서 위 순위는 금액이 확인되는 항목만의 비교다. [Data: Reports (382, 2405)]"
+    },
+    {
+      "analyst": 1,
+      "score": 85,
+      "answer": "전력공급자들의 합의 제안 총액은 7억 1,610만 달러였으며, 이는 주정부의 89억 달러 요구액보다 훨씬 적었다. 협상은 합의 없이 끝난 것으로 보고되어 있다. [Data: Reports (2401, 382)]"
+    },
+    {
+      "analyst": 2,
+      "score": 85,
+      "answer": "주정부의 환급 주장은 89억 달러로 보고되어 있다. 다만 이 자료만으로는 이 금액이 네 항목 중 가장 큰 값이라고 순위를 매길 수는 없다. [Data: Reports (1632)]"
+    },
+    {
+      "analyst": 5,
+      "score": 85,
+      "answer": "전력공급자들은 협상 중 7억 1,600만 달러의 환급을 제안했지만, 협상은 결렬되었고 실제 환급이 수락되거나 지급되었는지는 보고서에서 확인되지 않습니다. 이 제안액이 요청한 네 항목 중 세 번째로 큰지는 CAISO 수정 추정액과 행정판사 전망액이 없어 판단할 수 없습니다. [Data: Reports (79)]"
+    },
+    {
+      "analyst": 14,
+      "score": 85,
+      "answer": "확인 가능한 관련 수치로는 캘리포니아 주 상원 조사위원회의 견해에 따라 전력 과다청구액이 300억 달러를 넘을 가능성이 있다고 기록되어 있습니다. 이는 조사위원회가 제시한 잠재적 과다청구액이며, 자료는 이를 확정액으로 보거나 주정부의 주장이라고 특정하지 않습니다. [Data: Reports (1400)]"
+    },
+    {
+      "analyst": 14,
+      "score": 80,
+      "answer": "별도 보고서에는 공급자들이 사안을 해결하기 위해 7억 1,610만 달러를 제안했다고 나옵니다. 다만 제안의 수락 여부는 확인되지 않으며, 이 자료만으로는 이것이 질문에서 말한 CAISO 환급 사안의 합의 제안과 동일한 것인지도 확인할 수 없습니다. [Data: Reports (2757)]"
+    },
+    {
+      "analyst": 3,
+      "score": 75,
+      "answer": "관련 보고서 237은 ISO 직원 보고서가 경쟁시장 예상가격을 웃돈 금액을 62억 달러로 추정했다고 설명하지만, ISO는 그중 초과청구액이나 환급액이 얼마인지는 결정할 수 없었다고 합니다. 이는 질문에 나온 각 환급 추정치와 동일한 기준의 금액이라고 확인할 수 없습니다. [Data: Reports (237)]"
+    },
+    {
+      "analyst": 6,
+      "score": 75,
+      "answer": "제공된 보고서에서 확인되는 금액은 캘리포니아 주정부의 환급 요구액인 거의 90억 달러와 전력공급자들이 제안한 7억 1,600만 달러입니다. 주정부 요구액은 공급자 제안보다 큽니다. 다만 보고서는 이 두 금액을 해당 7월 보도의 시점과 직접 연결하지는 않습니다. [Data: Reports (1746)]"
+    },
+    {
+      "analyst": 18,
+      "score": 70,
+      "answer": "제공된 자료에서 확인되는 금액은 그레이 데이비스 당시 캘리포니아 주지사의 의회 증언에 나온 90억 달러다. 이는 발전사업자들이 캘리포니아에 그만큼 과다 청구했다는 주장이고, FERC가 환급을 명령해야 한다는 요구였으며 확정된 환급액은 아니다. [Data: Reports (1835)]"
+    },
+    {
+      "analyst": 3,
+      "score": 65,
+      "answer": "보고서 944에는 캘리포니아 ISO의 청구액 오류를 바로잡은 뒤 Charles River Associates가 5,700만 달러로 추정했다는 내용이 있으나, 이는 가정에 따른 재산정 추정치이지 최종 환급 책임액이나 확정된 환급액이 아닙니다. 나머지 비교 대상 금액도 제공된 자료에서 확인되지 않습니다. [Data: Reports (944)]"
+    },
+    {
+      "analyst": 21,
+      "score": 65,
+      "answer": "제공된 보고서에서 확인되는 주정부 측 주장은 그레이 데이비스 주지사가 의회 증언에서 발전사업자들이 캘리포니아에 90억 달러를 과다 청구했다고 주장하고 FERC에 환급을 명령해 달라고 촉구했다는 내용이다. 이는 증언에 담긴 주장이지 확정된 과다 청구액으로 제시된 것은 아니다. [Data: Reports (3120)]"
+    },
+    {
+      "analyst": 8,
+      "score": 30,
+      "answer": "관련 자료에 따르면 CAISO 직원 보고서는 2000년 5월부터 2001년 2월까지의 가격이 경쟁시장 예상 가격을 62억 달러 초과했다고 추정했지만, CAISO는 그중 얼마가 과다 청구액인지 판단할 수 없다고 했습니다. 이 수치는 질문에서 요구한 네 항목 중 어느 하나의 7월 수정 추정·전망·합의 제안 금액이라고 확인되지 않으므로 순위 비교에 사용할 수 없습니다. [Data: Reports (1403)]"
+    },
+    {
+      "analyst": 20,
+      "score": 20,
+      "answer": "관련 자료로는 그레이 데이비스가 의회 증언에서 발전사업자들이 캘리포니아에 90억 달러를 과다 청구했다고 주장했다는 내용이 있습니다. 이는 증언에 나온 주장으로, 질문에서 지정한 네 환급 추정치 중 어느 항목인지 보고서가 밝히지 않으므로 해당 비교의 금액으로 간주할 수 없습니다. [Data: Reports (506)]"
+    }
+  ],
+  "batches": [
+    {
+      "index": 1,
+      "report_ids": [
+        5,
+        2406,
+        276,
+        1798,
+        2623,
+        2576,
+        382,
+        2405,
+        1753,
+        2401
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12848,
+      "output_tokens": 616,
+      "seconds": 10.31,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 2,
+      "report_ids": [
+        266,
+        10,
+        385,
+        1632,
+        401,
+        2461,
+        1741,
+        2403,
+        2359
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 11621,
+      "output_tokens": 385,
+      "seconds": 8.62,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 3,
+      "report_ids": [
+        0,
+        1615,
+        383,
+        944,
+        275,
+        237,
+        285,
+        2449
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12644,
+      "output_tokens": 465,
+      "seconds": 7.27,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 4,
+      "report_ids": [
+        272,
+        274,
+        1617,
+        1776,
+        240,
+        243,
+        1873,
+        1861,
+        1772,
+        2361
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12300,
+      "output_tokens": 227,
+      "seconds": 4.7,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 5,
+      "report_ids": [
+        381,
+        292,
+        269,
+        411,
+        2529,
+        1801,
+        1635,
+        1879,
+        79
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12235,
+      "output_tokens": 488,
+      "seconds": 5.95,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 6,
+      "report_ids": [
+        1,
+        4,
+        90,
+        1746,
+        271,
+        290,
+        289,
+        403,
+        1862
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12856,
+      "output_tokens": 282,
+      "seconds": 4.93,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 7,
+      "report_ids": [
+        2352,
+        277,
+        1616,
+        1695,
+        1803,
+        1867,
+        1409,
+        1520,
+        2360,
+        1220,
+        3827
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12539,
+      "output_tokens": 216,
+      "seconds": 3.77,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 8,
+      "report_ids": [
+        105,
+        12,
+        415,
+        396,
+        1403,
+        1896,
+        1784,
+        3790,
+        1461,
+        2201
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12552,
+      "output_tokens": 385,
+      "seconds": 6.78,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 9,
+      "report_ids": [
+        980,
+        279,
+        1681,
+        676,
+        1474,
+        2629,
+        1641,
+        2613,
+        2579,
+        2402
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12024,
+      "output_tokens": 143,
+      "seconds": 2.55,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 10,
+      "report_ids": [
+        248,
+        1745,
+        1720,
+        407,
+        1790,
+        1721,
+        2501,
+        1810,
+        681,
+        2160
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11972,
+      "output_tokens": 272,
+      "seconds": 4.27,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 11,
+      "report_ids": [
+        83,
+        268,
+        278,
+        1457,
+        1893,
+        1839,
+        1680,
+        2598,
+        1800,
+        1625
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12384,
+      "output_tokens": 365,
+      "seconds": 8.24,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 12,
+      "report_ids": [
+        238,
+        267,
+        53,
+        282,
+        2423,
+        1900,
+        2454,
+        1805,
+        1181
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11817,
+      "output_tokens": 229,
+      "seconds": 3.87,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 13,
+      "report_ids": [
+        7,
+        9,
+        3,
+        400,
+        291,
+        1650,
+        1856,
+        1697,
+        1905
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12415,
+      "output_tokens": 191,
+      "seconds": 3.8,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 14,
+      "report_ids": [
+        873,
+        14,
+        245,
+        241,
+        1417,
+        1628,
+        1400,
+        1533,
+        1807,
+        2757
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12315,
+      "output_tokens": 437,
+      "seconds": 5.96,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 15,
+      "report_ids": [
+        348,
+        239,
+        2563,
+        1464,
+        1806,
+        1785,
+        390,
+        2444,
+        967,
+        2578,
+        2565,
+        2451
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12857,
+      "output_tokens": 210,
+      "seconds": 3.78,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 16,
+      "report_ids": [
+        1487,
+        1815,
+        456,
+        2408,
+        251,
+        1496,
+        1454,
+        1764,
+        1316,
+        1781
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12436,
+      "output_tokens": 160,
+      "seconds": 4.5,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 17,
+      "report_ids": [
+        87,
+        384,
+        2850,
+        1777,
+        293,
+        917,
+        2363,
+        242,
+        1899,
+        2507,
+        2022
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12189,
+      "output_tokens": 193,
+      "seconds": 2.9,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 18,
+      "report_ids": [
+        15,
+        32,
+        1719,
+        1808,
+        1872,
+        1841,
+        1871,
+        1835,
+        1511,
+        2459,
+        1795
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12441,
+      "output_tokens": 310,
+      "seconds": 5.89,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 19,
+      "report_ids": [
+        938,
+        1654,
+        176,
+        523,
+        1685,
+        1892,
+        1513,
+        297,
+        1471
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11991,
+      "output_tokens": 232,
+      "seconds": 6.57,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 20,
+      "report_ids": [
+        94,
+        1655,
+        506,
+        1658,
+        610,
+        1863,
+        3531,
+        2617,
+        2535
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11417,
+      "output_tokens": 349,
+      "seconds": 4.39,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 21,
+      "report_ids": [
+        1415,
+        203,
+        1633,
+        457,
+        1432,
+        1813,
+        1619,
+        3120,
+        3037
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12291,
+      "output_tokens": 337,
+      "seconds": 4.28,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 22,
+      "report_ids": [
+        270,
+        1732,
+        2853,
+        1884,
+        402,
+        2409,
+        1752,
+        2431,
+        1885,
+        1894,
+        2427
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12149,
+      "output_tokens": 178,
+      "seconds": 3.55,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 23,
+      "report_ids": [
+        19,
+        2644,
+        339,
+        2217,
+        488,
+        1870,
+        2426,
+        1693,
+        3200,
+        1794
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12245,
+      "output_tokens": 264,
+      "seconds": 4.63,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 24,
+      "report_ids": [
+        1576,
+        1814,
+        1787,
+        253,
+        1669,
+        1762,
+        1228,
+        1738,
+        2450,
+        2378
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12567,
+      "output_tokens": 193,
+      "seconds": 2.94,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 25,
+      "report_ids": [
+        1488,
+        438,
+        1773,
+        280,
+        21,
+        1459,
+        1534,
+        1840,
+        392,
+        1830
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12280,
+      "output_tokens": 240,
+      "seconds": 4.24,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 26,
+      "report_ids": [
+        1826,
+        1443,
+        1788,
+        1639,
+        1887,
+        1869,
+        1444,
+        682,
+        2581,
+        3826,
+        924
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12585,
+      "output_tokens": 207,
+      "seconds": 3.43,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 27,
+      "report_ids": [
+        84,
+        1701,
+        1642,
+        1694,
+        677,
+        2566,
+        2540,
+        2580,
+        2572,
+        1715,
+        3197
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12550,
+      "output_tokens": 193,
+      "seconds": 3.06,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 28,
+      "report_ids": [
+        1021,
+        2530,
+        674,
+        2410,
+        3272,
+        1811,
+        1904,
+        1545,
+        1906,
+        1696,
+        1700,
+        1399,
+        915
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12779,
+      "output_tokens": 164,
+      "seconds": 4.22,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 29,
+      "report_ids": [
+        1820,
+        1799,
+        247,
+        925,
+        541,
+        1659,
+        1705,
+        1852,
+        1451,
+        2545
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12414,
+      "output_tokens": 167,
+      "seconds": 2.56,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 30,
+      "report_ids": [
+        2195,
+        261,
+        1702,
+        2493,
+        3802,
+        529,
+        1435,
+        2453,
+        2415,
+        1842,
+        1643,
+        1427,
+        2456
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12663,
+      "output_tokens": 201,
+      "seconds": 3.59,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 31,
+      "report_ids": [
+        1816,
+        1837,
+        1445,
+        1843,
+        1901,
+        703,
+        2595,
+        1821,
+        1668,
+        2458
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11594,
+      "output_tokens": 247,
+      "seconds": 3.61,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 32,
+      "report_ids": [
+        81,
+        389,
+        361,
+        1343,
+        1698,
+        1531,
+        3907,
+        255,
+        3828,
+        1554
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11828,
+      "output_tokens": 239,
+      "seconds": 3.22,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 33,
+      "report_ids": [
+        263,
+        1594,
+        220,
+        221,
+        1812,
+        1747,
+        1838,
+        2115,
+        518
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12567,
+      "output_tokens": 218,
+      "seconds": 3.27,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 34,
+      "report_ids": [
+        962,
+        350,
+        829,
+        1822,
+        1708,
+        2542,
+        1714,
+        1587,
+        2372,
+        1679,
+        2436,
+        1335
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12872,
+      "output_tokens": 170,
+      "seconds": 3.58,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 35,
+      "report_ids": [
+        13,
+        59,
+        909,
+        1518,
+        887,
+        3784,
+        281,
+        3797,
+        2497,
+        2589,
+        2218,
+        1331,
+        1416,
+        2452
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12225,
+      "output_tokens": 253,
+      "seconds": 3.45,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 36,
+      "report_ids": [
+        88,
+        393,
+        910,
+        218,
+        3167,
+        1866,
+        948,
+        716,
+        3799,
+        273,
+        2543,
+        474
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12451,
+      "output_tokens": 184,
+      "seconds": 2.38,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 37,
+      "report_ids": [
+        115,
+        327,
+        3198,
+        519,
+        391,
+        1727,
+        1895,
+        1898,
+        1490,
+        1782
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11748,
+      "output_tokens": 170,
+      "seconds": 2.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 38,
+      "report_ids": [
+        1090,
+        246,
+        2622,
+        1208,
+        940,
+        1667,
+        1664,
+        1907,
+        2370,
+        2500
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11702,
+      "output_tokens": 210,
+      "seconds": 2.94,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 39,
+      "report_ids": [
+        80,
+        743,
+        878,
+        75,
+        244,
+        2241,
+        1684,
+        3233,
+        2627,
+        1653,
+        1796,
+        1578
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12863,
+      "output_tokens": 192,
+      "seconds": 3.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 40,
+      "report_ids": [
+        941,
+        1692,
+        252,
+        1476,
+        1739,
+        2800,
+        1540,
+        1577,
+        1666,
+        3794,
+        712,
+        1660,
+        2389,
+        48,
+        1631
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12454,
+      "output_tokens": 144,
+      "seconds": 2.9,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 41,
+      "report_ids": [
+        691,
+        1544,
+        1864,
+        1683,
+        1516,
+        316,
+        763,
+        1636,
+        2510,
+        1789,
+        1647,
+        3176,
+        2380
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12793,
+      "output_tokens": 166,
+      "seconds": 2.96,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 42,
+      "report_ids": [
+        1180,
+        131,
+        205,
+        1480,
+        2647,
+        1517,
+        949,
+        2387,
+        1853,
+        2457,
+        429
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12697,
+      "output_tokens": 222,
+      "seconds": 3.46,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 43,
+      "report_ids": [
+        3868,
+        672,
+        2437,
+        1819,
+        1710,
+        214,
+        1442,
+        1298,
+        2614,
+        2724,
+        1851
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12875,
+      "output_tokens": 206,
+      "seconds": 2.8,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 44,
+      "report_ids": [
+        89,
+        93,
+        444,
+        1703,
+        2438,
+        1734,
+        1763,
+        1778,
+        2564,
+        146,
+        1423
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12518,
+      "output_tokens": 271,
+      "seconds": 4.04,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 45,
+      "report_ids": [
+        223,
+        1127,
+        2464,
+        3999,
+        2894,
+        3161,
+        3766,
+        1888,
+        62,
+        1418,
+        1588,
+        1600,
+        3792,
+        2414
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12536,
+      "output_tokens": 199,
+      "seconds": 3.77,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 46,
+      "report_ids": [
+        204,
+        492,
+        419,
+        2479,
+        2759,
+        2603,
+        732,
+        3619,
+        1539,
+        2412
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12742,
+      "output_tokens": 182,
+      "seconds": 2.32,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 47,
+      "report_ids": [
+        880,
+        386,
+        559,
+        1704,
+        1618,
+        3009,
+        1797,
+        1729,
+        2004,
+        3781,
+        1706
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12502,
+      "output_tokens": 158,
+      "seconds": 3.62,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 48,
+      "report_ids": [
+        322,
+        388,
+        826,
+        110,
+        395,
+        1093,
+        517,
+        3236,
+        43,
+        2441
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12445,
+      "output_tokens": 213,
+      "seconds": 4.54,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 49,
+      "report_ids": [
+        483,
+        2813,
+        2428,
+        1479,
+        1379,
+        86,
+        2446,
+        1242,
+        45,
+        71,
+        1485,
+        1663,
+        1831,
+        1786
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12785,
+      "output_tokens": 243,
+      "seconds": 3.1,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 50,
+      "report_ids": [
+        897,
+        460,
+        731,
+        1880,
+        333,
+        1897,
+        1322,
+        1450,
+        1754,
+        1604,
+        428
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11973,
+      "output_tokens": 241,
+      "seconds": 3.72,
+      "failed": false,
+      "unparsed": false
+    }
+  ],
+  "usage_estimate": {
+    "prompt_tokens": 618546,
+    "output_tokens": 12427,
+    "cost_usd": 0.0681,
+    "note": "map 단계 호출의 토큰 추정치. reduce 단계는 포함하지 않는다."
+  },
+  "warnings": [],
+  "pruning": {
+    "question_en": "In the July report on CAISO lowering its estimate of California electricity refunds, compare the amounts claimed by the state, CAISO’s revised estimate submitted to FERC, the FERC administrative law judge’s projection, and the settlement proposal from power suppliers. Identify the parties, amounts, and nature of the three largest items.",
+    "n_batches_total": 275,
+    "stop_reason": "no_gain",
+    "gains": [
+      1778,
+      1778
+    ],
+    "order_seconds": 3.1
+  }
+}

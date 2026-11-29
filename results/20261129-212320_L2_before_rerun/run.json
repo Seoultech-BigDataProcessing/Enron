@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-29T21:39:18+09:00",
+  "settings": {
+    "community_level": 2,
+    "dynamic": false,
+    "response_type": "Multiple Paragraphs",
+    "plain": "mixed",
+    "data_dir": null,
+    "model": "gpt-6-luna",
+    "call_args": {
+      "service_tier": "default"
+    }
+  },
+  "graphrag_version": "3.3.0",
+  "n_selected": 15,
+  "questions_file": "D:\\git\\bigdata\\docs\\questions_b_2001.md",
+  "usd_per_mtok": 0.108,
+  "note": "토큰은 map 단계 호출의 추정치로 실제보다 몇 % 낮다(reduce 단계 제외). 비용은 이 토큰에 캐시 없는 단가를 곱한 값이라 프롬프트 캐시가 적용되면 실제는 더 낮다. 정확한 사용량은 실행이 끝날 때 enron/logs/query.log 끝에 남는 Metrics 블록(이번 실행 전체 합계)과 OpenAI 콘솔(cached 입력 토큰 포함)에서 본다.",
+  "updated_at": "2026-11-29T22:16:03+09:00",
+  "totals": {
+    "done": 15,
+    "answered": 14,
+    "no_data": 1,
+    "est_prompt_tokens": 51461685,
+    "est_output_tokens": 1363834,
+    "est_cost_usd": 5.71,
+    "seconds": 965.9
+  },
+  "prompt_modes": {
+    "공통 지시문 + 유형별 지시문 + 질문": "Q03, Q06, …, Q30 (10문항)",
+    "질문만 (--plain)": "Q33, Q36, Q39, Q42, Q45"
+  },
+  "method": "작업 전 방식 재실행 (자연 변동과 같은 날의 속도 기준). 세 문항마다 하나인 15문항을 작업 후 실행과 같은 날 같은 노트북에서 번갈아 실행했다",
+  "query_log_metrics": {
+    "note": "enron/logs/query.log의 Metrics 블록을 실행마다 옮겼다 (query.log는 저장소에 올라가지 않는다). total은 완성 모델(gpt) 블록의 합이다. 최종 reduce(스트리밍) 호출은 토큰이 잡히지 않는다.",
+    "runs": [
+      {
+        "questions": "Q03, Q06, Q09, Q12, Q15, Q18, Q21, Q24, Q27, Q30",
+        "logged_at": "2026-11-29 21:47:35",
+        "model": "openai/gpt-6-luna",
+        "attempted_request_count": 2769,
+        "successful_response_count": 2769,
+        "failed_response_count": 0,
+        "streaming_responses": 9,
+        "responses_with_tokens": 2760,
+        "prompt_tokens": 34953718,
+        "completion_tokens": 1026636,
+        "total_tokens": 35980354,
+        "compute_duration_seconds": 9066.156556129456
+      },
+      {
+        "questions": "Q33, Q36, Q39, Q42, Q45",
+        "logged_at": "2026-11-29 22:16:03",
+        "model": "openai/gpt-6-luna",
+        "attempted_request_count": 1385,
+        "successful_response_count": 1385,
+        "failed_response_count": 0,
+        "streaming_responses": 5,
+        "responses_with_tokens": 1380,
+        "prompt_tokens": 17128823,
+        "completion_tokens": 1165490,
+        "total_tokens": 18294313,
+        "compute_duration_seconds": 9781.935305833817
+      }
+    ],
+    "total": {
+      "requests": 4154,
+      "failed": 0,
+      "prompt_tokens": 52082541,
+      "completion_tokens": 2192126
+    }
+  }
+}

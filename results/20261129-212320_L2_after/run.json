@@ -1,0 +1,132 @@
+{
+  "created_at": "2026-11-29T21:23:30+09:00",
+  "settings": {
+    "community_level": 2,
+    "dynamic": false,
+    "response_type": "Multiple Paragraphs",
+    "plain": "mixed",
+    "data_dir": null,
+    "model": "gpt-6-luna",
+    "call_args": {
+      "service_tier": "default"
+    },
+    "pruning": {
+      "wave": 25,
+      "window": 25,
+      "gain": 0.01,
+      "rrf_k": 60
+    }
+  },
+  "graphrag_version": "3.3.0",
+  "n_selected": 45,
+  "questions_file": "D:\\git\\bigdata\\docs\\questions_b_2001.md",
+  "usd_per_mtok": 0.108,
+  "note": "토큰은 map 단계 호출의 추정치로 실제보다 몇 % 낮다(reduce 단계 제외). 비용은 이 토큰에 캐시 없는 단가를 곱한 값이라 프롬프트 캐시가 적용되면 실제는 더 낮다. 정확한 사용량은 실행이 끝날 때 enron/logs/query.log 끝에 남는 Metrics 블록(이번 실행 전체 합계)과 OpenAI 콘솔(cached 입력 토큰 포함)에서 본다.",
+  "updated_at": "2026-11-29T22:07:49+09:00",
+  "totals": {
+    "done": 45,
+    "answered": 40,
+    "no_data": 5,
+    "est_prompt_tokens": 50397121,
+    "est_output_tokens": 1739949,
+    "est_cost_usd": 5.63,
+    "seconds": 2107.9
+  },
+  "prompt_modes": {
+    "공통 지시문 + 유형별 지시문 + 질문": "Q01~Q30",
+    "질문만 (--plain)": "Q31~Q45"
+  },
+  "method": "작업 후 방식 (가지치기와 조기 멈춤, run_questions.py --pruning). 2026-11-29에 윈도우 노트북에서 전원을 연결하고 실행했다",
+  "query_log_metrics": {
+    "note": "enron/logs/query.log의 Metrics 블록을 실행마다 옮겼다 (query.log는 저장소에 올라가지 않는다). total은 완성 모델(gpt) 블록의 합이다. 최종 reduce(스트리밍) 호출은 토큰이 잡히지 않는다. 작업 후 방식은 문항마다 번역 호출 1번(완성 모델)과 임베딩 요청 1번이 더 있다. 첫 실행은 작업 전 기록의 28문항 합계와 비교할 수 있게 같은 28문항을 한 번에 돌렸다.",
+    "runs": [
+      {
+        "questions": "Q01, Q03~Q09, Q11~Q30",
+        "logged_at": "2026-11-29 21:38:18",
+        "model": "openai/text-embedding-3-small",
+        "attempted_request_count": 28,
+        "successful_response_count": 28,
+        "failed_response_count": 0,
+        "streaming_responses": 0,
+        "responses_with_tokens": 28,
+        "prompt_tokens": 1577,
+        "total_tokens": 1577,
+        "compute_duration_seconds": 8.78352427482605
+      },
+      {
+        "questions": "Q01, Q03~Q09, Q11~Q30",
+        "logged_at": "2026-11-29 21:38:18",
+        "model": "openai/gpt-6-luna",
+        "attempted_request_count": 1902,
+        "successful_response_count": 1902,
+        "failed_response_count": 0,
+        "streaming_responses": 24,
+        "responses_with_tokens": 1878,
+        "prompt_tokens": 23250688,
+        "completion_tokens": 835554,
+        "total_tokens": 24086242,
+        "compute_duration_seconds": 7214.512284755707
+      },
+      {
+        "questions": "Q02, Q10",
+        "logged_at": "2026-11-29 21:39:14",
+        "model": "openai/text-embedding-3-small",
+        "attempted_request_count": 2,
+        "successful_response_count": 2,
+        "failed_response_count": 0,
+        "streaming_responses": 0,
+        "responses_with_tokens": 2,
+        "prompt_tokens": 69,
+        "total_tokens": 69,
+        "compute_duration_seconds": 0.6382386684417725
+      },
+      {
+        "questions": "Q02, Q10",
+        "logged_at": "2026-11-29 21:39:14",
+        "model": "openai/gpt-6-luna",
+        "attempted_request_count": 103,
+        "successful_response_count": 103,
+        "failed_response_count": 0,
+        "streaming_responses": 1,
+        "responses_with_tokens": 102,
+        "prompt_tokens": 1258668,
+        "completion_tokens": 28209,
+        "total_tokens": 1286877,
+        "compute_duration_seconds": 280.42236852645874
+      },
+      {
+        "questions": "Q31~Q45",
+        "logged_at": "2026-11-29 22:07:49",
+        "model": "openai/text-embedding-3-small",
+        "attempted_request_count": 15,
+        "successful_response_count": 15,
+        "failed_response_count": 0,
+        "streaming_responses": 0,
+        "responses_with_tokens": 15,
+        "prompt_tokens": 193,
+        "total_tokens": 193,
+        "compute_duration_seconds": 7.581096410751343
+      },
+      {
+        "questions": "Q31~Q45",
+        "logged_at": "2026-11-29 22:07:49",
+        "model": "openai/gpt-6-luna",
+        "attempted_request_count": 2155,
+        "successful_response_count": 2155,
+        "failed_response_count": 0,
+        "streaming_responses": 15,
+        "responses_with_tokens": 2140,
+        "prompt_tokens": 26319976,
+        "completion_tokens": 1818217,
+        "total_tokens": 28138193,
+        "compute_duration_seconds": 15386.058732271194
+      }
+    ],
+    "total": {
+      "requests": 4160,
+      "failed": 0,
+      "prompt_tokens": 50829332,
+      "completion_tokens": 2681980
+    }
+  }
+}

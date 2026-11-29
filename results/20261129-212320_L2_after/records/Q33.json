@@ -1,0 +1,2809 @@
+{
+  "id": "Q33",
+  "topic": "엔론과 얽힌 에너지 기업",
+  "section": "상위 몇 개 (포괄)",
+  "question": "엔론과 그 자회사를 빼면 가장 자주 등장하는 에너지 기업 세 곳은 어디인가?",
+  "prompt": "엔론과 그 자회사를 빼면 가장 자주 등장하는 에너지 기업 세 곳은 어디인가?",
+  "settings": {
+    "community_level": 2,
+    "dynamic": false,
+    "response_type": "Multiple Paragraphs",
+    "plain": true,
+    "data_dir": null,
+    "model": "gpt-6-luna",
+    "call_args": {
+      "service_tier": "default"
+    },
+    "pruning": {
+      "wave": 25,
+      "window": 25,
+      "gain": 0.01,
+      "rrf_k": 60
+    }
+  },
+  "started_at": "2026-11-29T21:49:58+09:00",
+  "seconds": 64.3,
+  "status": "answered",
+  "response": "제공된 요약에는 기업별 전체 등장 횟수가 집계되어 있지 않아, 엔론과 자회사를 제외한 상위 세 곳을 정확히 순위화하기는 어렵습니다.\n\n반복적으로 확인되는 기업으로는 **Southern California Edison(SCE)**과 **PG&E**가 가장 뚜렷합니다. SCE는 캘리포니아 전력 위기와 규제·요금 사안 등 여러 맥락에서 언급되며 [Data: Reports (81, 238, 457, 2853, 3784, +more)], PG&E도 파산·재편, 규제 분쟁, 전력시장 관련 내용에서 반복해서 등장합니다 [Data: Reports (1415, 1654, 252, 2415, 528)].\n\n다만 세 번째 기업은 요약에서 제시되는 후보가 서로 달라 신뢰성 있게 특정할 수 없습니다. 따라서 자료만으로는 **SCE와 PG&E를 주요 반복 등장 기업으로 꼽을 수 있지만, 세 번째와 정확한 순위는 확정할 수 없습니다.**",
+  "cited": {
+    "by_kind": {
+      "Reports": [
+        81,
+        238,
+        457,
+        2853,
+        3784,
+        1415,
+        1654,
+        252,
+        2415,
+        528
+      ]
+    },
+    "has_more": true
+  },
+  "context": {
+    "n_reports": 1119,
+    "n_batches": 100,
+    "n_batches_failed": 0,
+    "n_batches_unparsed": 0,
+    "n_key_points": 103
+  },
+  "key_points": [
+    {
+      "analyst": 9,
+      "score": 100,
+      "answer": "제공된 보고서 요약에서 반복적으로 등장하는 기업 가운데 가장 두드러지는 곳은 Southern California Edison(SCE)입니다. Enron 관련 규제·상업 사안, PG&E 관련 분쟁, 캘리포니아 에너지 위기와 로스앤젤레스의 전력 정책, 채권자 사안 등 여러 맥락에서 언급됩니다. [Data: Reports (81, 238, 457, 2853, 3784)]"
+    },
+    {
+      "analyst": 19,
+      "score": 100,
+      "answer": "표에는 기업별 언급 횟수가 집계되어 있지 않아 엄밀한 빈도 순위는 확정할 수 없습니다. 다만 제공된 서술에서 반복적으로 중심에 등장하는 비(非)엔론 에너지 기업은 Southern California Edison(SCE), Reliant, Reliance Industries로 볼 수 있습니다. [Data: Reports (261, 438, 429)]"
+    },
+    {
+      "analyst": 20,
+      "score": 100,
+      "answer": "제공된 표의 요약에서 엔론 및 자회사를 제외하고 반복적으로 확인되는 에너지 기업은 El Paso, PG&E, Southern California Edison입니다. El Paso는 캘리포니아 가스시장·규제 관련 내용과 휴스턴 기업 주소 기록에 등장하고, PG&E와 Southern California Edison은 CPUC의 요금·규제 관련 기록에 반복해서 언급됩니다. 다만 표에는 기업별 전체 등장 횟수가 제시되어 있지 않아, 순위는 제공된 요약에서의 반복성을 기준으로 한 것입니다. [Data: Reports (19, 267, 3946)]"
+    },
+    {
+      "analyst": 21,
+      "score": 100,
+      "answer": "제공된 보고서 요약에서 반복적으로 등장하는 비(非)엔론 에너지 기업은 PG&E, Southern California Edison(SCE), Reliant Energy입니다. 등장 횟수의 정확한 집계는 자료에 없으므로, 이는 보고서 간 반복 등장 여부를 기준으로 한 답변입니다. [Data: Reports (88, 1327, 1785, 693)]"
+    },
+    {
+      "analyst": 22,
+      "score": 100,
+      "answer": "제공된 자료에서 Enron 및 그 자회사를 제외하고 반복적으로 다뤄지는 에너지 기업은 El Paso, NRG Energy, Northwest Natural Gas로 보입니다. El Paso는 캘리포니아 가스시장 및 FERC 절차와 관련해, NRG는 워싱턴주 전력 공급 협상과 발전소 인수와 관련해, Northwest Natural Gas는 Portland General Electric 인수 제안과 관련해 여러 차례 언급됩니다. 다만 자료에는 기업별 원문 언급 횟수가 따로 집계되어 있지 않아 정확한 순위는 확인할 수 없습니다. [Data: Reports (3198, 673, 350)]"
+    },
+    {
+      "analyst": 23,
+      "score": 100,
+      "answer": "표에는 기업별 등장 횟수가 별도로 집계되어 있지 않아 정확한 빈도 순위를 확정할 수는 없습니다. 다만 제공된 내용에서 두드러지는 비(非)엔론계 에너지 기업으로는 Southern Co., Portland General Electric(PGE), Southern California Edison(Edison International)이 확인됩니다. [Data: Reports (2525, 2239, 289, 2651)]"
+    },
+    {
+      "analyst": 26,
+      "score": 100,
+      "answer": "제공된 보고서에서 반복적으로 확인되는 에너지 기업은 PG&E, Dynegy, Southern California Edison(SCE)입니다. 다만 보고서별 기업 언급 횟수의 정량 집계는 제공되지 않아, 정확한 순위라기보다 자료에 나타난 반복성과 두드러짐을 기준으로 한 답입니다. [Data: Reports (1615, 897, 825, 2177, 2206, +more)]"
+    },
+    {
+      "analyst": 29,
+      "score": 100,
+      "answer": "제공된 표에서 엔론 및 자회사를 제외하고 반복적으로 확인되는 에너지 기업은 TransAlta, Allegheny Energy, Dominion으로 보입니다. TransAlta는 Alberta의 PPA 관련 내용과 캘거리 기반 전력 판매 기업으로, Allegheny Energy는 에너지 시장 행사 및 FTC 의견 제출자로, Dominion은 기업 간 논의와 의무적 주식 발행 거래 관련 맥락에서 등장합니다. 다만 표에는 기업별 출현 횟수가 집계되어 있지 않아 엄밀한 빈도 순위까지 확인할 수는 없습니다. [Data: Reports (3990, 1636, 2303, 1285, 2766)]"
+    },
+    {
+      "analyst": 34,
+      "score": 100,
+      "answer": "제공된 보고서에서 반복적으로 언급되는 비(非)엔론계 에너지 기업 세 곳은 Southern California Edison(SCE), El Paso Corp., Bonneville Power Administration(BPA)입니다. SCE는 캘리포니아 전력 위기와 구제 논의에서, El Paso는 캘리포니아 가스 인프라 및 용량 계약 분쟁에서, BPA는 태평양 북서부 전력 공급·송전 문제에서 두드러집니다. 다만 표에는 기업별 출현 횟수의 집계가 없어, 이 순위는 보고서 서술에서의 반복성과 비중을 기준으로 한 것입니다. [Data: Reports (1776, 1866, 2563)]"
+    },
+    {
+      "analyst": 35,
+      "score": 100,
+      "answer": "제공된 표의 요약문에서 반복적으로 언급되는 에너지 기업은 AEP, Tacoma Power, Arizona Public Service(APS)입니다. 다만 표에는 기업별 전체 언급 횟수가 제시되어 있지 않아, 이 순위는 제공된 요약문에서의 등장 빈도를 기준으로 한 판단입니다. [Data: Reports (1225, 3778, 2827)]"
+    },
+    {
+      "analyst": 39,
+      "score": 100,
+      "answer": "제공된 표에는 기업별 전체 출현 횟수나 순위가 없어 가장 자주 등장하는 세 곳을 정확히 확정할 수 없습니다. 여러 보고서에서 반복 확인되는 비(非)엔론 에너지 기업으로는 El Paso와 Dabhol Power Co.가 있지만, 자료만으로 세 번째 기업을 신뢰성 있게 고르기는 어렵습니다. [Data: Reports (2284, 2315, 2316, 2670, 3826)]"
+    },
+    {
+      "analyst": 42,
+      "score": 100,
+      "answer": "제공된 표의 서술에서 엔론 및 그 자회사를 제외하고 반복적으로 등장하는 에너지 기업·전력사업자는 Petrobras, BG Group, Maharashtra State Electricity Board(MSEB)입니다. Petrobras와 BG Group은 브라질 가스관 접근·공급 및 인도 자산 거래 관련 기록에서 자주 언급되고, MSEB는 Dabhol 발전소의 전력 구매·대금 분쟁의 핵심 당사자로 반복 등장합니다. 다만 표에는 기업별 전체 언급 횟수가 수치로 제시되어 있지 않습니다. [Data: Reports (607, 2683)]"
+    },
+    {
+      "analyst": 44,
+      "score": 100,
+      "answer": "제공된 보고서에서 엔론과 그 자회사를 제외하면 PG&E가 가장 자주 등장합니다. 파산·재편, 규제 분쟁, 직접접근 정책 및 전력시장 관련 맥락에서 반복적으로 언급됩니다 [Data: Reports (1415, 1654, 252, 2415, 528)]."
+    },
+    {
+      "analyst": 56,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론 및 자회사를 제외한 기업별 등장 횟수 집계가 없어, 가장 자주 등장하는 세 곳을 정확한 순위로 확정할 수 없습니다. 다만 자료에서 두드러지게 다뤄지는 기업으로는 엘패소 내추럴 가스, 서던 캘리포니아 에디슨, NRG 에너지가 있습니다. [Data: Reports (1816, 2510, 3777)]"
+    },
+    {
+      "analyst": 57,
+      "score": 100,
+      "answer": "제공된 자료만으로는 엔론과 자회사를 제외한 ‘가장 자주 등장하는’ 에너지 기업 세 곳을 확정할 수 없습니다. 반복해서 확인되는 곳은 Maharashtra State Electricity Board(MSEB)이며, Dabhol 분쟁 관련 두 보고서에 등장합니다. 그 밖에 AEP, Exxon Mobil, NewPower, PG&E, Southern California Edison 등은 각기 자료에 나오지만, 제공된 보고서에는 이들 사이의 전체 언급 횟수나 확정적인 순위를 비교할 정보가 없습니다. [Data: Reports (2736, 2681, 1238, 1934, 1359, +more)]"
+    },
+    {
+      "analyst": 58,
+      "score": 100,
+      "answer": "제공된 보고서 서술에서 반복 언급된 횟수를 기준으로 보면, 엔론 및 자회사를 제외한 상위 세 곳은 EOTT Energy Partners/EOTT Energy Corp, Entergy, ComEd로 보입니다. 다만 표에는 기업별 언급 횟수가 별도로 집계되어 있지 않아 순위는 서술 내 반복 언급을 바탕으로 한 추정입니다. [Data: Reports (2632, 2388, 1321)]"
+    },
+    {
+      "analyst": 62,
+      "score": 100,
+      "answer": "제공된 표에는 기업별 언급 횟수가 집계되어 있지 않아, 엔론과 자회사를 제외한 ‘가장 자주 등장하는’ 세 기업을 확정적으로 순위화할 수는 없습니다. 보고서 서술에서 반복적으로 다뤄지는 기업으로는 AES, Kinder Morgan, Consumers Energy를 꼽을 수 있습니다 [Data: Reports (3541, 1379)]."
+    },
+    {
+      "analyst": 63,
+      "score": 100,
+      "answer": "제공된 표의 설명에서 반복적으로 등장하는 비(非)엔론 계열 에너지 기업은 SoCalGas, Maharashtra State Electricity Board(MSEB), ComEd입니다. 다만 표에는 기업별 언급 횟수가 별도로 집계되어 있지 않으므로, 이는 제공된 설명에서의 상대적 반복성을 기준으로 한 답입니다. [Data: Reports (260, 2737, 1077)]"
+    },
+    {
+      "analyst": 65,
+      "score": 100,
+      "answer": "제공된 자료는 주제별 보고서 요약이며 기업별 전체 등장 횟수를 집계한 표가 아니므로, 엔론 및 자회사를 제외한 상위 세 곳을 확정할 수는 없습니다. 보고서 간 반복 등장만 기준으로 보면 Reliant가 두 보고서(2479, 2762)에 나타나 가장 자주 확인되며, 그 밖의 기업들은 대체로 한 보고서씩 등장해 공동 순위입니다. 예를 들어 AES와 Northwest Natural Gas가 각각 한 보고서에 등장합니다. [Data: Reports (2479, 2762, 430, 2225)]"
+    },
+    {
+      "analyst": 68,
+      "score": 100,
+      "answer": "보고서별 등장 여부를 기준으로 하면 Southern California Edison(SCE)이 가장 자주 확인됩니다. 1632, 1592, 2245번 보고서에 등장합니다. 다만 그다음 순위는 여러 기업이 각각 한 보고서에만 나와 공동순위이므로, 정확한 2·3위를 하나씩 특정할 수 없습니다 [Data: Reports (1632, 1592, 2245)]."
+    },
+    {
+      "analyst": 74,
+      "score": 100,
+      "answer": "제공된 보고서에서 가장 자주 등장하는 기업은 Southern California Edison(SCE, Edison)입니다. 캘리포니아 에너지 법안·협상, Enron 관련 상업적 논의, 비상 전력 소송과 별도의 Edison 합의 절차에 반복해서 언급됩니다 [Data: Reports (1814, 835, 1807)]."
+    },
+    {
+      "analyst": 76,
+      "score": 100,
+      "answer": "제공된 보고서에서 가장 두드러지게 등장하는 에너지 기업은 Calpine Corp., San Diego Gas & Electric(SDG&E), Pacific Gas & Electric(PG&E)입니다. Calpine은 캘리포니아 장기 전력계약과 발전소 사업의 중심 기업으로, SDG&E와 PG&E는 전력 위기 당시의 주정부 전력 구매 및 관련 계약·비용 논의에서 반복적으로 언급됩니다. 다만 표에는 기업별 등장 횟수가 별도로 집계되어 있지 않아 정확한 순위나 횟수는 확인할 수 없습니다. [Data: Reports (1896, 1694)]"
+    },
+    {
+      "analyst": 80,
+      "score": 100,
+      "answer": "제공된 보고서 요약에서 엔론 및 그 자회사를 제외하고 반복 언급된 에너지 기업·기관은 Sempra, OPGC, GRIDCO 순으로 가장 두드러집니다. 다만 표에는 기업별 정확한 등장 횟수가 따로 제시되어 있지 않아, 이는 요약문에서의 언급 빈도에 따른 판단입니다. [Data: Reports (1517, 2727)]"
+    },
+    {
+      "analyst": 82,
+      "score": 100,
+      "answer": "제공된 표에는 기업별 등장 횟수나 빈도순 목록이 없어, 엔론과 자회사를 제외한 상위 세 곳을 확정할 수 없습니다. 표에서 별도 에너지 기업으로 확인되는 AES, Dynegy, Alkane Energy는 각각 관련 보고서에 등장하지만, 이 자료만으로 이들이 가장 자주 등장한다고 단정할 수는 없습니다 [Data: Reports (2700, 1186, 3376)]."
+    },
+    {
+      "analyst": 93,
+      "score": 100,
+      "answer": "자료에는 기업별 언급 횟수가 따로 집계되어 있지 않아 정확한 순위를 확정할 수는 없습니다. 다만 엔론 및 자회사를 제외하고 보고서에서 반복적으로 다뤄지거나 중심적으로 등장하는 에너지 기업은 TXU, Dynegy, Pinnacle West Capital Corp.로 보입니다. TXU는 텍사스 전력시장·규제·운영 기록의 중심이며, Dynegy는 엔론 통합 및 주식옵션 관련 기록에, Pinnacle West는 애리조나 발전소 개발 관련 기록에 등장합니다. [Data: Reports (699, 1051, 1123, 520)]"
+    },
+    {
+      "analyst": 96,
+      "score": 100,
+      "answer": "제공된 자료에서 반복적으로 등장하는 비(非)엔론 에너지 기업 세 곳은 Cinergy, AEP, Pan-Canadian Energy Services입니다. Cinergy는 시장 활동·규제 관련 설명에서 두드러지고, AEP는 시장개발기간과 시장기반요금 가능성 관련 내용에, Pan-Canadian은 DWR과 체결한 천연가스 공급 계약에 언급됩니다. 다만 자료가 요약문 형태여서 정확한 언급 횟수에 따른 순위까지는 확정하기 어렵습니다 [Data: Reports (1228, 3256)]."
+    },
+    {
+      "analyst": 98,
+      "score": 100,
+      "answer": "보고서별 기업 언급 횟수나 전체 순위는 제공되지 않아, Enron 및 자회사를 제외한 상위 세 곳을 확정할 수 없습니다. Dynegy 외에 세 번째로 가장 자주 등장하는 기업도 자료만으로는 판별하기 어렵습니다."
+    },
+    {
+      "analyst": 100,
+      "score": 100,
+      "answer": "표의 보고서 요약에서 반복적으로 확인되는 세 곳은 PG&E, Southern California Edison(SCE), Tennessee Valley Authority(TVA)입니다. PG&E는 CPUC·DWR 관련 사안과 주 전력위기 및 파산절차 자료에 등장하고, SCE는 CPUC 관련 사안과 전력대금·파산 분쟁 자료에, TVA는 DOE 관련 자료와 발전 프로젝트 자료에 등장합니다. 다만 표에는 기업별 등장 횟수 집계가 없어 정확한 순위나 횟수는 확인할 수 없습니다. [Data: Reports (1594, 1685, 1797, 2174, 314)]"
+    },
+    {
+      "analyst": 5,
+      "score": 95,
+      "answer": "제공된 표에는 기업별 등장 횟수가 집계되어 있지 않아 상위 세 곳의 순위를 확정할 수는 없습니다. 다만 Enron 및 자회사를 제외하면 Dynegy가 여러 보고서에 등장하고, Reliant도 두 보고서에서 확인됩니다. 세 번째 기업은 Coastal와 El Paso Energy 등이 각각 한 보고서에 언급되어 있어, 이 자료만으로 하나를 특정하기 어렵습니다. [Data: Reports (353, 415, 2217)]"
+    },
+    {
+      "analyst": 37,
+      "score": 95,
+      "answer": "엔론 및 그 자회사를 제외하면 Calpine이 가장 자주 등장합니다. 캘리포니아 위기 대응, PG&E와의 전력 공급·채권 관계, DOE 정책 관련 내용, 장기 전력계약에서 언급됩니다. [Data: Reports (1788, 488, 297, 277)]"
+    },
+    {
+      "analyst": 48,
+      "score": 95,
+      "answer": "제공된 요약표에서 엔론 및 자회사를 제외하면 Southern California Edison(SCE/Edison)이 가장 자주 확인됩니다. 캘리포니아 규제·요금·직접접속 논의와 AP 및 기타 보도 관련 내용에 반복해서 등장합니다 [Data: Reports (251, 253, 886, 2282, 432)]."
+    },
+    {
+      "analyst": 66,
+      "score": 95,
+      "answer": "제공된 자료에서 가장 자주 등장하는 에너지 기업은 EDF(EdF)로 보입니다. 유럽 에너지시장 경쟁·규제 사안과 관련된 보고서에서 여러 차례 언급되고, 다른 보고서에서도 EdF 관련 사안이 다뤄집니다 [Data: Reports (3362, 1086)]."
+    },
+    {
+      "analyst": 94,
+      "score": 95,
+      "answer": "제공된 보고서에서 확인되는 보고서 수를 기준으로 하면 Southern California Edison(SCE/Edison)이 가장 자주 등장합니다. 캘리포니아 전력 정책, California Call 관련 규제 사안, PUC와의 rate proceedings 등 세 보고서에서 다뤄집니다 [Data: Reports (1698, 876, 1741)]."
+    },
+    {
+      "analyst": 3,
+      "score": 90,
+      "answer": "제공된 요약문에서 반복적으로 다뤄지는 비(非)엔론 에너지 기업 세 곳은 Dynegy, Duke Energy, SDG&E입니다. Dynegy는 엔론과의 합병 및 에너지시장 관련 사안에서, Duke Energy는 캘리포니아 전력 공급과 시장조사에서, SDG&E는 캘리포니아 전력·가스 요금과 운영 논의에서 등장합니다. 다만 표에는 기업별 언급 횟수가 따로 제시되지 않아 정확한 빈도 순위는 확인할 수 없으며, SoCalGas도 반복적으로 언급됩니다. [Data: Reports (176, 276, 4)]"
+    },
+    {
+      "analyst": 6,
+      "score": 90,
+      "answer": "제공된 보고서 요약에서 반복 출현하는 기업을 기준으로 보면 PG&E와 Royal Dutch/Shell이 자주 등장합니다. 세 번째 자리는 TotalFinaElf와 Marathon Oil Canada가 모두 South Ghawar 및 Red Sea 관련 보고서에 등장해 동률이므로, 자료만으로는 이 둘 중 하나를 유일한 3위로 정할 수 없습니다. [Data: Reports (1203, 367, 2338, 2340)]"
+    },
+    {
+      "analyst": 8,
+      "score": 90,
+      "answer": "제공된 표에는 기업별 실제 언급 횟수 집계가 없어 정확한 순위를 확정할 수는 없습니다. 다만 엔론 및 자회사를 제외하고 요약에서 가장 두드러지게 반복 등장하는 에너지 기업 세 곳은 ComEd, Southern California Edison, Consumers Energy입니다. ComEd는 일리노이 에너지·규제 관련 보고서에서, Southern California Edison은 캘리포니아 전력 위기 및 관련 보도에서, Consumers Energy는 미시간 규제 절차 관련 보고서에서 반복적으로 다뤄집니다. [Data: Reports (219, 274, 416, 231, 218)]"
+    },
+    {
+      "analyst": 9,
+      "score": 90,
+      "answer": "PG&E(Pacific Gas and Electric Company)는 Enron과의 PX 크레딧·채권 분쟁 및 캘리포니아 에너지 위기 당시의 파산·재편 사안에서 반복적으로 다뤄집니다. [Data: Reports (81, 238)]"
+    },
+    {
+      "analyst": 10,
+      "score": 90,
+      "answer": "제공된 표에는 기업별 실제 등장 횟수가 집계되어 있지 않아 정확한 상위 3곳을 확정할 수는 없습니다. 보고서 요약에서 여러 보고서에 걸쳐 확인되는 기업은 PG&E와 TXU이며, Shell도 별도 보고서에서 반복적으로 언급됩니다. 따라서 이 자료만으로 꼽을 수 있는 후보 세 곳은 PG&E, TXU, Shell입니다. [Data: Reports (108, 1260, 2493, 661, 2666)]"
+    },
+    {
+      "analyst": 14,
+      "score": 90,
+      "answer": "제공된 보고서에서 회사가 등장하는 보고서 수를 기준으로 보면, Enron 및 그 자회사를 제외한 에너지 기업 가운데 PG&E가 가장 넓게 등장합니다(보고서 203, 830, 209). 다음으로 Cinergy와 SCE가 각각 두 보고서에 등장해 공동으로 그 뒤를 잇습니다. 따라서 세 곳을 꼽으면 PG&E, Cinergy, SCE입니다. 다만 표에는 기업별 실제 언급 횟수가 집계되어 있지 않아, 보고서 안의 반복 언급 횟수 기준 순위와는 다를 수 있습니다. [Data: Reports (203, 830, 209, 216, 1308)]"
+    },
+    {
+      "analyst": 26,
+      "score": 90,
+      "answer": "PG&E는 캘리포니아 전력위기와 재정 압박, 샌프란시스코의 공공전력 논의, PUC 관련 규제 제출 및 계약 문제 등 여러 보고서에서 등장합니다. [Data: Reports (1615, 897, 825)]"
+    },
+    {
+      "analyst": 27,
+      "score": 90,
+      "answer": "제공된 자료에서 엔론 계열을 제외하고 반복적으로 확인되는 에너지 기업은 Reliant Energy/Reliant Resources입니다. 캘리포니아 전력 위기와 엔론과의 거래 관계를 다룬 두 보고서에 등장합니다. [Data: Reports (1808, 2328)]"
+    },
+    {
+      "analyst": 28,
+      "score": 90,
+      "answer": "제공된 자료에서 엔론 및 그 자회사를 제외하면 자주 등장하는 에너지 기업 세 곳은 PG&E, Reliant, Chevron입니다. PG&E는 캘리포니아 에너지 위기와 유틸리티 신용 위험 관련 자료에, Reliant는 캘리포니아 발전·전력시장 자료에, Chevron은 가스 파이프라인 관련 자료에 반복해서 등장합니다. 다만 자료에는 전체 등장 횟수의 집계가 없어 정확한 순위까지는 확인할 수 없습니다. [Data: Reports (1787, 2189, 2759, 3174)]"
+    },
+    {
+      "analyst": 30,
+      "score": 90,
+      "answer": "자료에 기업별 언급 횟수나 정확한 순위가 제시되어 있지는 않습니다. 다만 여러 보고서에 반복해서 등장하는 기업을 기준으로 보면 SDG&E, Sempra Energy, PG&E가 가장 유력한 세 곳입니다. Southern California Edison도 여러 보고서에서 언급되어 PG&E와 세 번째 자리를 단정적으로 구분하기는 어렵습니다. [Data: Reports (269, 1616, 1695)]"
+    },
+    {
+      "analyst": 31,
+      "score": 90,
+      "answer": "제공된 표에서 엔론 및 자회사를 제외하고 반복적으로 확인되는 에너지 기업 세 곳은 Southern California Edison(SCE), PG&E, PacifiCorp입니다. SCE와 PG&E는 각각 두 보고서에서 언급되고, PacifiCorp은 캘리포니아 전력 계약 관련 보고서에서 반복적으로 다뤄집니다. 다만 표에는 기업별 언급 횟수가 집계되어 있지 않아 정확한 빈도 순위, 특히 세 번째 기업의 순위는 확정할 수 없습니다. [Data: Reports (1576, 1208, 293)]"
+    },
+    {
+      "analyst": 36,
+      "score": 90,
+      "answer": "엔론과 그 자회사를 제외하면, 제공된 보고서 요약에서 가장 두드러지게 반복 등장하는 에너지 기업은 Calpine, Dabhol Power Company, PG&E입니다. 다만 표에는 기업별 정확한 언급 횟수가 별도로 집계되어 있지 않으므로, 이는 요약문에서 확인되는 반복성과 비중을 기준으로 한 답변입니다. [Data: Reports (292, 2644, 1426)]"
+    },
+    {
+      "analyst": 41,
+      "score": 90,
+      "answer": "제공된 보고서에서 엔론 및 자회사를 제외하고 반복적으로 언급되는 에너지 기업은 PG&E, UI(United Illuminating), NSTAR입니다. 다만 보고서별 요약에는 개별 기업의 정확한 언급 횟수가 집계되어 있지 않으며, CMP도 EPMI 관련 두 보고서에 등장하므로 이 세 곳이 엄밀한 빈도순 상위 3위라고 단정하기는 어렵습니다. [Data: Reports (384, 2437, 1777)]"
+    },
+    {
+      "analyst": 44,
+      "score": 90,
+      "answer": "Southern California Edison(Edison 또는 SCE)이 그다음으로 자주 등장합니다. 요금·안전 규제, 직접접근 정책, 전력계약 및 에너지 위기 관련 논의에 나타납니다 [Data: Reports (1654, 252, 528, 1415)]."
+    },
+    {
+      "analyst": 46,
+      "score": 90,
+      "answer": "제공된 자료에서 엔론 및 자회사를 제외하면 PG&E(PG&E Corp.와 Pacific Gas & Electric)가 가장 여러 보고서에 걸쳐 나타납니다. PG&E 관련 보고서는 1790, 1127, 1002, 609입니다. [Data: Reports (1790, 1127, 1002, 609)]"
+    },
+    {
+      "analyst": 52,
+      "score": 90,
+      "answer": "표에는 기업별 등장 횟수가 집계되어 있지 않아 정확한 상위 3곳을 확정할 수는 없습니다. 다만 엔론과 자회사를 제외하고 여러 보고서에서 반복적으로 언급되거나 비중 있게 다뤄진 곳은 PJM, PG&E, SMUD입니다. PJM은 전력시장·계통 운영자로 소개되며, 엄밀히 말해 에너지 기업과는 구분될 수 있습니다. [Data: Reports (947, 1633, 2463)]"
+    },
+    {
+      "analyst": 66,
+      "score": 90,
+      "answer": "Dynegy가 다음으로 자주 등장합니다. 유럽연합 경쟁당국의 거래 검토 맥락과 Dynegy의 광섬유망 구축 관련 보고서에 등장합니다 [Data: Reports (3362, 2649)]."
+    },
+    {
+      "analyst": 71,
+      "score": 90,
+      "answer": "제공된 보고서에서 Enron 및 자회사를 제외하고 보고서별 등장 여부를 기준으로 보면, Southern California Edison과 PG&E가 각각 3개 보고서에서 반복적으로 나타납니다. [Data: Reports (243, 1778, 2271)]"
+    },
+    {
+      "analyst": 73,
+      "score": 90,
+      "answer": "자료 요약에서 반복 등장하는 기업은 Southern California Edison(SCE)과 El Paso입니다. SCE는 캘리포니아 에너지 위기와 Mirant의 Edison 관련 압박 기록에, El Paso는 위기 관련 시장가격 논의와 별도의 기업 기록에 등장합니다. 다만 세 번째 순위를 정할 만큼의 등장 횟수 정보는 제공되지 않았습니다. Dynegy, Mirant, PG&E 등은 각각 관련 기록에서 확인되지만, 이 자료만으로 이들 중 한 곳을 세 번째로 단정할 수 없습니다. [Data: Reports (270, 1837, 3891)]"
+    },
+    {
+      "analyst": 83,
+      "score": 90,
+      "answer": "제공된 보고서 요약에서 엔론을 제외하고 반복적으로 확인되는 에너지 기업은 Transwestern과 Williams Energy Services입니다. Transwestern은 CPUC 관련 보고서와 Hector Road 관련 보고서에 나오고, Williams Energy Services는 캘리포니아 에너지 위기 청문회 보고서에서 언급됩니다 [Data: Reports (263, 1710, 1693)]."
+    },
+    {
+      "analyst": 88,
+      "score": 90,
+      "answer": "제공된 보고서 요약에서 자주 언급되는 비(非)엔론계 에너지 기업은 Sempra, FPL, NRG입니다. Sempra는 멕시코 에너지 사업과 캘리포니아 전력 위기 관련 보고서에 등장하고, FPL과 NRG는 지역 전력 프로젝트 보고서에서 반복적으로 다뤄집니다. 다만 표에는 기업별 정확한 언급 횟수가 제시되지 않아 세 기업의 엄밀한 순위는 확인할 수 없습니다 [Data: Reports (3383, 1628, 734)]."
+    },
+    {
+      "analyst": 91,
+      "score": 90,
+      "answer": "제공된 요약 자료에서 엔론 및 자회사를 제외하고 반복적으로 언급되는 에너지 기업·시장기관은 Edison/SCE, PG&E, California Power Exchange(CALPX/PX)입니다. Edison과 SCE는 같은 기업을 가리키는 이름으로 함께 묶었습니다. 다만 표에는 기업별 출현 횟수가 제시되어 있지 않아 정확한 빈도순 순위라고 단정할 수는 없습니다. [Data: Reports (1488, 1887, 1546, 1764)]"
+    },
+    {
+      "analyst": 95,
+      "score": 90,
+      "answer": "제공된 자료에 기업별 전체 출현 횟수는 따로 집계되어 있지 않지만, 엔론과 그 자회사를 제외하고 반복적으로 등장하는 에너지 기업은 Southern California Edison(SCE), Nevada Power Co., Southern으로 보입니다. SCE는 캘리포니아 전력 위기와 구제안 관련 자료에, Nevada Power는 네바다 전력 부족 및 정전 관련 자료에 반복해서 등장합니다. Southern은 별도 자료에서 전력 생산·송전·거래와 지역 송전망 계획의 중심 기업으로 여러 차례 언급됩니다. [Data: Reports (1826, 1745, 2302, 2301, 2556)]"
+    },
+    {
+      "analyst": 38,
+      "score": 88,
+      "answer": "제공된 보고서 서술에서 반복적으로 등장하는 에너지 기업은 Calpine, EDF, EnBW로 보입니다. 특히 Calpine은 캘리포니아 전력 공급 계약과 발전·규제 활동에서, EDF와 EnBW는 합병 및 인수 조사와 관련 구제조치에서 여러 차례 언급됩니다. 다만 표에는 기업별 언급 횟수 집계가 없어 정확한 순위는 확인할 수 없습니다. [Data: Reports (1892, 565)]"
+    },
+    {
+      "analyst": 81,
+      "score": 88,
+      "answer": "제공된 보고서에는 기업별 언급 횟수가 집계되어 있지 않아 정확한 빈도 순위는 확정할 수 없습니다. 다만 서술상 가장 두드러지는 비(非)엔론 에너지 기업은 Kern River Gas Transmission, SoCalGas, Enel입니다. Kern River와 SoCalGas는 캘리포니아 가스 수송·용량 관련 보고서에서 반복적으로 다뤄지고, Enel은 이탈리아 전력시장 보고서의 주요 기업으로 등장합니다. [Data: Reports (519, 3275)]"
+    },
+    {
+      "analyst": 1,
+      "score": 85,
+      "answer": "제공된 보고서 요약에서 엔론 및 그 자회사를 제외하고 반복적으로 확인되는 에너지 기업은 Dynegy와 Tata Power입니다. 세 번째 기업은 보고서별 정확한 출현 횟수가 제공되지 않아 확정하기 어렵지만, 캘리포니아 전력 위기에서 주요 공급자이자 장기 계약 당사자로 비중 있게 다뤄진 Calpine을 꼽을 수 있습니다. [Data: Reports (348, 2631, 417, 5)]"
+    },
+    {
+      "analyst": 7,
+      "score": 85,
+      "answer": "제공된 보고서 요약에서 엔론을 제외하고 반복해서 확인되는 에너지 업계 조직은 CAISO, Reliant Energy Services, Dynegy입니다. 다만 CAISO는 전력시장과 송전망을 운영하는 독립 시스템 운영자이지 일반적인 의미의 에너지 기업은 아닙니다. [Data: Reports (266, 1798, 13)]"
+    },
+    {
+      "analyst": 11,
+      "score": 85,
+      "answer": "제공된 자료에는 기업별 등장 횟수가 집계되어 있지 않아 엄밀한 순위를 확정할 수는 없습니다. 다만 엔론 및 자회사를 제외하고 자료에서 반복적으로 언급되는 에너지 기업 세 곳은 PSEG, Dynegy, Calpine입니다. 특히 세 기업은 에너지 업계 회의와 부문별 참여자 설명에서 거듭 등장하며, Dynegy는 텍사스 에너지 시장 관련 자료에도 언급됩니다. [Data: Reports (449, 3868)]"
+    },
+    {
+      "analyst": 16,
+      "score": 85,
+      "answer": "엔론 및 자회사를 제외하면, 제공된 요약에서 반복적으로 확인되는 에너지 기업은 PG&E와 Southern California Edison(SCE)이며, 그다음 후보로 GE가 나타납니다. PG&E는 캘리포니아 전력 위기와 PwC의 전력회사 분석 맥락에서, SCE는 위기 대응 및 Enron Wind의 계약·미수금 맥락에서 언급됩니다. GE는 에너지 정책·터빈 관련 사업 맥락에서 확인됩니다. 다만 자료에는 기업별 언급 횟수의 집계가 없어 이 세 곳의 정확한 순위나 빈도 차이는 확정할 수 없습니다. [Data: Reports (275, 305, 1315, 514)]"
+    },
+    {
+      "analyst": 25,
+      "score": 85,
+      "answer": "제공된 보고서들에서 엔론 계열사를 제외하고 여러 보고서에 걸쳐 반복해서 나타나는 기업은 El Paso와 PG&E입니다. El Paso는 ENA의 파이프라인 관련 사안, El Paso 관련 규제 절차, 남부 캘리포니아 에너지 시장 보고서에 등장하고, PG&E는 ENA의 상업적 관계 및 청정에너지 연합 회원사로 언급됩니다. [Data: Reports (220, 523, 1650, 3032)]"
+    },
+    {
+      "analyst": 33,
+      "score": 85,
+      "answer": "제공된 보고서 요약에서 엔론과 그 자회사를 제외하면 가장 두드러지게 반복해서 등장하는 에너지 기업은 El Paso와 Williams이며, 세 번째로는 Southern Co.가 확인됩니다. El Paso와 Williams는 각각 캘리포니아 에너지시장 관련 보고서와 환급·규제 관련 보고서에 등장하고, Southern Co.는 동남부 RTO 제안 및 Enron과의 경쟁 구도에서 언급됩니다. 다만 요약 자료만으로 전체 원자료의 정확한 언급 횟수에 따른 순위를 확정할 수는 없습니다. [Data: Reports (240, 285, 395)]"
+    },
+    {
+      "analyst": 48,
+      "score": 85,
+      "answer": "PG&E도 캘리포니아 전력 규제와 요금 논의, 전력 계약 및 관련 보도에서 여러 차례 등장해 빈번하게 언급된 에너지 기업으로 볼 수 있습니다 [Data: Reports (251, 253, 1800)]."
+    },
+    {
+      "analyst": 53,
+      "score": 85,
+      "answer": "제공된 표에는 기업별 등장 횟수나 전체 빈도 순위가 없어, 엔론과 자회사를 제외한 ‘가장 자주 등장하는’ 세 기업을 확정할 수는 없습니다. 다만 각 보고서에서 중심 에너지 기업으로 다뤄진 곳은 Duke Energy, TransAlta, The New Power Company입니다. [Data: Reports (2770, 3766, 1243)]"
+    },
+    {
+      "analyst": 54,
+      "score": 85,
+      "answer": "제공된 표에는 기업별 언급 횟수를 집계한 자료가 없어 정확한 빈도 순위는 확인할 수 없습니다. 다만 요약에서 반복적으로 등장하는 비(非)엔론 에너지 기업으로는 Southern California Edison(SCE), San Diego Gas & Electric(SDG&E), SoCal Gas를 꼽을 수 있습니다. Sempra도 함께 언급되며 SDG&E의 모회사이자 SoCal Gas와 연관된 기업으로 설명됩니다. [Data: Reports (91, 248, 1867)]"
+    },
+    {
+      "analyst": 70,
+      "score": 85,
+      "answer": "제공된 보고서에서 엔론 및 자회사를 제외하고 여러 보고서에 반복해서 등장하는 에너지 기업은 SDGE, PG&E(PGE로도 표기), SoCal입니다. 세 기업 모두 캘리포니아 유틸리티·에너지 관련 내용에서 확인됩니다. 다만 표에는 기업별 등장 횟수가 집계되어 있지 않아, 이 순위를 정확한 빈도 순위로 확정할 수는 없습니다. [Data: Reports (247, 1004)]"
+    },
+    {
+      "analyst": 74,
+      "score": 85,
+      "answer": "다음은 Reliant 계열 명칭으로, Reliant Energy Services Inc.는 캘리포니아 비상 전력 소송에, Reliant Resources는 텍사스 전력시장 개방 관련 보고서에 등장합니다 [Data: Reports (1807, 3869)]."
+    },
+    {
+      "analyst": 75,
+      "score": 85,
+      "answer": "제공된 보고서에는 기업별 언급 횟수의 집계가 없어 정확한 순위를 확정할 수는 없습니다. 다만 엔론 및 자회사를 제외하고 여러 보고서에서 반복적으로 확인되는 에너지 기업은 Southern California Edison, Kern River Pipeline System, El Paso입니다. Southern California Edison은 캘리포니아 전력 위기와 CPUC 관련 보고서들에서, Kern River Pipeline System은 서부 가스 용량 및 와이오밍-캘리포니아 송유관 관련 보고서들에서 언급됩니다. El Paso는 서부 가스 용량 계획 보고서에서 언급됩니다. [Data: Reports (291, 524, 758, 1667)]"
+    },
+    {
+      "analyst": 84,
+      "score": 85,
+      "answer": "제공된 보고서에서 엔론 및 그 자회사를 제외하고 반복적으로 확인되는 에너지 기업은 EDF(프랑스 전력공사)와 El Paso입니다. EDF는 프랑스 전력시장·경매 관련 보고서와 별도의 Enron Broadband Investments correspondence 보고서에, El Paso는 천연가스 파이프라인 관련 보고서와 Coastal Corp. 인수 보고서에 등장합니다. [Data: Reports (3298, 3593, 1863, 3207)]"
+    },
+    {
+      "analyst": 85,
+      "score": 85,
+      "answer": "제공된 자료에서 엔론 및 자회사를 제외하고 여러 보고서에 반복해서 등장하는 에너지 기업은 SoCalGas, PG&E, SCE입니다. 세 기업 모두 SoCalGas의 규제·운영 관련 기록과 이메일 운영 기록에 등장합니다. 다만 자료에는 기업별 전체 언급 횟수가 집계되어 있지 않아, 이 세 곳의 정확한 언급 수나 세부 순위까지는 확인할 수 없습니다. [Data: Reports (244, 982)]"
+    },
+    {
+      "analyst": 89,
+      "score": 85,
+      "answer": "제공된 자료에는 기업별 등장 횟수가 집계되어 있지 않아 정확한 순위를 확정하기는 어렵습니다. 다만 요약문에서 반복적으로 언급되는 비(非)엔론 에너지 기업·시장 운영기관으로는 PG&E, PJM, ISO-NE가 두드러집니다. [Data: Reports (1434, 2462, 2468)]"
+    },
+    {
+      "analyst": 90,
+      "score": 85,
+      "answer": "제공된 보고서 요약에서 반복적으로 등장하는 에너지 기업·기관을 기준으로 보면, 엔론 및 그 자회사를 제외한 세 곳은 El Paso Corporation(El Paso Merchant 포함), Tennessee Valley Authority(TVA), NEG Micon입니다. [Data: Reports (529, 215, 2717)]"
+    },
+    {
+      "analyst": 94,
+      "score": 85,
+      "answer": "SDG&E가 그다음으로 자주 등장합니다. 소비자 부담 전력 비용에 관한 대안 제안과 PUC의 합병 절감액 고객 환원 결정 등 두 보고서에서 다뤄집니다 [Data: Reports (1698, 1741)]."
+    },
+    {
+      "analyst": 37,
+      "score": 82,
+      "answer": "PG&E가 다음으로 자주 등장합니다. 파산·재편과 전력 공급 및 채권 문제를 다룬 보고서에서 반복적으로 언급되고, 장기 전력계약 관련 내용에도 등장합니다. [Data: Reports (1788, 297)]"
+    },
+    {
+      "analyst": 9,
+      "score": 80,
+      "answer": "Los Angeles Department of Water and Power(LADWP)는 캘리포니아 에너지 위기 당시 전력 판매와 가격 논쟁, 로스앤젤레스의 에너지 정책 및 태양광 사업을 다룬 두 보고서에서 핵심 기업으로 등장합니다. [Data: Reports (457, 2853)]"
+    },
+    {
+      "analyst": 66,
+      "score": 80,
+      "answer": "세 번째는 Illinois Power로 보입니다. 제공된 자료에서 요금제 분쟁, 전환기 의무, 전력 서비스와 관련해 중심적으로 다뤄집니다 [Data: Reports (1190)]."
+    },
+    {
+      "analyst": 98,
+      "score": 80,
+      "answer": "제공된 보고서에서 반복 등장하는 에너지 기업으로는 Dynegy가 확인됩니다. Dynegy는 Cornhusker 소유권 분쟁과 DWR 계약 관련 보고서에 각각 등장합니다. [Data: Reports (1188, 3254)]"
+    },
+    {
+      "analyst": 7,
+      "score": 75,
+      "answer": "따라서 ‘에너지 기업’만 엄격히 세면, 자료에서 반복 등장하는 기업으로는 Reliant Energy Services와 Dynegy가 확인됩니다. 세 번째 기업까지 빈도순으로 확정할 수 있을 만큼의 전체 언급 횟수는 제공된 요약에 없습니다. [Data: Reports (13, 1798)]"
+    },
+    {
+      "analyst": 26,
+      "score": 75,
+      "answer": "Dynegy는 워싱턴의 에너지·정책 네트워크에서 캘리포니아 전력 이슈와 연결되고, 별도 보고서에서는 Enron에 대한 15억 달러 현금 지원과 관련해 등장합니다. [Data: Reports (2177, 2206)]"
+    },
+    {
+      "analyst": 44,
+      "score": 75,
+      "answer": "Calpine이 세 번째로 자주 등장하는 에너지 기업입니다. PG&E 파산의 채권자 관련 내용과 CPUC의 FERC 계약 관련 문제 제기에서 언급됩니다 [Data: Reports (1415, 1654)]."
+    },
+    {
+      "analyst": 46,
+      "score": 75,
+      "answer": "두 번째와 세 번째 기업을 확정하기에는 자료가 충분하지 않습니다. 보고서별 기업 언급 횟수나 전체 순위가 제공되지 않았으며, EDF, EnBW, Dynegy 등은 각각 관련 보고서에서 다뤄지지만 서로의 등장 빈도를 비교할 근거가 없습니다. [Data: Reports (3364, 680)]"
+    },
+    {
+      "analyst": 62,
+      "score": 75,
+      "answer": "AES는 캘리포니아 전력 정책, 전력 정산·위험 배분, 인도 사업 및 배출 저감 관련 내용에서 중심적으로 다뤄집니다 [Data: Reports (3541)]."
+    },
+    {
+      "analyst": 62,
+      "score": 75,
+      "answer": "Kinder Morgan은 캘리포니아 전력요금 관련 입장과 가스관 사업, Consumers Energy와의 절차 관련 내용에서 언급됩니다. Consumers Energy는 Kinder Morgan과 함께 소송 절차의 당사자로 나오며 별도의 송전요금 관세 제출도 다뤄집니다 [Data: Reports (1379)]."
+    },
+    {
+      "analyst": 68,
+      "score": 75,
+      "answer": "한 보고서에만 등장하는 에너지 기업에는 Petrobras와 Royal Dutch/Shell 등이 있으며, Green Mountain Energy, Reliant Energy, PacifiCorp Power Marketing, Calpine도 각 한 보고서에서 확인됩니다. 따라서 이들 중 세 곳을 고유한 2·3위로 고르는 근거는 표에 없습니다 [Data: Reports (3515, 1905)]."
+    },
+    {
+      "analyst": 71,
+      "score": 75,
+      "answer": "세 번째로는 Entergy가 확인됩니다. SPP 관련 논의와 신뢰성 법안 지원 그룹 관련 보고서 등 2개 보고서에 등장합니다. [Data: Reports (2553, 2785)]"
+    },
+    {
+      "analyst": 74,
+      "score": 75,
+      "answer": "세 번째는 Pacific Gas & Electric(PG&E)입니다. Enron 관련 조정 논의와 El Paso System Reallocation 규제 절차에서 언급됩니다 [Data: Reports (835, 1862)]."
+    },
+    {
+      "analyst": 83,
+      "score": 75,
+      "answer": "세 번째 기업을 빈도순으로 확정하기는 어렵습니다. PG&E, Edison, SDG&E가 캘리포니아 위기 보고서에서 함께 언급되며, 제공된 자료는 원문 출현 횟수나 기업별 빈도표가 아니라 요약 보고서입니다. 따라서 이 자료만 기준으로 세 곳을 단정하면 PG&E를 후보로 들 수 있지만, Edison이나 SDG&E보다 더 자주 등장한다고 판단할 근거는 없습니다 [Data: Reports (1710)]."
+    },
+    {
+      "analyst": 27,
+      "score": 70,
+      "answer": "그다음으로 Duke가 전력시장 및 규제 관련 논의에서 두드러지게 등장합니다. 다만 자료에는 Duke의 언급 횟수가 별도로 집계되어 있지 않습니다. [Data: Reports (439)]"
+    },
+    {
+      "analyst": 37,
+      "score": 70,
+      "answer": "세 번째로는 Southern California Edison이 두드러집니다. 캘리포니아 에너지 위기 보고서에서 재정난과 구제안, 전력계약 및 정책 논의의 중심 기업으로 반복해서 언급됩니다. 자료에는 기업별 정확한 등장 횟수가 제시되어 있지 않아, 이 순위는 제공된 보고서의 서술을 바탕으로 한 것입니다. [Data: Reports (277)]"
+    },
+    {
+      "analyst": 48,
+      "score": 70,
+      "answer": "Duke Energy North America는 FERC 제소, 캘리포니아 전력 계약 분쟁 및 주·연방 조사 관련 제안의 중심 기업으로 반복 언급됩니다. 다만 제공된 표는 요약 자료이며 기업별 정확한 언급 횟수를 제시하지 않으므로, 세 번째 순위는 근사치입니다 [Data: Reports (1800)]."
+    },
+    {
+      "analyst": 26,
+      "score": 65,
+      "answer": "Southern California Edison(SCE)은 캘리포니아 전력위기 당시 부채와 지급불능 가능성 등 심각한 재정 압박을 겪은 전력회사로 언급됩니다. [Data: Reports (1615)]"
+    },
+    {
+      "analyst": 71,
+      "score": 65,
+      "answer": "표에는 회사별 원문 언급 횟수가 따로 집계되어 있지 않으므로, 위 순위는 언급 횟수가 아니라 등장한 보고서 수를 기준으로 한 것입니다."
+    },
+    {
+      "analyst": 84,
+      "score": 65,
+      "answer": "세 번째 기업은 자료만으로 확정하기 어렵습니다. Dynegy는 캘리포니아 시장 관련 보고서에서 언급되지만, 표에는 기업별 등장 횟수 집계가 없고 다른 에너지 기업들과의 빈도를 일관되게 비교할 수 있는 정보가 충분하지 않습니다. 따라서 정확한 상위 3개 순위는 확인할 수 없습니다. [Data: Reports (1863)]"
+    },
+    {
+      "analyst": 94,
+      "score": 65,
+      "answer": "세 번째로는 Nevada Power를 꼽을 수 있습니다. 다만 제공된 자료에서는 Nevada Power가 한 보고서에 등장하며, BG Group, MSEB, El Paso 등 다른 비-Enron 에너지 기업들도 각 한 보고서에서 다뤄져 세 번째 순위를 단독으로 확정할 수는 없습니다 [Data: Reports (2306, 3518, 2684, 3197)]."
+    },
+    {
+      "analyst": 98,
+      "score": 65,
+      "answer": "Dabhol Power Company(DPC)도 두 보고서에 등장하지만, 자료에는 Enron이 DPC 지분을 매각하려 했다고만 되어 있어 DPC가 Enron의 자회사인지는 확인되지 않습니다. 자회사 제외 기준을 적용할 때 DPC를 포함할지 판단할 정보가 부족합니다. [Data: Reports (2640, 3682)]"
+    },
+    {
+      "analyst": 25,
+      "score": 60,
+      "answer": "세 번째 기업을 단일하게 확정할 만큼의 기업별 출현 횟수 자료는 제공되지 않았습니다. Williams와 AES는 남부 캘리포니아 시장 보고서에서 모두 두드러지게 다뤄지지만, 제공된 표에서는 각각 해당 보고서에만 확인되어 둘 중 어느 기업이 더 자주 등장하는지 판단할 수 없습니다. [Data: Reports (1650)]"
+    },
+    {
+      "analyst": 27,
+      "score": 60,
+      "answer": "Powerex와 모회사 BC Hydro도 캘리포니아 전력 판매·거래와 관련해 등장합니다. 다만 보고서별 기업 언급 횟수 데이터가 없어 이 순위가 다른 단일 보고서에 등장하는 기업보다 더 높다고 확정할 수는 없습니다. [Data: Reports (1839)]"
+    },
+    {
+      "analyst": 90,
+      "score": 60,
+      "answer": "다만 표에는 기업별 언급 횟수가 별도로 집계되어 있지 않고, 각 보고서 요약의 길이와 세부 수준도 다르므로 이 순위는 제공된 요약에서 확인되는 반복성을 바탕으로 한 것입니다. [Data: Reports (529, 215, 2717)]"
+    },
+    {
+      "analyst": 66,
+      "score": 55,
+      "answer": "자료에는 기업별 전체 언급 횟수가 따로 제시되지 않아, 순위는 제공된 보고서에서의 등장과 반복 언급을 바탕으로 한 판단입니다."
+    },
+    {
+      "analyst": 44,
+      "score": 40,
+      "answer": "이 순위는 제공된 보고서 요약에서 확인되는 반복 언급을 기준으로 한 것입니다. 기업별 언급 횟수를 체계적으로 집계한 수치는 표에 제시되어 있지 않습니다 [Data: Reports (1415, 1654, 252, 528, 2415)]."
+    },
+    {
+      "analyst": 95,
+      "score": 35,
+      "answer": "자료에서 Southern의 정식 회사명은 명시되지 않으므로, 여기서는 보고서에 쓰인 명칭인 “Southern”으로 표기했습니다. [Data: Reports (2556)]"
+    }
+  ],
+  "batches": [
+    {
+      "index": 1,
+      "report_ids": [
+        5,
+        9,
+        348,
+        53,
+        417,
+        2631,
+        347,
+        375
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12344,
+      "output_tokens": 190,
+      "seconds": 11.48,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 2,
+      "report_ids": [
+        3,
+        6,
+        12,
+        32,
+        2195,
+        413,
+        2660,
+        2188,
+        1950
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12076,
+      "output_tokens": 124,
+      "seconds": 4.81,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 3,
+      "report_ids": [
+        105,
+        980,
+        4,
+        15,
+        14,
+        183,
+        276,
+        176,
+        2342
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12585,
+      "output_tokens": 243,
+      "seconds": 11.11,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 4,
+      "report_ids": [
+        1,
+        10,
+        298,
+        484,
+        1180,
+        361,
+        351,
+        674
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11910,
+      "output_tokens": 153,
+      "seconds": 3.32,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 5,
+      "report_ids": [
+        353,
+        383,
+        415,
+        2217,
+        1195,
+        304,
+        363,
+        364
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11671,
+      "output_tokens": 184,
+      "seconds": 10.75,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 6,
+      "report_ids": [
+        0,
+        75,
+        2406,
+        1203,
+        627,
+        367,
+        1325,
+        3613,
+        2338,
+        2340
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12605,
+      "output_tokens": 159,
+      "seconds": 11.0,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 7,
+      "report_ids": [
+        266,
+        13,
+        1798,
+        3018,
+        2247,
+        426,
+        2202,
+        317,
+        2339,
+        371,
+        2258
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12435,
+      "output_tokens": 279,
+      "seconds": 9.62,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 8,
+      "report_ids": [
+        33,
+        274,
+        219,
+        416,
+        1747,
+        231,
+        218,
+        36,
+        1914
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11816,
+      "output_tokens": 234,
+      "seconds": 8.51,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 9,
+      "report_ids": [
+        81,
+        238,
+        24,
+        38,
+        457,
+        2853,
+        612,
+        3784,
+        1810
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12292,
+      "output_tokens": 408,
+      "seconds": 7.38,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 10,
+      "report_ids": [
+        108,
+        732,
+        3999,
+        1260,
+        661,
+        562,
+        2493,
+        214,
+        1942,
+        2666
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11661,
+      "output_tokens": 185,
+      "seconds": 9.67,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 11,
+      "report_ids": [
+        7,
+        3868,
+        3021,
+        2658,
+        354,
+        731,
+        449,
+        741,
+        2341,
+        4030,
+        2264
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12578,
+      "output_tokens": 209,
+      "seconds": 9.53,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 12,
+      "report_ids": [
+        85,
+        477,
+        485,
+        604,
+        2646,
+        301,
+        1194,
+        3742,
+        2319,
+        3544
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12815,
+      "output_tokens": 182,
+      "seconds": 11.99,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 13,
+      "report_ids": [
+        2254,
+        94,
+        2624,
+        629,
+        2238,
+        360,
+        359,
+        2826,
+        2009,
+        175,
+        378,
+        4032
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12314,
+      "output_tokens": 118,
+      "seconds": 3.52,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 14,
+      "report_ids": [
+        203,
+        830,
+        209,
+        1801,
+        216,
+        461,
+        1308,
+        3348,
+        742,
+        3693
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12321,
+      "output_tokens": 238,
+      "seconds": 11.26,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 15,
+      "report_ids": [
+        245,
+        691,
+        1617,
+        386,
+        389,
+        2682,
+        4034,
+        1296,
+        1842,
+        4033
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11703,
+      "output_tokens": 106,
+      "seconds": 3.08,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 16,
+      "report_ids": [
+        2352,
+        275,
+        2945,
+        1045,
+        1315,
+        305,
+        365,
+        514,
+        2314
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11701,
+      "output_tokens": 266,
+      "seconds": 8.16,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 17,
+      "report_ids": [
+        1487,
+        1080,
+        559,
+        1799,
+        236,
+        1323,
+        490,
+        679,
+        2251
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12280,
+      "output_tokens": 168,
+      "seconds": 5.1,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 18,
+      "report_ids": [
+        2119,
+        205,
+        235,
+        564,
+        380,
+        2490,
+        1773,
+        1435,
+        2192,
+        2215
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12254,
+      "output_tokens": 192,
+      "seconds": 7.65,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 19,
+      "report_ids": [
+        381,
+        261,
+        419,
+        438,
+        506,
+        2346,
+        3782,
+        2208,
+        429,
+        2654
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11658,
+      "output_tokens": 144,
+      "seconds": 10.66,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 20,
+      "report_ids": [
+        19,
+        1035,
+        267,
+        282,
+        226,
+        3946,
+        2661,
+        3285,
+        3626,
+        1923,
+        3044
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12868,
+      "output_tokens": 221,
+      "seconds": 6.05,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 21,
+      "report_ids": [
+        322,
+        279,
+        88,
+        1327,
+        1803,
+        1785,
+        693,
+        2207,
+        515,
+        2667
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12097,
+      "output_tokens": 141,
+      "seconds": 8.08,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 22,
+      "report_ids": [
+        59,
+        423,
+        3198,
+        350,
+        1182,
+        1953,
+        673,
+        633,
+        117,
+        2318,
+        128
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12872,
+      "output_tokens": 232,
+      "seconds": 9.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 23,
+      "report_ids": [
+        268,
+        289,
+        3313,
+        2651,
+        626,
+        2239,
+        647,
+        2525,
+        2323,
+        2467
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12205,
+      "output_tokens": 151,
+      "seconds": 8.99,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 24,
+      "report_ids": [
+        239,
+        672,
+        329,
+        223,
+        2648,
+        106,
+        1193,
+        2327,
+        723,
+        1591
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12125,
+      "output_tokens": 120,
+      "seconds": 4.31,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 25,
+      "report_ids": [
+        220,
+        1681,
+        523,
+        1650,
+        355,
+        3286,
+        3028,
+        2278,
+        3032,
+        1033,
+        3771
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12683,
+      "output_tokens": 350,
+      "seconds": 10.51,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 26,
+      "report_ids": [
+        1615,
+        897,
+        825,
+        3015,
+        2177,
+        651,
+        2714,
+        1854,
+        213,
+        2206
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12002,
+      "output_tokens": 468,
+      "seconds": 8.72,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 27,
+      "report_ids": [
+        1021,
+        439,
+        1204,
+        1808,
+        1839,
+        695,
+        2257,
+        3998,
+        2191,
+        511,
+        2328,
+        2223
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12857,
+      "output_tokens": 332,
+      "seconds": 5.41,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 28,
+      "report_ids": [
+        1787,
+        2759,
+        1084,
+        318,
+        610,
+        3174,
+        2189,
+        2007,
+        3499,
+        3142,
+        2321,
+        1278,
+        1216
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12583,
+      "output_tokens": 220,
+      "seconds": 5.89,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 29,
+      "report_ids": [
+        115,
+        400,
+        3842,
+        1048,
+        3990,
+        1636,
+        3040,
+        2303,
+        1009,
+        2766,
+        2350,
+        1285,
+        3158
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12289,
+      "output_tokens": 249,
+      "seconds": 8.99,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 30,
+      "report_ids": [
+        269,
+        221,
+        1616,
+        556,
+        1618,
+        1695,
+        575,
+        3880,
+        3696,
+        2320
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12693,
+      "output_tokens": 149,
+      "seconds": 7.85,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 31,
+      "report_ids": [
+        1576,
+        2696,
+        110,
+        1208,
+        293,
+        356,
+        1955,
+        1297,
+        2008,
+        2724
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11765,
+      "output_tokens": 222,
+      "seconds": 9.42,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 32,
+      "report_ids": [
+        1091,
+        344,
+        418,
+        306,
+        643,
+        1070,
+        1806,
+        3327,
+        1873,
+        130
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11923,
+      "output_tokens": 84,
+      "seconds": 3.31,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 33,
+      "report_ids": [
+        240,
+        395,
+        285,
+        403,
+        442,
+        3605,
+        2985,
+        1907,
+        2345,
+        3498
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12007,
+      "output_tokens": 238,
+      "seconds": 12.06,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 34,
+      "report_ids": [
+        1776,
+        25,
+        1192,
+        208,
+        2563,
+        3702,
+        1866,
+        434,
+        1647,
+        2570
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11912,
+      "output_tokens": 237,
+      "seconds": 9.05,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 35,
+      "report_ids": [
+        84,
+        569,
+        1386,
+        1225,
+        3024,
+        2699,
+        2746,
+        3421,
+        1063,
+        3778,
+        1630,
+        2827,
+        3947
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12804,
+      "output_tokens": 148,
+      "seconds": 8.65,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 36,
+      "report_ids": [
+        83,
+        324,
+        2020,
+        292,
+        3765,
+        1109,
+        2644,
+        1259,
+        1969,
+        1426
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12799,
+      "output_tokens": 172,
+      "seconds": 9.53,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 37,
+      "report_ids": [
+        277,
+        3614,
+        1788,
+        488,
+        435,
+        2286,
+        676,
+        297,
+        2172,
+        2216
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12734,
+      "output_tokens": 396,
+      "seconds": 9.64,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 38,
+      "report_ids": [
+        113,
+        123,
+        498,
+        3455,
+        1892,
+        565,
+        1582,
+        681,
+        924,
+        3315
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12114,
+      "output_tokens": 192,
+      "seconds": 6.69,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 39,
+      "report_ids": [
+        2645,
+        508,
+        1395,
+        650,
+        2284,
+        316,
+        2670,
+        2315,
+        2307,
+        2316,
+        2198,
+        3826
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12692,
+      "output_tokens": 164,
+      "seconds": 15.48,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 40,
+      "report_ids": [
+        1199,
+        1838,
+        555,
+        2285,
+        2240,
+        2428,
+        3020,
+        2186,
+        3645,
+        1008,
+        368
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11480,
+      "output_tokens": 167,
+      "seconds": 7.08,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 41,
+      "report_ids": [
+        384,
+        2437,
+        583,
+        1777,
+        648,
+        574,
+        362,
+        1947,
+        2633
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12687,
+      "output_tokens": 195,
+      "seconds": 7.75,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 42,
+      "report_ids": [
+        878,
+        686,
+        3378,
+        607,
+        2683,
+        995,
+        3655,
+        3814,
+        2434,
+        189,
+        2078,
+        160
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12269,
+      "output_tokens": 224,
+      "seconds": 9.11,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 43,
+      "report_ids": [
+        326,
+        406,
+        1201,
+        971,
+        483,
+        2555,
+        2291,
+        2309,
+        1316,
+        2293,
+        2471
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12322,
+      "output_tokens": 180,
+      "seconds": 8.23,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 44,
+      "report_ids": [
+        1415,
+        1654,
+        343,
+        252,
+        211,
+        528,
+        2324,
+        2415,
+        2731,
+        1387,
+        1294
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12176,
+      "output_tokens": 448,
+      "seconds": 7.77,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 45,
+      "report_ids": [
+        828,
+        411,
+        492,
+        2677,
+        1240,
+        2014,
+        2719,
+        2326,
+        2194,
+        3643
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11792,
+      "output_tokens": 131,
+      "seconds": 5.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 46,
+      "report_ids": [
+        938,
+        1127,
+        609,
+        1002,
+        3120,
+        1790,
+        3364,
+        2299,
+        2317,
+        680,
+        2311,
+        3820
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12783,
+      "output_tokens": 266,
+      "seconds": 10.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 47,
+      "report_ids": [
+        1006,
+        425,
+        560,
+        1439,
+        1459,
+        533,
+        2703,
+        3991,
+        1418,
+        2721,
+        114,
+        2203
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12163,
+      "output_tokens": 139,
+      "seconds": 8.06,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 48,
+      "report_ids": [
+        886,
+        1090,
+        253,
+        251,
+        2282,
+        2559,
+        1044,
+        432,
+        3684,
+        1800,
+        3334
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12848,
+      "output_tokens": 388,
+      "seconds": 11.58,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 49,
+      "report_ids": [
+        204,
+        399,
+        1352,
+        2647,
+        518,
+        2604,
+        1311,
+        1658,
+        1512,
+        2273
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12523,
+      "output_tokens": 166,
+      "seconds": 9.63,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 50,
+      "report_ids": [
+        323,
+        874,
+        2895,
+        2108,
+        611,
+        1128,
+        1901,
+        2241,
+        652,
+        1961,
+        2260
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12528,
+      "output_tokens": 157,
+      "seconds": 8.32,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 51,
+      "report_ids": [
+        80,
+        131,
+        393,
+        1813,
+        2679,
+        3325,
+        3889,
+        2638,
+        3796,
+        1679
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11516,
+      "output_tokens": 130,
+      "seconds": 4.41,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 52,
+      "report_ids": [
+        1633,
+        947,
+        2463,
+        1251,
+        3347,
+        1783,
+        1895,
+        1364,
+        1849,
+        3608,
+        43
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12750,
+      "output_tokens": 195,
+      "seconds": 7.22,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 53,
+      "report_ids": [
+        1348,
+        2770,
+        653,
+        1140,
+        472,
+        414,
+        3766,
+        3356,
+        1243,
+        1339,
+        3789,
+        1381,
+        379
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12507,
+      "output_tokens": 151,
+      "seconds": 9.67,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 54,
+      "report_ids": [
+        396,
+        91,
+        248,
+        1867,
+        654,
+        3616,
+        2636,
+        1535,
+        2348,
+        2128,
+        3818,
+        428
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12401,
+      "output_tokens": 171,
+      "seconds": 8.54,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 55,
+      "report_ids": [
+        722,
+        1083,
+        1642,
+        3027,
+        212,
+        3531,
+        453,
+        3160,
+        1850,
+        2124,
+        2418,
+        193
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12671,
+      "output_tokens": 109,
+      "seconds": 4.23,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 56,
+      "report_ids": [
+        1816,
+        2423,
+        561,
+        2899,
+        308,
+        2510,
+        2243,
+        3048,
+        3777,
+        1277
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11630,
+      "output_tokens": 172,
+      "seconds": 9.44,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 57,
+      "report_ids": [
+        481,
+        2981,
+        388,
+        2736,
+        2281,
+        1359,
+        1238,
+        2681,
+        1949,
+        2788,
+        1934,
+        2329
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12171,
+      "output_tokens": 219,
+      "seconds": 13.41,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 58,
+      "report_ids": [
+        482,
+        116,
+        625,
+        1320,
+        2388,
+        3016,
+        3038,
+        473,
+        2632,
+        1321,
+        51,
+        3707,
+        1293,
+        2156
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11820,
+      "output_tokens": 155,
+      "seconds": 9.61,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 59,
+      "report_ids": [
+        2093,
+        109,
+        3494,
+        433,
+        2409,
+        2407,
+        594,
+        3453,
+        112,
+        3304,
+        3269,
+        3602
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12778,
+      "output_tokens": 183,
+      "seconds": 10.38,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 60,
+      "report_ids": [
+        1072,
+        503,
+        422,
+        3213,
+        3009,
+        526,
+        407,
+        409,
+        2003,
+        1276
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12445,
+      "output_tokens": 152,
+      "seconds": 8.55,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 61,
+      "report_ids": [
+        880,
+        246,
+        2464,
+        557,
+        330,
+        1093,
+        3888,
+        1904,
+        1670,
+        2769
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12281,
+      "output_tokens": 121,
+      "seconds": 6.95,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 62,
+      "report_ids": [
+        82,
+        168,
+        3521,
+        3033,
+        2133,
+        3541,
+        2783,
+        1075,
+        1379,
+        2740,
+        2204,
+        2312
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12393,
+      "output_tokens": 365,
+      "seconds": 9.19,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 63,
+      "report_ids": [
+        260,
+        217,
+        1077,
+        2737,
+        1202,
+        2013,
+        3847,
+        2322,
+        3821,
+        1975,
+        2472,
+        3287,
+        153,
+        171
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11842,
+      "output_tokens": 154,
+      "seconds": 7.98,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 64,
+      "report_ids": [
+        891,
+        456,
+        3135,
+        280,
+        3167,
+        3948,
+        512,
+        2542,
+        1547,
+        3628,
+        3361,
+        3537,
+        157
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12578,
+      "output_tokens": 161,
+      "seconds": 5.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 65,
+      "report_ids": [
+        2225,
+        2479,
+        430,
+        1959,
+        1930,
+        335,
+        2786,
+        2294,
+        2762,
+        3112,
+        2440,
+        134,
+        161
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11998,
+      "output_tokens": 222,
+      "seconds": 11.7,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 66,
+      "report_ids": [
+        149,
+        1086,
+        300,
+        3362,
+        1190,
+        3337,
+        1314,
+        3943,
+        2649,
+        984,
+        2619,
+        3871
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 11790,
+      "output_tokens": 392,
+      "seconds": 8.16,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 67,
+      "report_ids": [
+        349,
+        173,
+        737,
+        2178,
+        2747,
+        1784,
+        1539,
+        436,
+        2962,
+        132,
+        2650,
+        3229
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12910,
+      "output_tokens": 163,
+      "seconds": 9.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 68,
+      "report_ids": [
+        530,
+        1632,
+        581,
+        2998,
+        2652,
+        3870,
+        1390,
+        2245,
+        3515,
+        1592,
+        2002,
+        1905,
+        2637,
+        194
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12401,
+      "output_tokens": 282,
+      "seconds": 13.57,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 69,
+      "report_ids": [
+        743,
+        941,
+        946,
+        1457,
+        1639,
+        2562,
+        1272,
+        2726,
+        1141,
+        2613,
+        2751
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12794,
+      "output_tokens": 79,
+      "seconds": 2.42,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 70,
+      "report_ids": [
+        327,
+        247,
+        3899,
+        3037,
+        1004,
+        3790,
+        310,
+        3233,
+        507,
+        1191,
+        3816
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12247,
+      "output_tokens": 191,
+      "seconds": 11.77,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 71,
+      "report_ids": [
+        2553,
+        994,
+        243,
+        3089,
+        1778,
+        2785,
+        3516,
+        3104,
+        1908,
+        3646,
+        2271,
+        2663,
+        197
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12375,
+      "output_tokens": 276,
+      "seconds": 11.73,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 72,
+      "report_ids": [
+        90,
+        87,
+        879,
+        724,
+        4023,
+        1622,
+        4012,
+        1939,
+        2671,
+        2425,
+        234,
+        3417
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12272,
+      "output_tokens": 180,
+      "seconds": 6.95,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 73,
+      "report_ids": [
+        270,
+        290,
+        987,
+        1837,
+        494,
+        491,
+        3153,
+        967,
+        2641,
+        3891,
+        142
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12838,
+      "output_tokens": 216,
+      "seconds": 12.71,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 74,
+      "report_ids": [
+        1814,
+        835,
+        2523,
+        4025,
+        1807,
+        2512,
+        3869,
+        1862,
+        2961,
+        3375,
+        206,
+        1938,
+        155
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12589,
+      "output_tokens": 303,
+      "seconds": 10.31,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 75,
+      "report_ids": [
+        837,
+        623,
+        291,
+        758,
+        1262,
+        524,
+        1667,
+        1619,
+        2364,
+        1649,
+        199
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12553,
+      "output_tokens": 247,
+      "seconds": 7.85,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 76,
+      "report_ids": [
+        1896,
+        1694,
+        1856,
+        3055,
+        1244,
+        2196,
+        427,
+        4031,
+        2298,
+        3209,
+        2343,
+        156
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11561,
+      "output_tokens": 225,
+      "seconds": 8.97,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 77,
+      "report_ids": [
+        272,
+        1082,
+        624,
+        954,
+        1377,
+        3719,
+        2034,
+        1682,
+        1382,
+        634,
+        2643,
+        3520,
+        16
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12763,
+      "output_tokens": 111,
+      "seconds": 8.58,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 78,
+      "report_ids": [
+        888,
+        93,
+        1443,
+        1064,
+        2678,
+        908,
+        1454,
+        1476,
+        3242,
+        2295,
+        2569
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12254,
+      "output_tokens": 129,
+      "seconds": 9.5,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 79,
+      "report_ids": [
+        340,
+        385,
+        3585,
+        1196,
+        2561,
+        1175,
+        2767,
+        3629,
+        567,
+        76,
+        2262,
+        2742
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12039,
+      "output_tokens": 159,
+      "seconds": 6.39,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 80,
+      "report_ids": [
+        1922,
+        3030,
+        241,
+        2438,
+        1517,
+        950,
+        2733,
+        2727,
+        501,
+        3012,
+        187,
+        3815,
+        147
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12619,
+      "output_tokens": 165,
+      "seconds": 10.11,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 81,
+      "report_ids": [
+        3936,
+        460,
+        331,
+        519,
+        334,
+        3275,
+        3333,
+        3976,
+        3392,
+        2001,
+        1355,
+        2344
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12260,
+      "output_tokens": 202,
+      "seconds": 8.86,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 82,
+      "report_ids": [
+        944,
+        2850,
+        1900,
+        992,
+        1762,
+        1163,
+        1197,
+        2700,
+        3484,
+        1186,
+        3376
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12418,
+      "output_tokens": 156,
+      "seconds": 6.65,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 83,
+      "report_ids": [
+        263,
+        444,
+        1710,
+        1460,
+        3596,
+        3717,
+        3324,
+        1693,
+        1906,
+        3783,
+        192,
+        1287
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12231,
+      "output_tokens": 334,
+      "seconds": 12.0,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 84,
+      "report_ids": [
+        167,
+        3298,
+        3593,
+        1863,
+        1572,
+        1641,
+        2841,
+        259,
+        688,
+        3207,
+        1099,
+        1184,
+        1912
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12888,
+      "output_tokens": 332,
+      "seconds": 9.42,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 85,
+      "report_ids": [
+        2050,
+        1704,
+        244,
+        982,
+        1384,
+        2110,
+        1056,
+        3331,
+        3125,
+        2200,
+        2193,
+        2664
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12449,
+      "output_tokens": 192,
+      "seconds": 10.42,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 86,
+      "report_ids": [
+        2025,
+        1081,
+        1076,
+        3967,
+        1872,
+        1031,
+        3017,
+        1148,
+        3137,
+        2351,
+        2941,
+        1283,
+        2210,
+        1280
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12630,
+      "output_tokens": 186,
+      "seconds": 5.33,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 87,
+      "report_ids": [
+        942,
+        1746,
+        500,
+        2607,
+        736,
+        328,
+        2481,
+        2121,
+        3350,
+        1353,
+        1625,
+        1328
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12716,
+      "output_tokens": 171,
+      "seconds": 5.42,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 88,
+      "report_ids": [
+        3383,
+        402,
+        3358,
+        734,
+        1628,
+        420,
+        2748,
+        1940,
+        537,
+        2730,
+        2655
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11932,
+      "output_tokens": 210,
+      "seconds": 7.19,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 89,
+      "report_ids": [
+        981,
+        278,
+        2462,
+        998,
+        1434,
+        989,
+        2468,
+        2218,
+        2634,
+        2897,
+        3316,
+        1279
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11797,
+      "output_tokens": 152,
+      "seconds": 4.94,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 90,
+      "report_ids": [
+        2792,
+        2095,
+        215,
+        311,
+        671,
+        529,
+        3280,
+        2717,
+        1574,
+        2937,
+        1438
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 11954,
+      "output_tokens": 236,
+      "seconds": 11.27,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 91,
+      "report_ids": [
+        1488,
+        1137,
+        1887,
+        21,
+        315,
+        3363,
+        1764,
+        1546,
+        377,
+        3157,
+        1289
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12581,
+      "output_tokens": 192,
+      "seconds": 6.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 92,
+      "report_ids": [
+        140,
+        1087,
+        726,
+        902,
+        1432,
+        1074,
+        1343,
+        2494,
+        3059,
+        151
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12638,
+      "output_tokens": 92,
+      "seconds": 2.69,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 93,
+      "report_ids": [
+        1051,
+        520,
+        630,
+        1123,
+        699,
+        3685,
+        495,
+        1993,
+        3540,
+        3386,
+        2392,
+        182
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12164,
+      "output_tokens": 222,
+      "seconds": 11.38,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 94,
+      "report_ids": [
+        827,
+        1698,
+        876,
+        2387,
+        1028,
+        1741,
+        2684,
+        613,
+        2306,
+        3518,
+        2190,
+        3197
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12725,
+      "output_tokens": 362,
+      "seconds": 12.6,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 95,
+      "report_ids": [
+        1826,
+        2302,
+        1745,
+        2556,
+        2410,
+        3763,
+        921,
+        3673,
+        2301,
+        2455,
+        370,
+        2843
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12302,
+      "output_tokens": 318,
+      "seconds": 5.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 96,
+      "report_ids": [
+        769,
+        678,
+        1228,
+        1059,
+        3720,
+        3414,
+        3013,
+        1317,
+        1830,
+        3256,
+        2280,
+        3079,
+        2543
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12423,
+      "output_tokens": 215,
+      "seconds": 9.08,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 97,
+      "report_ids": [
+        2965,
+        912,
+        1309,
+        887,
+        1142,
+        570,
+        2680,
+        1996,
+        357,
+        2817,
+        1504,
+        568,
+        58
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12725,
+      "output_tokens": 196,
+      "seconds": 6.01,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 98,
+      "report_ids": [
+        271,
+        479,
+        3682,
+        1003,
+        1145,
+        2640,
+        558,
+        1188,
+        1903,
+        3254,
+        3857,
+        1162,
+        1281,
+        1292
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12311,
+      "output_tokens": 348,
+      "seconds": 11.3,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 99,
+      "report_ids": [
+        898,
+        644,
+        3576,
+        990,
+        118,
+        3705,
+        563,
+        1752,
+        2006,
+        3277,
+        3336
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12277,
+      "output_tokens": 165,
+      "seconds": 7.26,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 100,
+      "report_ids": [
+        1594,
+        1685,
+        1893,
+        2174,
+        314,
+        1797,
+        1505,
+        3306,
+        1236,
+        3822,
+        1061,
+        1209,
+        3524,
+        1288
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12893,
+      "output_tokens": 220,
+      "seconds": 8.8,
+      "failed": false,
+      "unparsed": false
+    }
+  ],
+  "usage_estimate": {
+    "prompt_tokens": 1232714,
+    "output_tokens": 21008,
+    "cost_usd": 0.1354,
+    "note": "map 단계 호출의 토큰 추정치. reduce 단계는 포함하지 않는다."
+  },
+  "warnings": [],
+  "pruning": {
+    "question_en": "Which three energy companies appear most frequently, excluding Enron and its subsidiaries?",
+    "n_batches_total": 276,
+    "stop_reason": "no_gain",
+    "gains": [
+      1875,
+      4515,
+      6770,
+      6711
+    ],
+    "order_seconds": 2.1
+  }
+}

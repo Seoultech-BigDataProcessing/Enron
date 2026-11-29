@@ -1,0 +1,2596 @@
+{
+  "id": "Q35",
+  "topic": "엔론 사업부의 비중",
+  "section": "상위 몇 개 (포괄)",
+  "question": "가장 자주 다뤄진 엔론의 사업부나 자회사 세 곳은 어디인가?",
+  "prompt": "가장 자주 다뤄진 엔론의 사업부나 자회사 세 곳은 어디인가?",
+  "settings": {
+    "community_level": 2,
+    "dynamic": false,
+    "response_type": "Multiple Paragraphs",
+    "plain": true,
+    "data_dir": null,
+    "model": "gpt-6-luna",
+    "call_args": {
+      "service_tier": "default"
+    },
+    "pruning": {
+      "wave": 25,
+      "window": 25,
+      "gain": 0.01,
+      "rrf_k": 60
+    }
+  },
+  "started_at": "2026-11-29T21:51:44+09:00",
+  "seconds": 54.6,
+  "status": "answered",
+  "response": "자료에는 사업부·자회사별 언급 횟수가 집계되어 있지 않아 **정확한 상위 세 곳이나 순위는 확정할 수 없습니다.** 다만 반복적으로 다뤄진 정도를 기준으로 보면 다음 세 곳이 두드러집니다.\n\n1. **Enron Energy Services (EES)** — 규제·면허, 소매 에너지 사업, 고객 계약, 공급 및 금융보증 관련 내용에서 가장 꾸준히 등장합니다. [Data: Reports (1, 3, 203, 1044, 1203, +more)]\n2. **Enron Broadband Services (EBS)** — 광대역 사업과 제휴, 영업 손실, 인력 감축 및 구조조정 등이 여러 자료에서 다뤄집니다. [Data: Reports (626, 1199, 1194, 3605, 2637, +more)]\n3. **Dabhol Power Company** — 발전 프로젝트와 전력대금·계약 분쟁, 자금조달 및 법적 대응이 반복적으로 언급됩니다. [Data: Reports (12, 980, 2195, 413, 2188, +more)]\n\nEnronOnline도 운영·거래·위험관리·규제 관련 보고서에서 자주 등장하지만, 사업부나 자회사라기보다는 거래 플랫폼으로 설명됩니다. 따라서 위 세 곳은 **정량 순위가 아니라 자료에서 반복적으로 확인되는 주요 후보**로 보는 것이 적절합니다. [Data: Reports (1048, 417, 2660, 108, 176, +more)]",
+  "cited": {
+    "by_kind": {
+      "Reports": [
+        1,
+        3,
+        203,
+        1044,
+        1203,
+        626,
+        1199,
+        1194,
+        3605,
+        2637,
+        12,
+        980,
+        2195,
+        413,
+        2188,
+        1048,
+        417,
+        2660,
+        108,
+        176
+      ]
+    },
+    "has_more": true
+  },
+  "context": {
+    "n_reports": 827,
+    "n_batches": 75,
+    "n_batches_failed": 0,
+    "n_batches_unparsed": 0,
+    "n_key_points": 172
+  },
+  "key_points": [
+    {
+      "analyst": 2,
+      "score": 100,
+      "answer": "자료 전반에서 반복적으로 다뤄진 세 곳은 Enron Energy Services(EES), Dabhol Power Corporation(다볼 프로젝트), Enron Wholesale Services입니다. 다만 표에는 언급 빈도를 집계한 수치가 없어, 아래 순서는 보고서 간 반복 등장 여부를 기준으로 한 것입니다. [Data: Reports (1, 3, 183, 980, 2195, +more)]"
+    },
+    {
+      "analyst": 5,
+      "score": 100,
+      "answer": "제공된 자료에는 사업부별 언급 횟수의 정확한 집계가 없으므로 엄밀한 순위는 확인할 수 없습니다. 다만 반복적으로 다뤄지고 별도 설명도 있는 세 곳은 Enron Broadband Services(EBS), Enron Networks, EWS입니다. [Data: Reports (626, 1199, 1194)]"
+    },
+    {
+      "analyst": 7,
+      "score": 100,
+      "answer": "제공된 보고서에서 가장 반복적으로 다뤄진 사업부는 Enron Broadband Services(EBS)입니다. EBS는 브로드밴드 사업, 구조조정, 런던 사업 철수·주가 하락 관련 보고서 등 세 건에 등장합니다. [Data: Reports (3605, 117, 2637)]"
+    },
+    {
+      "analyst": 10,
+      "score": 100,
+      "answer": "제공된 자료에서 반복적으로 다뤄진 엔론 사업부 세 곳은 Enron Energy Services(EES), Enron Europe, Enron Global Assets입니다. EES는 위험 관리·위치 분석 및 위험 완화 업무와 관련해 두 보고서에서 언급되며, Enron Europe과 Enron Global Assets는 각각 별도의 보고서에서 주요 사업부로 다뤄집니다. 다만 자료에는 사업부별 언급 횟수를 전체적으로 집계한 수치는 없습니다. [Data: Reports (75, 81, 1084, 2703)]"
+    },
+    {
+      "analyst": 12,
+      "score": 100,
+      "answer": "제공된 자료의 발생 가중치를 기준으로 보면 가장 자주 다뤄진 엔론의 사업부·자회사는 엔론 유럽(가중치 0.0874), 엔론 북미(ENA, 0.0177), 엔론 캐나다(0.0076) 순입니다. 엔론 윈드(0.0066)는 그다음입니다. [Data: Reports (115, 220, 731, 218)]"
+    },
+    {
+      "analyst": 13,
+      "score": 100,
+      "answer": "제공된 자료에서 가장 자주, 그리고 가장 상세하게 다뤄진 사업부는 Enron Energy Services(EES)입니다. 규제·라이선스, 고객 서비스, 환경 사업, 담보 및 금융 문제 등 여러 주제에서 반복적으로 등장합니다. [Data: Reports (203, 113, 1044)]"
+    },
+    {
+      "analyst": 14,
+      "score": 100,
+      "answer": "제공된 자료에서 반복적으로 다뤄진 세 사업부·자회사는 Enron Energy Services(EES), EIM, Enron Wind(ENW)로 보입니다. EES는 캘리포니아 규제·정부업무와 관련해, EIM은 예산·무역 규제·인력 문제와 관련해, Enron Wind는 풍력 사업·프로젝트·정책 활동과 관련해 다뤄졌습니다. 자료에는 언급 횟수의 집계가 없어 엄밀한 빈도 순위는 확인할 수 없습니다. [Data: Reports (83, 110, 119, 1315)]"
+    },
+    {
+      "analyst": 15,
+      "score": 100,
+      "answer": "표의 보고서별 발생 가중치와 주제를 기준으로 가장 두드러지는 사업부는 Enron Energy Services(EES)입니다. EES는 고객 계약, 에너지 공급·운영, 재무 보증 및 규제 관련 이슈를 다룬 별도 커뮤니티의 중심입니다 [Data: Reports (1203)]."
+    },
+    {
+      "analyst": 19,
+      "score": 100,
+      "answer": "제공된 자료에는 사업부별 언급 횟수 집계가 없어 정확한 상위 3곳을 확정할 수는 없습니다. 다만 두 보고서에서 다뤄진 Enron Broadband 계열(Enron Broadband Services Europe 및 Enron Broadband Investments)이 반복적으로 나타나며, 그 밖에 주요 사업부로 ETS와 Enron Communications가 각각 상세히 다뤄집니다. [Data: Reports (1311, 132, 3593)]"
+    },
+    {
+      "analyst": 20,
+      "score": 100,
+      "answer": "자료에는 사업부·자회사별 정확한 언급 횟수가 제시되어 있지 않습니다. 관련 보고서의 occurrence weight를 기준으로 보면 가장 두드러진 세 곳은 Enron North America(ENA), NewPower, Enron Japan입니다. [Data: Reports (1327, 367, 3616)]"
+    },
+    {
+      "analyst": 26,
+      "score": 100,
+      "answer": "제공된 자료에서 여러 보고서에 반복적으로 등장하는 세 곳은 Enron Energy Services(EES), Enron Government Affairs, Enron Direct(캐나다 자회사인 Enron Direct Canada Corp. 포함)입니다. 세 곳 모두 자료상 보고서 2건씩에서 다뤄져 공동으로 가장 자주 언급된 것으로 보입니다. [Data: Reports (1259, 2034, 3991)]"
+    },
+    {
+      "analyst": 27,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론 사업부나 자회사별 언급 빈도 순위가 없어, 가장 자주 다뤄진 세 곳을 확정할 수 없습니다. 자료에서 확인되는 관련 명칭으로는 Enron Japan, Enron Online, AReM이 있지만, AReM은 엔론의 사업부·자회사가 아니라 소매 에너지시장 연합체로 설명됩니다. 따라서 이를 ‘가장 자주 다뤄진 세 사업부나 자회사’라고 단정할 근거는 부족합니다. [Data: Reports (1107, 2406, 971)]"
+    },
+    {
+      "analyst": 28,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론의 사업부나 자회사별 언급 횟수 또는 비교 가능한 집계가 없어, 가장 자주 다뤄진 세 곳을 신뢰성 있게 특정할 수 없습니다. 자료에서 확인되는 사례로는 Government and Regulatory Affairs 및 유럽 규제 업무, Enron Investment Partners, Enron Servicios de Mexico 등이 있지만, 이를 언급 빈도 기준 상위 세 곳이라고 판단할 근거는 없습니다. [Data: Reports (569, 357)]"
+    },
+    {
+      "analyst": 29,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론의 사업부나 자회사별 언급 횟수가 집계되어 있지 않아, 가장 자주 다뤄진 세 곳을 순위로 확정할 수 없습니다. 자료에서 두드러지게 다뤄진 곳으로는 Enron Transportation Services(ETS), Enron Energy Services, Inc.(EESI), Enron Power Marketing, Inc.(EPMI), Enron Energy Marketing Corp.(EEMC)가 있지만, 이 가운데 정확히 상위 세 곳을 가릴 근거는 없습니다. [Data: Reports (1198, 214)]"
+    },
+    {
+      "analyst": 31,
+      "score": 100,
+      "answer": "자료에는 사업부나 자회사별 언급 횟수가 집계되어 있지 않아, ‘가장 자주’ 다뤄진 세 곳을 객관적인 순위로 확정할 수는 없습니다. 다만 사업부 관련 서술의 범위와 구체성을 기준으로 보면 다음 세 곳이 두드러집니다."
+    },
+    {
+      "analyst": 33,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론 사업부나 자회사별 언급 횟수가 집계되어 있지 않아, ‘가장 자주 다뤄진’ 세 곳을 정확한 빈도순으로 확정할 수는 없습니다."
+    },
+    {
+      "analyst": 34,
+      "score": 100,
+      "answer": "제공된 표에는 사업부별 언급 횟수의 명시적 집계가 없지만, 보고서에서 확인되는 주요 세 곳은 Enron Power Marketing, Inc. (EPMI), Enron Energy Services (EES), Enron Business Services (EBS)입니다. EPMI는 전력시장 거래와 규제 절차를 다룬 별도 보고서의 중심이며, EES는 인사·인력 관련 기록과 AB 661 절차에서, EBS는 인사·구직 활동 관련 기록에서 언급됩니다. [Data: Reports (1297, 1129)]"
+    },
+    {
+      "analyst": 36,
+      "score": 100,
+      "answer": "제공된 자료에는 부서·자회사별 언급 횟수의 정량 순위가 없어 정확한 빈도 기준의 상위 세 곳을 확정할 수는 없습니다. 다만 보고서 전반에서 반복적으로 나타나거나 중심적으로 다뤄진 조직을 기준으로 하면 정부업무(Government Affairs), EES, Enron Canada가 두드러집니다. [Data: Reports (82, 340, 327, 3994)]"
+    },
+    {
+      "analyst": 37,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론 사업부·자회사별 언급 횟수가 집계되어 있지 않아, 가장 자주 다뤄진 세 곳을 빈도순으로 확정할 수는 없습니다."
+    },
+    {
+      "analyst": 40,
+      "score": 100,
+      "answer": "자료는 사업부·자회사별 언급 횟수를 집계하지 않으므로 정확한 상위 3곳의 순위는 확인할 수 없습니다. 다만 보고서에서 반복되거나 구체적으로 다뤄진 조직은 다음과 같습니다."
+    },
+    {
+      "analyst": 42,
+      "score": 100,
+      "answer": "제공된 자료에서 엔론의 사업부·자회사로 구체적으로 확인되는 세 곳은 Enron Broadband Services, Enron Europe, Enron Midwest Origination입니다. 다만 자료에는 각 조직별 언급 횟수가 집계되어 있지 않아, 이들을 언급 빈도순으로 확정해 배열할 수는 없습니다 [Data: Reports (173, 2791)]."
+    },
+    {
+      "analyst": 43,
+      "score": 100,
+      "answer": "제공된 표에는 사업부별 언급 횟수가 따로 집계되어 있지 않아 정확한 순위를 확정할 수는 없습니다. 다만 여러 보고서에 걸쳐 확인되는 사업부와 자회사를 기준으로 보면 Enron Energy Services가 가장 뚜렷하게 반복해서 다뤄집니다. [Data: Reports (1006, 1296)]"
+    },
+    {
+      "analyst": 44,
+      "score": 100,
+      "answer": "제공된 자료는 주제별 요약 보고서이며 사업부·자회사별 언급 횟수는 제시하지 않아, 가장 자주 다뤄진 세 곳을 빈도순으로 확정할 수 없습니다."
+    },
+    {
+      "analyst": 46,
+      "score": 100,
+      "answer": "제공된 자료에는 언급 횟수를 집계한 원자료가 없어 정확한 순위는 확인할 수 없습니다. 다만 반복적으로 다뤄지거나 관련 설명이 두드러진 사업부·자회사 세 곳은 다음과 같습니다."
+    },
+    {
+      "analyst": 47,
+      "score": 100,
+      "answer": "제공된 표에는 사업부·자회사별 언급 횟수가 집계되어 있지 않아 엄밀한 빈도 순위는 확인할 수 없습니다. 다만 여러 보고서에서 반복적으로 드러나는 세 조직은 다음과 같습니다."
+    },
+    {
+      "analyst": 48,
+      "score": 100,
+      "answer": "제공된 표에는 엔론 사업부·자회사별 언급 횟수가 따로 집계되어 있지 않아 ‘가장 자주 다뤄진’ 세 곳을 빈도순으로 확정할 수는 없습니다. 다만 명시적으로 확인되는 사업부·조직은 EES의 Mid Market Group, EEOS, Enron Industrial Markets입니다. 각 조직은 표에서 각각 한 보고서에 등장하며, 이를 빈도 순위로 해석할 근거는 없습니다. [Data: Reports (206, 3684, 3110)]"
+    },
+    {
+      "analyst": 50,
+      "score": 100,
+      "answer": "제공된 보고서에서 가장 자주 다뤄진 조직은 엔론의 Western Government Affairs 관련 조직입니다. 캘리포니아 정책 업무, 서부 지역의 정부·정책 조율, 주(州) 단위 옹호 활동을 다룬 보고서 3건에 등장합니다. [Data: Reports (80, 349, 902)]"
+    },
+    {
+      "analyst": 51,
+      "score": 100,
+      "answer": "제공된 자료에는 사업부·자회사별 언급 횟수의 정량 집계가 없어 확정적인 순위를 매길 수는 없습니다. 다만 반복해서 다뤄진 곳은 엔론 인디아와 다볼(Dabhol) 사업입니다. 다볼 전력 분쟁과 관련해 전력 구매자, 대출기관, 보증 및 협상 문제가 여러 차례 언급됩니다. [Data: Reports (2645, 422)]"
+    },
+    {
+      "analyst": 53,
+      "score": 100,
+      "answer": "자료에는 언급 횟수 집계가 없어 정확한 빈도순 3위까지는 확인할 수 없습니다. 다만 사업부·자회사 또는 사업 단위로 확인되는 곳은 Enron Japan, Enron의 계열사로 명시된 NewPower, 그리고 EnronOnline(EOL)입니다. Enron Japan과 NewPower는 각각 지역 사업 및 가정용 가스 서비스 맥락에서 다뤄지고, EnronOnline은 가격 정보와 규제 관련 문의 맥락에서 언급됩니다. [Data: Reports (1103, 2326, 2063, 2647)]"
+    },
+    {
+      "analyst": 56,
+      "score": 100,
+      "answer": "자료에는 사업부·자회사별 언급 횟수가 집계되어 있지 않아 엄밀한 빈도 순위는 확인할 수 없습니다. 다만 각 보고서에서 중심적으로 다뤄진 엔론 관련 사업체를 기준으로 하면, 브라질 사업, Dabhol Power Company, Enron Oil and Gas India가 가장 두드러집니다. [Data: Reports (3494, 1159, 429)]"
+    },
+    {
+      "analyst": 57,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론 사업부·자회사별 언급 횟수나 빈도 순위가 정리되어 있지 않아, 가장 자주 다뤄진 세 곳을 확정할 수는 없습니다. 명시적으로 확인되는 사례로는 Enron North America(ENA), EPMI, Enron SE가 있습니다. 이는 빈도순이라는 뜻은 아닙니다. [Data: Reports (1004, 1778, 2789)]"
+    },
+    {
+      "analyst": 62,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론의 각 사업부·자회사별 언급 횟수가 집계되어 있지 않아, ‘가장 자주 다뤄진’ 세 곳의 순위를 확정할 수는 없습니다."
+    },
+    {
+      "analyst": 63,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론 사업부나 자회사별 언급 횟수가 집계되어 있지 않아, 가장 자주 다뤄진 세 곳을 빈도순으로 확정할 수는 없습니다. 자료에서 명시적으로 확인되는 관련 조직으로는 Enron North America의 West Power Origination 그룹, EPMI, ENA Canada가 있습니다. 이는 확인된 조직의 예시이며 언급 빈도 순위는 아닙니다 [Data: Reports (91, 2440, 3967)]."
+    },
+    {
+      "analyst": 64,
+      "score": 100,
+      "answer": "제공된 자료에서 가장 비중 있게 다뤄진 곳은 엔론의 Government Affairs(정부·규제 담당) 조직입니다. 리처드 샤피로의 글로벌·미주 담당 역할과 North American Government Affairs 그룹의 예산·조직 업무, 정책 활동이 반복해서 언급됩니다. 자료에는 사업부별 언급 횟수의 명시적 집계가 없으므로, 이 순위는 보고서의 서술 비중을 기준으로 한 것입니다. [Data: Reports (2029)]"
+    },
+    {
+      "analyst": 65,
+      "score": 100,
+      "answer": "제공된 자료에서 가장 반복적으로 확인되는 곳은 EES 관련 조직입니다(EES 채권, EES Facilities, East EES desk). 그다음 세 곳을 꼽으면 Enron Retail과 EPMI가 자료에 명시되어 있습니다. 다만 Enron Retail과 EPMI는 각각 한 보고서에서 확인되므로, 이 둘의 빈도 순위까지 확정하기는 어렵습니다. [Data: Reports (1386, 663, 1507)]"
+    },
+    {
+      "analyst": 66,
+      "score": 100,
+      "answer": "제공된 표에는 사업부·자회사별 언급 횟수 집계가 없어 엄밀한 순위는 확인할 수 없습니다. 다만 구체적으로 언급된 항목 가운데는 EPMI가 FERC 대응, PX 참여 및 관련 절차와 연결되어 있고, Enron Energy Marketing과 Enron Energy Services는 PG&E 파산 관련 채권 기록에 함께 등장합니다. 따라서 이 세 곳을 주요하게 다뤄진 사업부·자회사로 꼽을 수 있습니다. [Data: Reports (947, 1439)]"
+    },
+    {
+      "analyst": 67,
+      "score": 100,
+      "answer": "자료에는 사업부·자회사별 언급 횟수가 집계되어 있지 않아 정확한 ‘최다 세 곳’ 순위를 확정할 수는 없습니다. 다만 명칭과 소속이 비교적 분명하게 확인되는 곳은 Enron Energy Services(EES), Enron Business Services(EBS), Enron Canada Commercial Group입니다."
+    },
+    {
+      "analyst": 68,
+      "score": 100,
+      "answer": "자료에는 엔론의 사업부별 언급 횟수를 집계한 순위가 없어 세 곳을 확정적으로 순위화하기는 어렵습니다. 다만 반복적으로 다뤄진 곳은 Regulatory Affairs, Government Affairs, EBS입니다. Regulatory Affairs는 규제·시장 정책 업무와 관련해, Government Affairs는 대외 정책·행정 업무와 관련해 등장하며, EBS는 내부 업무와 정부관계 활동 맥락에서 다뤄집니다. [Data: Reports (441, 204, 3581)]"
+    },
+    {
+      "analyst": 69,
+      "score": 100,
+      "answer": "제공된 자료에는 사업부·자회사별 언급 횟수가 집계되어 있지 않아 정확한 상위 세 곳을 확정할 수는 없습니다. 다만 반복적으로 확인되는 곳은 EES이며, Perfect Commerce의 파일럿, 캘리포니아 직접접근 관련 업무, EES 인증 요건과 연결되어 여러 보고서에 등장합니다. [Data: Reports (89, 863, 693)]"
+    },
+    {
+      "analyst": 71,
+      "score": 100,
+      "answer": "제공된 자료에서 가장 자주 다뤄진 세 곳은 EEMC, EES, EPMI입니다. EEMC와 EES는 NEPOOL의 에너지 결제·선급 및 금융보증 관련 내용에서 함께 다뤄지고, EEMC는 메릴랜드 등록·보증금과 고객 청구 분쟁도 언급됩니다 [Data: Reports (1208, 2438)]."
+    },
+    {
+      "analyst": 72,
+      "score": 100,
+      "answer": "제공된 자료에는 사업부·자회사별 언급 횟수가 따로 집계되어 있지 않지만, 보고서의 주요 주제로 두드러지는 세 곳은 트랜스웨스턴 파이프라인 컴퍼니(Transwestern Pipeline Company), 다브홀 파워 컴퍼니(Dabhol Power Company), 엔론 에너지 서비스(Enron Energy Services)입니다. 트랜스웨스턴은 엔론 자회사로서 파이프라인 사업과 규제 절차의 중심으로 다뤄지고, 다브홀은 엔론이 지배 지분을 보유한 전력 프로젝트 회사로 여러 계약·분쟁 자료에 등장하며, 엔론 에너지 서비스는 UC·CSU 관련 법적 사안에서 언급됩니다. 따라서 이는 정확한 언급 횟수 순위가 아니라 제공된 보고서에서 확인되는 주요 세 곳입니다. [Data: Reports (260, 2677, 116, 1426)]"
+    },
+    {
+      "analyst": 73,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론의 사업부·자회사별 언급 횟수가 집계되어 있지 않아, 가장 자주 다뤄진 세 곳을 순위로 확정할 수 없습니다."
+    },
+    {
+      "analyst": 74,
+      "score": 100,
+      "answer": "제공된 자료에는 엔론의 사업부·자회사별 언급 횟수나 비교 가능한 집계가 없어, 가장 자주 다뤄진 세 곳을 신뢰성 있게 순위화할 수 없습니다."
+    },
+    {
+      "analyst": 1,
+      "score": 95,
+      "answer": "제공된 보고서에서 가장 자주 다뤄진 사업은 Enron India와 Dabhol Power Company 관련 사업입니다. 인도 사업 운영, 대규모 발전소 건설, 전력대금 분쟁, 지분 매각 및 규제·법적 대응이 여러 보고서에서 반복적으로 등장합니다. [Data: Reports (12, 348, 2631, 347, 105)]"
+    },
+    {
+      "analyst": 2,
+      "score": 95,
+      "answer": "Enron Energy Services(EES)는 규제·소매시장 업무, 캘리포니아 규제 이슈, 고객 전력공급 이전, 신용등급 하락에 따른 사업 영향 등 여러 보고서에서 언급됩니다. [Data: Reports (1, 3, 2195, 2188)]"
+    },
+    {
+      "analyst": 3,
+      "score": 95,
+      "answer": "제공된 보고서에서 가장 반복적으로 다뤄진 사업은 EnronOnline입니다. 전자 거래 플랫폼으로서의 운영, 거래·신용·위험관리 시스템과의 연계, 규제 및 시장의 관심, 거래 중단 사례가 여러 보고서에 등장합니다. [Data: Reports (1048, 417, 2660)]"
+    },
+    {
+      "analyst": 4,
+      "score": 95,
+      "answer": "제공된 보고서에서 가장 자주 확인되는 사업 플랫폼은 EnronOnline입니다. Enron의 온라인 거래 플랫폼으로 여러 보고서에서 운영·규제·거래 활동과 관련해 다뤄집니다 [Data: Reports (108, 176, 306, 364)]."
+    },
+    {
+      "analyst": 5,
+      "score": 95,
+      "answer": "Enron Broadband Services(EBS)는 가장 여러 자료에서 두드러집니다. 약 18,000마일 광섬유망과 온라인·미디어 서비스, Microsoft 및 Blockbuster와의 제휴, 영업손실과 비용·인력 축소 등이 다뤄졌고, 다른 자료에서도 Enron의 광대역 사업부로 언급됩니다. [Data: Reports (626, 1199, 1194)]"
+    },
+    {
+      "analyst": 6,
+      "score": 95,
+      "answer": "자료에는 사업부·자회사별 언급 횟수가 집계되어 있지 않아 정확한 순위를 확정할 수는 없습니다. 여러 보고서에 걸쳐 나타나는 정도를 기준으로 보면 Enron North America(ENA)가 가장 두드러집니다. ENA는 Enron의 에너지 거래·연료가격 위험관리 사업부로 설명되고, Cinergy에 발전소 두 곳을 매각한 거래와도 연결됩니다. [Data: Reports (1308, 1201)]"
+    },
+    {
+      "analyst": 9,
+      "score": 95,
+      "answer": "제공된 자료에서 가장 반복적으로 다뤄진 사업부·사업 영역은 Enron Europe으로 보입니다. 유럽의 규제·시장 활동과 리더십, 조직 계획, 홍보 및 거래 활동이 여러 보고서에서 다뤄집니다. 다만 자료에는 언급 횟수의 정확한 집계가 없어 순위는 정성적 판단입니다. [Data: Reports (24, 1080)]"
+    },
+    {
+      "analyst": 17,
+      "score": 95,
+      "answer": "제공된 자료에서 가장 두드러지게 다뤄진 사업부·자회사로는 Enron Broadband Services(EBS)가 있습니다. 통신·광대역 사업, 규제 및 인허가, 해외 활동, 내부 조직개편과 여러 제안 사업이 상세히 언급됩니다. [Data: Reports (3585)]"
+    },
+    {
+      "analyst": 18,
+      "score": 95,
+      "answer": "제공된 보고서에서 반복적으로 다뤄진 사업부·자회사 세 곳은 ETS, EES(Enron Energy Services), Enron Industrial Markets입니다. 보고서별 언급을 기준으로 보면 이들은 각각 두 보고서에서 확인됩니다."
+    },
+    {
+      "analyst": 23,
+      "score": 95,
+      "answer": "제공된 보고서에서 가장 반복적으로 다뤄진 사업부는 엔론의 Government Affairs(정부 업무) 조직입니다. 조직 운영·회의·인력 조정과 구조조정이 각각 다뤄집니다. 다만 사업부별 언급 횟수의 집계 자료는 없어 엄밀한 순위는 확인할 수 없습니다. [Data: Reports (722, 3943)]"
+    },
+    {
+      "analyst": 32,
+      "score": 95,
+      "answer": "제공된 보고서 요약에서 가장 반복적으로 등장하는 조직은 Enron Government Affairs입니다. 정부·규제 업무와 조직 운영을 다룬 보고서 여러 건에서 이 부서와 관련 인물·활동이 언급됩니다. [Data: Reports (323, 837, 830, 3926, 1072)]"
+    },
+    {
+      "analyst": 38,
+      "score": 95,
+      "answer": "제공된 보고서에서 가장 반복적으로 다뤄진 사업부·자회사로는 EPMI가 꼽힙니다. EPMI는 두 보고서에서 전력시장 활동과 FERC 규제 절차의 중심으로 설명됩니다. [Data: Reports (384, 2437)]"
+    },
+    {
+      "analyst": 39,
+      "score": 95,
+      "answer": "제공된 보고서에서 가장 자주 확인되는 사업부는 Enron Energy Services(EES)입니다. EES의 규제·라이선스·보고 업무가 한 보고서에 자세히 다뤄지고, IBM과의 회의 기록에서도 EES 팀이 언급됩니다. [Data: Reports (1074, 3224)]"
+    },
+    {
+      "analyst": 46,
+      "score": 95,
+      "answer": "Enron India와 Dabhol Power Company: Dabhol 전력 프로젝트를 중심으로 미수금, 전력구매계약, 지급보증, 중재, 재협상 및 프로젝트 자금조달 문제가 두 보고서에서 다뤄집니다. [Data: Reports (2678, 433)]"
+    },
+    {
+      "analyst": 71,
+      "score": 95,
+      "answer": "EPMI는 NEPOOL의 금융보증 및 선급 결제 관련 기록에 등장하며, 별도의 규제 관련 항의 서신에서도 다뤄집니다 [Data: Reports (987, 1208, 2438)]."
+    },
+    {
+      "analyst": 22,
+      "score": 94,
+      "answer": "제공된 자료에서 가장 비중 있게 다뤄진 곳은 Enron Energy Services(EES)입니다. Dan Leff의 경영·운영, 캘리포니아 시장 관련 사업 판단, 규제 사안 및 내부 조직 조정이 상세히 다뤄집니다. [Data: Reports (1076)]"
+    },
+    {
+      "analyst": 8,
+      "score": 92,
+      "answer": "자료에서 가장 두드러지는 조직은 Enron Government Affairs입니다. 정부·규제 업무 조직으로, 정책·입법·규제 대응과 대외 연락이 여러 보고서에서 다뤄집니다. 다만 이는 사업부나 자회사라기보다는 회사 내 기능 조직입니다. [Data: Reports (7, 33, 122)]"
+    },
+    {
+      "analyst": 2,
+      "score": 90,
+      "answer": "Dabhol Power Corporation과 인도 다볼 발전 프로젝트는 미지급 전력대금, 전력구매계약 분쟁, 중재, 지분 매각 검토 등으로 여러 보고서에서 다뤄집니다. [Data: Reports (980, 2195, 413, 2188)]"
+    },
+    {
+      "analyst": 9,
+      "score": 90,
+      "answer": "Enron Energy Services(EES)는 소매 전력·에너지 서비스 사업, 고객 계약, 인증·면허, 환경 및 배출권 관련 활동과 함께 상세히 반복 언급됩니다. [Data: Reports (209)]"
+    },
+    {
+      "analyst": 11,
+      "score": 90,
+      "answer": "제공된 자료에는 사업부·자회사별 언급 횟수가 집계되어 있지 않아 정확한 빈도 순위는 확인할 수 없습니다. 다만 다뤄진 비중과 전용 보고서의 내용을 기준으로 보면, 가장 두드러진 세 곳은 Enron Energy Services(EES), Dabhol 프로젝트의 Dabhol Power Company, Enron 계열사 Azurix입니다. [Data: Reports (1260, 2696, 365)]"
+    },
+    {
+      "analyst": 16,
+      "score": 90,
+      "answer": "제공된 보고서들에서 반복 언급된 엔론 사업부·자회사로는 Enron Broadband Services가 있습니다. 한 보고서는 이 사업부의 임원과 역할을 다루고, 다른 보고서들은 broadband 사업부 관련 소문과 투자에 대한 논의를 기록합니다. [Data: Reports (1163, 2315, 2348)]"
+    },
+    {
+      "analyst": 18,
+      "score": 90,
+      "answer": "ETS는 환경·안전, 허가, 배출 관리 업무와 연결되어 다뤄졌으며, 별도로 Enron 캠퍼스의 직장 안전 및 EHS 네트워크에서도 언급됩니다 [Data: Reports (217, 1145)]."
+    },
+    {
+      "analyst": 21,
+      "score": 90,
+      "answer": "자료에서 구체적인 엔론 사업부·자회사로 가장 두드러지게 확인되는 곳은 Portland General Electric(PGE)입니다. 엔론은 1996년 PGE를 인수했고, 이후 Sierra Pacific에 매각하려 했으나 거래는 성사되지 않았습니다. [Data: Reports (2240)]"
+    },
+    {
+      "analyst": 36,
+      "score": 90,
+      "answer": "정부업무(Government Affairs)는 텍사스 규제·정책 대응, Enron Public Affairs의 업무와 예산, 연방·에너지 정책 활동, 캐나다 정부업무 지원 등 여러 보고서에서 다뤄집니다. 자료상 세 후보 중 여러 보고서에 걸쳐 가장 폭넓게 확인됩니다. [Data: Reports (82, 340, 327, 3994)]"
+    },
+    {
+      "analyst": 37,
+      "score": 90,
+      "answer": "자료에서 여러 차례 확인되는 곳은 Enron Power Marketing Inc. (EPMI)입니다. DWR에 대한 전력 거래 제안과 공급 관련 기록에서 언급됩니다. [Data: Reports (268, 239, 686)]"
+    },
+    {
+      "analyst": 40,
+      "score": 90,
+      "answer": "EES는 캘리포니아 규제·상업 문제와 SCE 관련 음의 CTC 청구 논의에 등장하며, 사업과 규제 활동이 가장 두드러지게 다뤄집니다. [Data: Reports (874, 261)]"
+    },
+    {
+      "analyst": 41,
+      "score": 90,
+      "answer": "제공된 표에는 사업부·자회사별 언급 횟수가 따로 집계되어 있지 않아 엄밀한 순위는 확인할 수 없습니다. 보고서에서 반복적으로 등장하거나 별도 커뮤니티로 집중 조명된 곳을 기준으로 보면, Enron Regulatory Affairs가 가장 두드러집니다. FERC·RTO 정책, 규제 제출자료와 내부외부 조율 업무가 폭넓게 다뤄졌습니다. [Data: Reports (2020)]"
+    },
+    {
+      "analyst": 45,
+      "score": 90,
+      "answer": "자료에는 사업부·자회사별 언급 횟수를 집계한 수치가 없어 엄밀한 순위는 확인할 수 없습니다. 다만 제공된 보고서에서 반복적으로 다뤄지거나 상세히 설명된 세 곳은 다음과 같습니다."
+    },
+    {
+      "analyst": 47,
+      "score": 90,
+      "answer": "Enron Government Affairs: 규제·입법·컴플라이언스 조정 및 내부 조직 업무의 중심으로 다뤄집니다. 관련 논의는 다른 보고서의 GA 상업팀·경영진 지원 내용에도 연결됩니다. [Data: Reports (1071, 3931)]"
+    },
+    {
+      "analyst": 52,
+      "score": 90,
+      "answer": "제공된 보고서에서 반복적으로 다뤄진 엔론 사업부·자회사 가운데 하나는 Enron Energy Services(EES)입니다. 금융보증·담보 관련 서신과 보증 취소 및 채권 목록 검토 맥락에서 언급됩니다 [Data: Reports (990, 1075)]."
+    },
+    {
+      "analyst": 56,
+      "score": 90,
+      "answer": "브라질 사업은 에너지 시장 개혁·규제 대응과 천연가스·발전 사업, 자산 매각 가능성 등 엔론의 상업 활동과 관련해 폭넓게 다뤄집니다. [Data: Reports (3494)]"
+    },
+    {
+      "analyst": 67,
+      "score": 90,
+      "answer": "Enron Energy Services(EES)는 Enron Canada Commercial Group이 EES 내 사업 기능으로 설명되고, 별도 기록에서도 ENA/EES로 언급됩니다. 제공된 자료에서 여러 보고서에 걸쳐 확인되는 사업부입니다. [Data: Reports (1217, 3808)]"
+    },
+    {
+      "analyst": 17,
+      "score": 88,
+      "answer": "Enron Europe도 주요하게 다뤄집니다. Mark Schroeder의 정부·규제 업무와 사업 활동, 영국 정부기관과의 접촉, 유럽 전력시장 관련 사안 등이 반복적으로 설명됩니다. [Data: Reports (1090)]"
+    },
+    {
+      "analyst": 8,
+      "score": 86,
+      "answer": "Enron Broadband Services(EBS)는 광섬유망, 브로드밴드 서비스, 사업 제휴와 재정 압박 및 구조조정 계획이 상세히 다뤄져 두드러집니다. [Data: Reports (33, 122)]"
+    },
+    {
+      "analyst": 3,
+      "score": 85,
+      "answer": "다음으로 엔론의 브로드밴드 사업부가 반복해서 언급됩니다. 사업 전망과 어려움, 투자자 우려 및 엔론 주가 하락과의 관련이 다뤄지며, Enron Broadband Services라는 명칭도 등장합니다. [Data: Reports (1009, 353, 2254, 417, 15)]"
+    },
+    {
+      "analyst": 5,
+      "score": 85,
+      "answer": "Enron Networks는 EnronOnline 배치와 상품 소프트웨어 개발, 온라인 마켓플레이스 사업과 관련된 기술 사업부로 다뤄집니다. [Data: Reports (1199)]"
+    },
+    {
+      "analyst": 5,
+      "score": 85,
+      "answer": "EWS는 상업 활동, 리스크 관리와 규제 분석, 사업부 및 인사 검토 회의, 고객 방문·영업 지원 프로그램 등을 포함하는 사업 조직으로 상세히 다뤄집니다. [Data: Reports (1199)]"
+    },
+    {
+      "analyst": 6,
+      "score": 85,
+      "answer": "Enron Energy Services(EES)는 텍사스 전력시장 자료에서 인증 유지와 관련한 담보 계획의 대상이며, 조직 개편 자료에서는 최고경영자 교체와 사업부 구조의 맥락에서 다뤄집니다. [Data: Reports (59, 1201)]"
+    },
+    {
+      "analyst": 7,
+      "score": 85,
+      "answer": "그다음 후보로 Enron North America(ENA)와 Enron Industrial Markets(EIM)가 확인됩니다. 다만 각각 한 보고서에서 다뤄졌고, Portland General Electric이나 Enron Merchant 등 다른 사업체도 각기 한 보고서에 등장합니다. 따라서 제공된 표만으로는 두 번째·세 번째 순위를 확정할 수 없으며, 언급 횟수 자체도 집계되어 있지 않습니다. [Data: Reports (216, 1195, 350, 1105)]"
+    },
+    {
+      "analyst": 9,
+      "score": 85,
+      "answer": "Enron Online(EOL)은 Enron의 거래 플랫폼으로서 운영·기술 기능, 규제기관의 질의와 캘리포니아 조사, 플랫폼 확장 계획 및 이사회 논의와 관련해 반복적으로 다뤄집니다. [Data: Reports (1959, 2319)]"
+    },
+    {
+      "analyst": 16,
+      "score": 85,
+      "answer": "Azurix는 엔론 계열사로, 물·폐수 사업과 재무적 부담이 한 보고서에서 다뤄지고, 다른 보고서에서는 엔론의 Azurix 지분에 대한 투자자 질문이 언급됩니다. [Data: Reports (38, 2348)]"
+    },
+    {
+      "analyst": 17,
+      "score": 85,
+      "answer": "Dabhol Power Company(DPC)는 Enron이 지배 지분 65%를 보유한 프로젝트 회사로, 발전소 사업과 Maharashtra State Electricity Board와의 전력요금·미지급금 분쟁, 자금 조달 및 법적 절차가 폭넓게 다뤄집니다. [Data: Reports (419)]"
+    },
+    {
+      "analyst": 18,
+      "score": 85,
+      "answer": "EES는 재생에너지 및 에너지 효율 사업, Negawatt 프로그램과 잠재적 상업 기회 관련 활동에서 다뤄졌고, ETS 관련 기록에서도 EES 인력이 언급됩니다 [Data: Reports (1204, 217)]."
+    },
+    {
+      "analyst": 18,
+      "score": 85,
+      "answer": "Enron Industrial Markets는 Mobile Energy Services의 EHS·환경 관리 활동과 연결되어 언급되며, 별도의 캠퍼스 EHS 기록에서도 Mobile Energy Services가 해당 조직 아래 보고된 것으로 나옵니다 [Data: Reports (647, 1145)]."
+    },
+    {
+      "analyst": 20,
+      "score": 85,
+      "answer": "ENA는 세 곳 중 가장 높은 관련 보고서 occurrence weight를 보입니다. Enron의 사업부로 설명되며, 에너지 거래와 인프라 활동, 캘리포니아 전력시장 및 규제 업무가 다뤄집니다. [Data: Reports (1327)]"
+    },
+    {
+      "analyst": 21,
+      "score": 85,
+      "answer": "Enron Broadband Services는 별도로 다뤄진 사업부입니다. 네트워크 구축 완료와 스트리밍 미디어 수요 부진을 이유로 인력 감축 계획이 보도됐으며, 영향을 받는 직원은 엔론 내 다른 역할로 재배치될 수도 있다고 설명됐습니다. [Data: Reports (3608)]"
+    },
+    {
+      "analyst": 25,
+      "score": 85,
+      "answer": "자료에는 사업부·자회사별 언급 횟수의 집계가 없어 정확한 상위 3곳을 확정할 수는 없습니다. 다만 보고서에서 확인되는 사업부 기준으로는 Enron Energy Services(EES)가 위험관리 협력 및 일리노이 에너지 관련 논의에 반복적으로 등장합니다. [Data: Reports (720, 219)]"
+    },
+    {
+      "analyst": 26,
+      "score": 85,
+      "answer": "EES는 환경·인허가 업무 및 사업 개발과 연결되어 있고, Enron Government Affairs는 정부 관계·정책 활동과 Enron Direct의 출범 및 운영 지원으로 언급됩니다. Enron Direct는 앨버타·온타리오의 소매 에너지 사업과 지방자치단체 협회와의 가스 공급 계약을 중심으로 다뤄집니다. [Data: Reports (1259, 2034, 3991)]"
+    },
+    {
+      "analyst": 31,
+      "score": 85,
+      "answer": "Enron의 런던·유럽 운영 조직이 두드러집니다. 런던 거점의 정부업무, 인사, 재무, EIM, 석탄·철강·화물 팀과 유럽 정책·사업 조정이 다뤄집니다. [Data: Reports (1082)]"
+    },
+    {
+      "analyst": 32,
+      "score": 85,
+      "answer": "그다음 세 곳을 유일한 순위로 확정하기는 어렵습니다. Enron Energy Services(EES)는 보고서 1072와 2299, EPMI는 837과 1072, Enron Broadband Services(EBS)는 106과 3606에 각각 등장해, 보고서 단위로는 서로 비슷한 빈도입니다. 따라서 세 곳을 꼽으면 EES, EPMI, EBS를 들 수 있지만, 이 자료만으로 이들 사이의 순위를 정할 수는 없습니다. [Data: Reports (1072, 2299, 837, 106, 3606)]"
+    },
+    {
+      "analyst": 33,
+      "score": 85,
+      "answer": "자료에서 구체적으로 다뤄진 곳으로는 Enron India(인도 전력위원회에 대한 통지), Enron Global Markets(사업 및 내부 커뮤니케이션 맥락), 그리고 ENBRAS와 그 자회사 Energia Ltd(소유 관계와 주식 담보)가 있습니다. 다만 이를 언급 빈도 기준의 상위 3곳이라고 단정할 근거는 없습니다. [Data: Reports (2714, 1200, 371)]"
+    },
+    {
+      "analyst": 43,
+      "score": 85,
+      "answer": "Enron Broadband도 Microsoft와의 서비스 계약·소송, Blockbuster와의 독점 계약 종료 등 두 보고서에서 다뤄집니다. [Data: Reports (3607, 431)]"
+    },
+    {
+      "analyst": 45,
+      "score": 85,
+      "answer": "첫째는 Dabhol Power Company(DPC)로, MSEB와의 전력 공급·대금 분쟁, 중재와 소송, 소유권 매각 논의 등이 상세히 다뤄집니다. 둘째는 Enron Public Relations(PR)로, 내부 커뮤니케이션과 대외 홍보 활동이 여러 보고서에 등장합니다. 셋째는 Corporate Public Affairs로, 시설 감사 책임을 넘겨받은 조직으로서 감사 범위와 운영이 설명됩니다. [Data: Reports (418, 1045, 1050, 1147)]"
+    },
+    {
+      "analyst": 46,
+      "score": 85,
+      "answer": "Azurix: Enron의 상하수도 사업으로 소개되며, 부에노스아이레스주 양허사업 분쟁과 종료, Enron의 투자·재편, 북미 사업 매각 등이 다뤄집니다. [Data: Reports (3702)]"
+    },
+    {
+      "analyst": 49,
+      "score": 85,
+      "answer": "제공된 자료에는 사업부별 언급 횟수를 직접 비교할 수 있는 집계가 없어 정확한 빈도순 상위 3곳을 확정하기는 어렵습니다. 다만 확인되는 조직 가운데 가장 반복적으로 다뤄진 곳은 Enron Government Affairs이며, 그 밖에 Enron Public Affairs Group과 Government Affairs-East Power Team이 언급됩니다. 자료는 이들을 사업부·대외업무 조직으로 설명하지만, 자회사라고 밝히지는 않습니다. [Data: Reports (944, 329, 2095, 2463)]"
+    },
+    {
+      "analyst": 50,
+      "score": 85,
+      "answer": "그다음은 Portland General Electric(PGE)입니다. 오리건의 유틸리티·규제 논의와 Northwest Natural Gas의 인수 관련 내용 등 2건의 보고서에서 다뤄집니다. [Data: Reports (349, 2225)]"
+    },
+    {
+      "analyst": 52,
+      "score": 85,
+      "answer": "Enron Energy Marketing Corp.도 반복해서 등장합니다. Marcus Nettelton의 채권·의무 관련 서신과 surety bond 취소 통지 관련 기록에서 다뤄집니다 [Data: Reports (990, 1075)]."
+    },
+    {
+      "analyst": 55,
+      "score": 85,
+      "answer": "자료에는 사업부·자회사별 언급 횟수 집계가 없어 정확한 상위 3곳의 순위를 확정하기는 어렵습니다. 보고서 간 반복해서 확인되는 곳은 Enron South America이며(보고서 998, 3540), Dabhol Power Co.와 West Power Origination도 각각 관련 업무와 함께 다뤄집니다. 따라서 이 세 곳은 자료에서 두드러지는 후보이지만, 서로 간의 빈도 순위까지 뒷받침되지는 않습니다. [Data: Reports (998, 3540, 954)]"
+    },
+    {
+      "analyst": 56,
+      "score": 85,
+      "answer": "Dabhol Power Company는 정부 업무와 협상, 언론 대응, 중재·청구 및 프로젝트 관련 내부 조율의 맥락에서 다뤄집니다. [Data: Reports (1159)]"
+    },
+    {
+      "analyst": 60,
+      "score": 85,
+      "answer": "제공된 자료만으로 전체 엔론 조직 중 상위 세 곳을 빈도순으로 확정하기는 어렵습니다. 다만 자료에서 반복적으로 확인되는 사업부는 Enron Broadband Services(EBS)이며, EBS 지원 업무·기술 라이선스·조직 재편 맥락에서 언급됩니다. 그 밖에 조직 재편과 관련해 HPL과 구 EE&CC가 함께 언급되지만, 두 곳은 제공 자료에서 각각 한 보고서에만 나타나므로 빈도상 순위를 단정할 수 없습니다. [Data: Reports (621, 3588, 3609)]"
+    },
+    {
+      "analyst": 61,
+      "score": 85,
+      "answer": "제공된 보고서에는 사업부·자회사별 언급 횟수 집계가 없어 정확한 ‘상위 세 곳’ 순위를 확정할 수는 없습니다. 다만 이름이 뚜렷하게 등장하고 관련 업무가 설명된 곳으로는 Enron Broadband Services(EBS), Services Group, EWS Services Group이 있습니다. [Data: Reports (3576, 826)]"
+    },
+    {
+      "analyst": 62,
+      "score": 85,
+      "answer": "자료에서 두드러지게 다뤄진 곳 중 하나는 Dabhol Power Corp(DPC)입니다. 엔론의 인도 자회사로 소개되며, 미수 전력대금과 전력구매계약 분쟁, 중재 절차 및 지분 매각 제안의 중심에 있습니다. [Data: Reports (2636)]"
+    },
+    {
+      "analyst": 1,
+      "score": 82,
+      "answer": "EnronOnline은 반복적으로 언급된 주요 거래 사업입니다. 에너지·상품의 전자 거래 플랫폼으로 소개되며, 에너지 거래 역량과 관련 규제 문제도 함께 다뤄집니다. [Data: Reports (105, 348, 2631)]"
+    },
+    {
+      "analyst": 22,
+      "score": 82,
+      "answer": "Enron Development는 엔론 내 사업부로 명시되어 있으며, EES와의 인사·조직 관련 논의 및 구성원과의 연결이 다뤄집니다. [Data: Reports (1076)]"
+    },
+    {
+      "analyst": 41,
+      "score": 82,
+      "answer": "EES(Enron Energy Services)는 일리노이에서의 소매 전력 판매·시장 진입과 관련해 다뤄졌고, 별도의 Niagara Mohawk 보고서에서는 가스 사업 위험 등을 담보하기 위한 430만 달러 마진콜의 당사자로 등장합니다. [Data: Reports (1352, 226)]"
+    },
+    {
+      "analyst": 8,
+      "score": 81,
+      "answer": "Enron Japan은 일본 전력시장 진출과 규제 대응, 사업 개발 및 운영 축소 관련 내용이 반복적으로 등장합니다. [Data: Reports (122, 627)]"
+    },
+    {
+      "analyst": 15,
+      "score": 80,
+      "answer": "다음으로 두드러지는 곳은 Enron South America입니다. 국제 정부 업무와 지역 사업 운영, 자산·투자 전략 및 경영진 교체를 다룬 보고서에서 중심적으로 다뤄집니다 [Data: Reports (168)]."
+    },
+    {
+      "analyst": 16,
+      "score": 80,
+      "answer": "Enron South America는 지역 사업과 경영진 교체가 별도 보고서에서 다뤄졌으며, 또 다른 보고서는 엔론의 남미 투자에 대한 우려를 언급합니다. [Data: Reports (1163, 2315)]"
+    },
+    {
+      "analyst": 21,
+      "score": 80,
+      "answer": "Enron International은 엔론의 사업부로 명시되며, 개발도상국에서 철수하려는 전략과 Dabhol 프로젝트에서 철수하려는 맥락으로 언급됩니다. [Data: Reports (187)]"
+    },
+    {
+      "analyst": 23,
+      "score": 80,
+      "answer": "Enron Online(EOL)은 FERC의 질의와 엔론의 거래·위험 관리 통제 검토 맥락에서 주요하게 다뤄집니다. [Data: Reports (381)]"
+    },
+    {
+      "analyst": 38,
+      "score": 80,
+      "answer": "EES도 EPMI와 함께 두 보고서에 등장하며, FERC 인가·보고 업무와 재정 보증 관련 내용에서 언급됩니다. [Data: Reports (384, 2437)]"
+    },
+    {
+      "analyst": 39,
+      "score": 80,
+      "answer": "Enron Broadband Services(EBS)는 브로드밴드·통신 사업과 여러 지역의 규제 및 사업 활동을 중심으로 별도 보고서에서 폭넓게 다뤄집니다. [Data: Reports (623)]"
+    },
+    {
+      "analyst": 40,
+      "score": 80,
+      "answer": "Enron의 소매 전력 사업 및 Retail Electric Market Group은 고객 선택, 시장 개방, 규제·요금 문제와 관련해 언급됩니다. 자료가 두 표현을 같은 조직이라고 명시하지는 않으므로 여기서는 소매 사업 관련 조직으로 묶어 표시합니다. [Data: Reports (874, 236)]"
+    },
+    {
+      "analyst": 47,
+      "score": 80,
+      "answer": "EES(Enron Energy Services): 언론 문의와 관련된 조직으로 언급되고, 보증금 요청이 EES에 미칠 영향도 논의되어 있습니다. [Data: Reports (1051, 1071)]"
+    },
+    {
+      "analyst": 52,
+      "score": 80,
+      "answer": "Enron Broadband Services(EBS)는 정부 업무 및 규제 정책 네트워크 보고서에서 주요 사업부로 다뤄집니다. 케이블 정책, 규제 대응, FCC 관련 업무와 내부 조정이 설명됩니다 [Data: Reports (622)]."
+    },
+    {
+      "analyst": 56,
+      "score": 80,
+      "answer": "Enron Oil and Gas India는 Mukta, Panna, Tapti 유전 지분 매각과 합작사업의 기존 파트너 및 잠재적 입찰자들과 관련해 다뤄집니다. [Data: Reports (429)]"
+    },
+    {
+      "analyst": 1,
+      "score": 78,
+      "answer": "Portland General Electric(PGE)도 여러 보고서에서 언급됩니다. Enron의 매각 대상 또는 매각 논의와 관련된 사업·자산으로 다뤄졌습니다. [Data: Reports (9, 348, 2631)]"
+    },
+    {
+      "analyst": 22,
+      "score": 76,
+      "answer": "Enron Metals는 유럽 자산의 환경·안전 검토, 규제기관 관련 업무, LME 벌금 및 인력 감축 계획과 관련해 다뤄집니다. 자료에는 사업부별 언급 횟수 집계가 없어, 이 세 곳은 제공된 보고서에서 다뤄진 범위와 비중을 기준으로 꼽았습니다. [Data: Reports (648)]"
+    },
+    {
+      "analyst": 2,
+      "score": 75,
+      "answer": "Enron Wholesale Services는 도매 에너지 서비스·거래 사업부로 언급되며, 경영진과 사업 구조를 다룬 보고서들에 등장합니다. [Data: Reports (183, 980)]"
+    },
+    {
+      "analyst": 3,
+      "score": 75,
+      "answer": "엔론의 Wholesale Marketing and Trading Division도 주요하게 다뤄집니다. 핵심 사업부로 소개되고 2001년 3분기 실적과 관련해 강한 수익을 냈다는 내용이 보고서에 나옵니다. [Data: Reports (417, 2660)]"
+    },
+    {
+      "analyst": 4,
+      "score": 75,
+      "answer": "그다음으로는 Enron의 브로드밴드 사업이 반복적으로 언급됩니다. 비핵심 사업 및 주가 기대와 관련해 다뤄지고, UBS Warburg의 Enron 관련 분석 맥락에도 등장합니다 [Data: Reports (160, 363)]."
+    },
+    {
+      "analyst": 4,
+      "score": 75,
+      "answer": "Enron Credit도 여러 보고서에서 다뤄집니다. 기업 신용정보·평가와 디지털 파산 스왑 거래 기능을 갖춘 제품으로 소개되며, 출시와 언론 보도 내용이 포함됩니다 [Data: Reports (2633, 3889)]."
+    },
+    {
+      "analyst": 6,
+      "score": 75,
+      "answer": "Enron Wholesale Services는 Enron의 가스·전력 거래 및 사업개발을 담당한 주요 사업부로 설명되며, 북미 사업개발과 캐나다·뉴잉글랜드 관련 활동, 경영진 구성이 함께 다뤄집니다. 다만 자료상 이 사업부를 다룬 별도 보고서는 확인되지 않아, 세 곳 중 반복 언급 정도는 상대적으로 불확실합니다. [Data: Reports (1201)]"
+    },
+    {
+      "analyst": 13,
+      "score": 75,
+      "answer": "다음으로 Enron Broadband Services(EBS)가 확인됩니다. EES와 함께 구조조정 대상으로 언급되고, 별도 자료에서는 EBS Systems의 CIO 지정이 다뤄집니다. [Data: Reports (203, 1044)]"
+    },
+    {
+      "analyst": 20,
+      "score": 75,
+      "answer": "NewPower는 Enron 계열사로 언급되며, 소매 가스·전력 사업과 시장 활동을 다룬 보고서가 뒤를 잇습니다. [Data: Reports (367)]"
+    },
+    {
+      "analyst": 23,
+      "score": 75,
+      "answer": "Enron Communications와 관련 사업부인 Enron Broadband Services(EBS)는 TARL 회의, 통신 규제 조사, 국제 대역폭 거래 및 라이선스 검토와 관련해 다뤄집니다. [Data: Reports (624)]"
+    },
+    {
+      "analyst": 31,
+      "score": 75,
+      "answer": "Enron UK Power는 Paul Dawson 및 동료들의 규제·시장 업무와 Ofgem 협의, BSC Panel 관련 활동에서 언급됩니다. [Data: Reports (1083)]"
+    },
+    {
+      "analyst": 36,
+      "score": 75,
+      "answer": "EES는 서부 지역 위험 포지션 관리, 계약·결제·회계 관련 검토, 청구 및 거래 논의 등 상업·운영 업무의 맥락에서 다뤄집니다. 특히 Jeff Richter와 Kevin Keeney의 관련 업무가 기록되어 있습니다. [Data: Reports (82)]"
+    },
+    {
+      "analyst": 36,
+      "score": 75,
+      "answer": "Enron Canada는 정부업무 지원과 인력·비용 배분, Rob Hemstock의 정부업무 리더십, Sundance B 전력구매계약(PPA) 및 앨버타 전력시장 활동을 중심으로 상세히 다뤄집니다. [Data: Reports (3994)]"
+    },
+    {
+      "analyst": 41,
+      "score": 75,
+      "answer": "Enron India는 Dabhol 발전 프로젝트의 미지급 전력대금 분쟁과 사업 지분 매각 추진을 다룬 두 보고서에서 반복 등장합니다. 다만 자료에는 언급 횟수의 정확한 집계가 없어, 다른 단일 커뮤니티 보고서와의 빈도 순위는 확정할 수 없습니다. [Data: Reports (2736, 2641)]"
+    },
+    {
+      "analyst": 43,
+      "score": 75,
+      "answer": "Dabhol Power Company는 보고서 하나에서 다뤄지지만, MSEB와의 전력구매계약 분쟁, 미지급 대금, 공급 중단 및 프로젝트 규모 등 상세하게 다뤄진 사업체입니다. 따라서 ‘자주’라는 횟수 기준보다는 제공된 자료에서 두드러진 사업체로 꼽을 수 있습니다. [Data: Reports (2679)]"
+    },
+    {
+      "analyst": 44,
+      "score": 75,
+      "answer": "자료에서 이름이 확인되는 관련 조직으로는 Enron Energy Services, Enron RTO Team, Enron의 일본 사업부가 있습니다. California Team도 언급되므로, 이 자료만으로는 이들 중 상위 세 곳을 구분하기 어렵습니다. [Data: Reports (828, 90, 3614, 88)]"
+    },
+    {
+      "analyst": 46,
+      "score": 75,
+      "answer": "EES/ENA: 월간 보고 및 정부·에너지 업무 업데이트와 관련해 Gottfredson의 업무에서 언급됩니다. 별도 자료에는 EESO의 미지급 청구서 분쟁도 나오지만, 자료만으로 EES/ENA와 EESO가 같은 조직이라고 단정할 수는 없습니다. [Data: Reports (1002, 1070)]"
+    },
+    {
+      "analyst": 58,
+      "score": 75,
+      "answer": "자료에는 사업부·자회사별 언급 횟수가 집계되어 있지 않아 정확한 빈도순위를 확정할 수는 없습니다. 다만 두드러지게 다뤄진 세 곳은 Enron Wholesale Gas(규제·가스 사업), Dabhol Power(인도 발전사업), 그리고 ENA(가스 헤징 및 파이프라인 금융 논의)입니다. [Data: Reports (941, 435, 403)]"
+    },
+    {
+      "analyst": 62,
+      "score": 75,
+      "answer": "Enron Government Affairs도 주요하게 나타납니다. 온타리오 에너지 정책을 둘러싼 대외 협력·옹호 활동이 소개되고, 별도 자료에서는 해당 부서의 내부 웹사이트와 업무가 언급됩니다. [Data: Reports (726, 628)]"
+    },
+    {
+      "analyst": 64,
+      "score": 75,
+      "answer": "다음은 Enron Oil and Gas India입니다. Mukta·Panna·Tapti 유전 합작사업에서의 지분과 운영자 역할, 자산 매각 및 입찰 논의에서 반복적으로 등장합니다. [Data: Reports (2724)]"
+    },
+    {
+      "analyst": 67,
+      "score": 75,
+      "answer": "EBS(Enron Business Services)는 EBS의 실적에 관한 내부 연락과 논의 맥락에서 언급됩니다. [Data: Reports (447)]"
+    },
+    {
+      "analyst": 67,
+      "score": 75,
+      "answer": "Enron Canada Commercial Group은 Enron Canada의 사업 기능으로, 대형 사업자 대상 상품·서비스 및 에너지 활동의 상업 업무와 관련해 다뤄집니다. [Data: Reports (1217)]"
+    },
+    {
+      "analyst": 73,
+      "score": 75,
+      "answer": "다만 개별 보고서의 중심 대상으로 명확히 다뤄진 곳은 Enron Government Affairs Group(정부·규제 업무 및 프로젝트 추적)과 San Juan Gas(푸에르토리코 remediation 사업)입니다. Enron Power Marketing은 FERC의 전력 송전 권한 관련 법적 사안에서 언급되지만, 자료만으로 이 세 곳이 빈도 기준 상위라고 단정할 수는 없습니다. [Data: Reports (4026, 505, 330)]"
+    },
+    {
+      "analyst": 74,
+      "score": 75,
+      "answer": "자료에서 확인되는 엔론 관련 사업 조직으로는 풍력 터빈 사업부로 묘사된 Enron Wind Corp와 UC/CSU 관련 청문회에 등장하는 Enron Energy Services가 있습니다. 다만 이 정보만으로 두 곳이 빈도 기준 상위 세 곳이라고 판단할 수는 없습니다. [Data: Reports (1592, 1093)]"
+    },
+    {
+      "analyst": 20,
+      "score": 70,
+      "answer": "Enron Japan은 일본 내 지역 사업 운영으로 설명되며, 전력 도매·마케팅, 규제기관 대응, 송전망 접근 계획과 전력시장 개혁 관련 활동이 다뤄집니다. [Data: Reports (3616)]"
+    },
+    {
+      "analyst": 47,
+      "score": 70,
+      "answer": "Risk Analytics & Fundamentals Group: 규제 위험을 분석·관리하고 Enron의 자산 및 상업 포지션을 지원하는 조직으로 다뤄집니다. 다만 제공된 표에서는 주로 한 보고서에서 상세히 설명됩니다. [Data: Reports (3931)]"
+    },
+    {
+      "analyst": 51,
+      "score": 70,
+      "answer": "ENA Legal은 캘리포니아 계약 검토를 지원하고 관련 규제·상업 사안을 조율한 엔론의 법무 조직이자 사업부로 다뤄집니다. [Data: Reports (876)]"
+    },
+    {
+      "analyst": 61,
+      "score": 70,
+      "answer": "EBS는 Government Affairs의 정책·규제 모니터링과 회의 활동, 그리고 EBS 소속 행정 인력 관련 내용으로 다뤄집니다. [Data: Reports (3576)]"
+    },
+    {
+      "analyst": 4,
+      "score": 65,
+      "answer": "다만 자료는 사업부·자회사별 언급 횟수를 일관된 방식으로 집계하지 않으므로, EnronOnline이 가장 자주 다뤄졌다는 점 외에 브로드밴드 사업과 Enron Credit의 정확한 순위는 확정하기 어렵습니다."
+    },
+    {
+      "analyst": 18,
+      "score": 65,
+      "answer": "보고서는 사업부별 언급 횟수를 정량적으로 집계하지 않으므로, 위 세 곳은 제공된 자료에서 여러 보고서에 걸쳐 반복해서 확인되는 조직이며 정확한 순위는 확정할 수 없습니다 [Data: Reports (217, 647, 1145, 1204)]."
+    },
+    {
+      "analyst": 21,
+      "score": 65,
+      "answer": "다만 표에는 사업부·자회사별 언급 횟수가 집계되어 있지 않습니다. 따라서 위 세 곳은 제공된 자료에서 구체적으로 확인되는 주요 대상이며, 엄밀한 언급 빈도 순위라고 단정할 수는 없습니다. [Data: Reports (2240, 3608, 187)]"
+    },
+    {
+      "analyst": 25,
+      "score": 65,
+      "answer": "다른 보고서에서 확인되는 Enron 사업부로는 Enron Corporate가 언급됩니다. 다만 제공된 자료만으로는 EES나 다른 사업부와 비교한 언급 빈도를 판단하기 어렵습니다. [Data: Reports (84)]"
+    },
+    {
+      "analyst": 31,
+      "score": 65,
+      "answer": "Deal Structuring 및 Deal Management는 거래의 생애주기와 완료 과정에서 맡는 역할, 내부 부서 간 연결 기능, Deb Merril의 발표를 중심으로 다뤄집니다. [Data: Reports (234)]"
+    },
+    {
+      "analyst": 38,
+      "score": 65,
+      "answer": "Government Affairs는 Enron의 정부·정치·입법·규제 및 공공정책 업무를 맡은 조직으로, 별도 보고서에서 폭넓은 활동이 다뤄집니다. 이 자료에서 다른 후보보다 반복적으로 등장했다고 단정할 만한 집계는 제공되지 않습니다. [Data: Reports (1087)]"
+    },
+    {
+      "analyst": 40,
+      "score": 65,
+      "answer": "ENA(Enron North America)는 Government Affairs 지원 범위와 함께 언급됩니다. 다만 제공된 요약에서는 다른 후보들보다 관련 내용이 제한적이어서, 이 순위는 정확한 언급 횟수에 따른 순위가 아닙니다. [Data: Reports (874)]"
+    },
+    {
+      "analyst": 50,
+      "score": 65,
+      "answer": "3위는 한 조직으로 특정하기 어렵습니다. 제공된 보고서 기준으로 Enron Power Marketing, Enron Energy Services, EHS, Enron Credit Resources가 각각 1건씩 등장해 공동으로 그다음 빈도입니다. 따라서 자료만으로 이 중 하나를 단독 3위로 정할 수 없습니다. [Data: Reports (80, 1320, 3724, 3703)]"
+    },
+    {
+      "analyst": 52,
+      "score": 65,
+      "answer": "이 순위는 제공된 보고서에서 각 사업부·자회사가 반복적으로 나타나는 정도를 기준으로 한 것입니다. 표에는 사업부별 언급 횟수가 별도로 집계되어 있지 않아 정확한 횟수나 순위 차이를 확정할 수는 없습니다 [Data: Reports (622, 990, 1075)]."
+    },
+    {
+      "analyst": 61,
+      "score": 65,
+      "answer": "Services Group은 주(州)별 가스·전력 면허 업무, 문서와 현황 관리, 공공사업자 계약 지원 및 PX 계산 정보 공유와 관련해 언급됩니다. [Data: Reports (826)]"
+    },
+    {
+      "analyst": 62,
+      "score": 65,
+      "answer": "ENA Canada는 온타리오의 배출권 거래 규정 초안에 대한 의견을 조율한 조직으로 언급됩니다. 다만 자료만으로 이를 엔론의 자회사라고 단정하거나 다른 조직보다 더 자주 언급됐다고 판단할 수는 없습니다. [Data: Reports (726)]"
+    },
+    {
+      "analyst": 69,
+      "score": 65,
+      "answer": "Origination 및 Structuring은 캘리포니아 CPUC 직접접근 조사와 관련한 내부 논의에서 등장합니다. Keeney와 Frazier가 제안된 서류에 Origination 의견을 제공하도록 지정되었고, 두 기능은 관련 조정 회의에도 포함됐습니다. [Data: Reports (863)]"
+    },
+    {
+      "analyst": 13,
+      "score": 60,
+      "answer": "Enron Wind도 주요하게 다뤄집니다. 특히 매각 가능성과 Vestas의 잠재적 인수 검토가 언급되지만, 제공된 요약에서는 주로 한 보고서에 집중되어 있어 EES나 EBS보다 반복성은 낮습니다. [Data: Reports (426)]"
+    },
+    {
+      "analyst": 15,
+      "score": 60,
+      "answer": "세 번째로는 Enron의 소매 전력 사업을 이전받은 NewPower Holdings가 꼽힙니다. 보고서는 Enron이 전 주에 걸친 소매 전력 판매 사업을 NewPower로 이전했다고 설명합니다 [Data: Reports (2215)]."
+    },
+    {
+      "analyst": 25,
+      "score": 60,
+      "answer": "Enron Clean Fuels는 텍사스 메탄올 공장의 환경·허가·폐기물 관련 업무를 다룬 보고서에 등장합니다. 이 역시 언급 빈도 순위를 확정할 만큼의 횟수 정보는 제공되지 않습니다. [Data: Reports (1314)]"
+    },
+    {
+      "analyst": 37,
+      "score": 60,
+      "answer": "그 밖에 엔론의 소매·도매 사업 분리 제안이 한 기록에서 다뤄집니다. [Data: Reports (686)]"
+    },
+    {
+      "analyst": 51,
+      "score": 60,
+      "answer": "Enron Development는 OPIC과의 터빈 수출 관련 연락 및 브라질 Eletrobolt 프로젝트 통화 조율 맥락에서 언급됩니다. 자료상 다른 사업부·자회사와 비교할 언급 횟수는 확인되지 않습니다. [Data: Reports (422)]"
+    },
+    {
+      "analyst": 61,
+      "score": 60,
+      "answer": "EWS Services Group은 Evan Hughes와 연결되어 있으며, DeDASR 업무 및 고객·계약 전환 관련 운영 조정 맥락에서 다뤄집니다. [Data: Reports (826)]"
+    },
+    {
+      "analyst": 39,
+      "score": 55,
+      "answer": "세 번째로는 Enron의 환경·EHS 업무가 자료에 등장합니다. 다만 이는 환경 규정 준수 및 보고 기능으로 설명되며, 별도의 사업부나 자회사라고 명확히 확인되지는 않습니다. 따라서 자료만으로 세 번째 사업부·자회사를 확정하기는 어렵습니다. [Data: Reports (3720, 16)]"
+    },
+    {
+      "analyst": 64,
+      "score": 55,
+      "answer": "세 번째는 Enron Energy Services입니다. SDGE의 계량기 설치 요청과 관련해 언급됩니다. 다만 이 조직에 대한 자료상의 언급은 앞의 두 곳보다 제한적이며, 세 곳의 정확한 언급 횟수나 순위를 확인할 수 있는 집계는 제공되지 않았습니다. [Data: Reports (1512)]"
+    },
+    {
+      "analyst": 69,
+      "score": 55,
+      "answer": "EEMC는 가스 면허 안건과 보증금 요건, 잠정 승인 추진을 다룬 보고서에서 확인됩니다. 다만 이 자료만으로 EEMC가 다른 사업부나 자회사보다 더 자주 언급됐다고 단정할 수는 없습니다. [Data: Reports (827)]"
+    },
+    {
+      "analyst": 37,
+      "score": 50,
+      "answer": "엔론과 취리히의 EWZ가 공동으로 관리하는 전력거래 합작회사도 별도로 언급됩니다. 다만 자료만으로는 이곳이 다른 엔론 사업부나 자회사보다 더 자주 다뤄졌다고 판단할 수 없습니다. [Data: Reports (2638)]"
+    },
+    {
+      "analyst": 15,
+      "score": 45,
+      "answer": "다만 표에는 사업부·자회사별 언급 횟수가 직접 집계되어 있지 않습니다. 따라서 위 순위는 보고서의 발생 가중치와 해당 사업부가 보고서의 중심 주제인지 여부를 바탕으로 한 것이며, 정확한 언급 횟수 순위라고 단정할 수는 없습니다 [Data: Reports (1203, 168, 2215)]."
+    },
+    {
+      "analyst": 17,
+      "score": 45,
+      "answer": "자료에는 사업부나 자회사별 언급 횟수가 별도로 집계되어 있지 않으므로, 위 세 곳은 제공된 보고서에서 다뤄진 내용의 범위와 상세도를 기준으로 한 답입니다. [Data: Reports (3585, 1090, 419)]"
+    },
+    {
+      "analyst": 13,
+      "score": 35,
+      "answer": "자료에는 사업부별 언급 횟수를 직접 집계한 수치가 없습니다. 따라서 위 순위는 제공된 보고서 요약에서의 등장 빈도와 다뤄진 범위를 기준으로 한 것입니다."
+    }
+  ],
+  "batches": [
+    {
+      "index": 1,
+      "report_ids": [
+        105,
+        9,
+        12,
+        348,
+        2631,
+        347,
+        351,
+        2247
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12105,
+      "output_tokens": 363,
+      "seconds": 6.73,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 2,
+      "report_ids": [
+        1,
+        980,
+        3,
+        183,
+        2195,
+        484,
+        413,
+        2188
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12154,
+      "output_tokens": 465,
+      "seconds": 10.51,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 3,
+      "report_ids": [
+        5,
+        15,
+        353,
+        2254,
+        417,
+        1048,
+        2660,
+        2202,
+        1009
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 11612,
+      "output_tokens": 386,
+      "seconds": 5.75,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 4,
+      "report_ids": [
+        266,
+        108,
+        176,
+        306,
+        363,
+        364,
+        2633,
+        3889,
+        112,
+        160
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 11721,
+      "output_tokens": 457,
+      "seconds": 7.7,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 5,
+      "report_ids": [
+        14,
+        6,
+        32,
+        355,
+        1199,
+        626,
+        1194,
+        695,
+        1182,
+        2208
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12163,
+      "output_tokens": 484,
+      "seconds": 10.89,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 6,
+      "report_ids": [
+        59,
+        1035,
+        423,
+        1201,
+        3018,
+        2285,
+        1308,
+        2239,
+        2317
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12001,
+      "output_tokens": 480,
+      "seconds": 10.11,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 7,
+      "report_ids": [
+        10,
+        1105,
+        350,
+        216,
+        3605,
+        1195,
+        2286,
+        117,
+        2206,
+        2637,
+        128
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12343,
+      "output_tokens": 293,
+      "seconds": 8.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 8,
+      "report_ids": [
+        7,
+        33,
+        691,
+        25,
+        122,
+        627,
+        583,
+        2314,
+        2323,
+        175
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12829,
+      "output_tokens": 321,
+      "seconds": 7.57,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 9,
+      "report_ids": [
+        24,
+        1080,
+        209,
+        416,
+        3455,
+        380,
+        1959,
+        360,
+        2319,
+        2192
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12887,
+      "output_tokens": 400,
+      "seconds": 5.98,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 10,
+      "report_ids": [
+        1615,
+        81,
+        75,
+        1180,
+        1084,
+        2278,
+        3888,
+        2703,
+        2257,
+        2191,
+        2216
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11580,
+      "output_tokens": 209,
+      "seconds": 5.24,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 11,
+      "report_ids": [
+        4,
+        140,
+        386,
+        2696,
+        2658,
+        1260,
+        1196,
+        365,
+        3870
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12164,
+      "output_tokens": 166,
+      "seconds": 4.65,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 12,
+      "report_ids": [
+        0,
+        115,
+        220,
+        2462,
+        731,
+        218,
+        1137,
+        2194
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11532,
+      "output_tokens": 157,
+      "seconds": 4.42,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 13,
+      "report_ids": [
+        203,
+        113,
+        415,
+        477,
+        2651,
+        426,
+        661,
+        1044,
+        1969
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12188,
+      "output_tokens": 426,
+      "seconds": 8.23,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 14,
+      "report_ids": [
+        83,
+        94,
+        110,
+        609,
+        1315,
+        2646,
+        1193,
+        308,
+        130,
+        3871,
+        134
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12292,
+      "output_tokens": 223,
+      "seconds": 5.54,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 15,
+      "report_ids": [
+        383,
+        1203,
+        168,
+        1140,
+        1042,
+        2652,
+        2339,
+        3626,
+        1842,
+        2350,
+        2215,
+        189,
+        1008,
+        194,
+        999
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12519,
+      "output_tokens": 493,
+      "seconds": 8.63,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 16,
+      "report_ids": [
+        38,
+        1021,
+        149,
+        354,
+        2217,
+        1163,
+        2189,
+        2315,
+        2348,
+        2190,
+        2186
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12017,
+      "output_tokens": 352,
+      "seconds": 9.06,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 17,
+      "report_ids": [
+        53,
+        1090,
+        419,
+        3585,
+        562,
+        629,
+        1641,
+        1961,
+        2650,
+        36
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12067,
+      "output_tokens": 473,
+      "seconds": 5.8,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 18,
+      "report_ids": [
+        604,
+        1192,
+        1204,
+        217,
+        647,
+        317,
+        414,
+        1145,
+        3348,
+        1950
+      ],
+      "n_key_points": 5,
+      "prompt_tokens": 12369,
+      "output_tokens": 528,
+      "seconds": 8.97,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 19,
+      "report_ids": [
+        825,
+        3021,
+        231,
+        1311,
+        3593,
+        2682,
+        989,
+        3482,
+        1078,
+        1046,
+        132,
+        2198,
+        2961,
+        155
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12320,
+      "output_tokens": 170,
+      "seconds": 7.63,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 20,
+      "report_ids": [
+        85,
+        2352,
+        2945,
+        1091,
+        1327,
+        367,
+        3616,
+        2324,
+        2207,
+        2643,
+        1591,
+        1017,
+        197
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12712,
+      "output_tokens": 419,
+      "seconds": 5.92,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 21,
+      "report_ids": [
+        873,
+        298,
+        1617,
+        399,
+        334,
+        654,
+        2240,
+        2746,
+        3608,
+        187,
+        3079
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12623,
+      "output_tokens": 485,
+      "seconds": 7.13,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 22,
+      "report_ids": [
+        324,
+        485,
+        1076,
+        1086,
+        648,
+        2238,
+        495,
+        2467,
+        3613,
+        51,
+        193
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12792,
+      "output_tokens": 368,
+      "seconds": 7.38,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 23,
+      "report_ids": [
+        381,
+        238,
+        722,
+        624,
+        1034,
+        3347,
+        1382,
+        3943,
+        995,
+        2196,
+        151
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 11860,
+      "output_tokens": 330,
+      "seconds": 6.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 24,
+      "report_ids": [
+        13,
+        245,
+        223,
+        611,
+        560,
+        2241,
+        2699,
+        594,
+        613,
+        157
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12441,
+      "output_tokens": 150,
+      "seconds": 9.33,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 25,
+      "report_ids": [
+        84,
+        326,
+        267,
+        720,
+        344,
+        219,
+        118,
+        3742,
+        1314,
+        161
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12847,
+      "output_tokens": 361,
+      "seconds": 5.91,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 26,
+      "report_ids": [
+        1128,
+        736,
+        1259,
+        359,
+        2034,
+        3685,
+        3991,
+        3499,
+        2148,
+        3998,
+        2320,
+        2298,
+        2418,
+        2639
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12730,
+      "output_tokens": 318,
+      "seconds": 6.28,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 27,
+      "report_ids": [
+        19,
+        2406,
+        2119,
+        1816,
+        2624,
+        971,
+        1107,
+        1141,
+        1908,
+        1907
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12519,
+      "output_tokens": 215,
+      "seconds": 5.86,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 28,
+      "report_ids": [
+        109,
+        1776,
+        569,
+        3521,
+        836,
+        304,
+        1059,
+        357,
+        2251,
+        3524,
+        2321
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11811,
+      "output_tokens": 181,
+      "seconds": 7.85,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 29,
+      "report_ids": [
+        322,
+        131,
+        3028,
+        2493,
+        214,
+        1198,
+        652,
+        3325,
+        377,
+        2293,
+        2008
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12323,
+      "output_tokens": 196,
+      "seconds": 8.87,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 30,
+      "report_ids": [
+        985,
+        1155,
+        425,
+        1142,
+        1077,
+        210,
+        375,
+        1359,
+        2364,
+        3696,
+        139,
+        147
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12122,
+      "output_tokens": 156,
+      "seconds": 6.7,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 31,
+      "report_ids": [
+        938,
+        492,
+        1082,
+        1083,
+        2490,
+        1323,
+        297,
+        2291,
+        2985,
+        234,
+        984
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12821,
+      "output_tokens": 421,
+      "seconds": 20.7,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 32,
+      "report_ids": [
+        323,
+        837,
+        830,
+        1922,
+        1072,
+        3926,
+        106,
+        2683,
+        2299,
+        3606,
+        114
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12322,
+      "output_tokens": 320,
+      "seconds": 9.34,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 33,
+      "report_ids": [
+        275,
+        1654,
+        389,
+        318,
+        2178,
+        526,
+        1200,
+        2714,
+        1202,
+        371
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 11797,
+      "output_tokens": 267,
+      "seconds": 8.96,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 34,
+      "report_ids": [
+        2093,
+        277,
+        3868,
+        503,
+        3378,
+        1129,
+        2327,
+        3059,
+        2284,
+        633,
+        1297
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12630,
+      "output_tokens": 203,
+      "seconds": 6.22,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 35,
+      "report_ids": [
+        878,
+        886,
+        2644,
+        3842,
+        3535,
+        1123,
+        1806,
+        356,
+        443,
+        986,
+        2082
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12603,
+      "output_tokens": 173,
+      "seconds": 7.59,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 36,
+      "report_ids": [
+        82,
+        167,
+        340,
+        327,
+        564,
+        2553,
+        461,
+        2346,
+        3994,
+        1007
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12830,
+      "output_tokens": 556,
+      "seconds": 9.08,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 37,
+      "report_ids": [
+        268,
+        239,
+        400,
+        686,
+        490,
+        1790,
+        1435,
+        2638,
+        2294,
+        171,
+        2264,
+        2654
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12888,
+      "output_tokens": 367,
+      "seconds": 8.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 38,
+      "report_ids": [
+        481,
+        384,
+        1087,
+        2437,
+        1064,
+        4023,
+        514,
+        3682,
+        2013,
+        2322,
+        1264
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12147,
+      "output_tokens": 325,
+      "seconds": 6.86,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 39,
+      "report_ids": [
+        276,
+        623,
+        123,
+        1074,
+        3720,
+        2661,
+        3224,
+        1923,
+        3044,
+        2667,
+        368,
+        1162,
+        16
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12908,
+      "output_tokens": 358,
+      "seconds": 7.69,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 40,
+      "report_ids": [
+        874,
+        261,
+        1487,
+        459,
+        339,
+        236,
+        3484,
+        45,
+        3645,
+        145,
+        43,
+        2185
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12804,
+      "output_tokens": 455,
+      "seconds": 11.66,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 41,
+      "report_ids": [
+        2020,
+        1576,
+        1352,
+        651,
+        226,
+        2736,
+        1317,
+        680,
+        2245,
+        2641,
+        2258
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12509,
+      "output_tokens": 466,
+      "seconds": 10.38,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 42,
+      "report_ids": [
+        897,
+        205,
+        282,
+        173,
+        2423,
+        1838,
+        3225,
+        2791,
+        3821,
+        3526,
+        2328
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12681,
+      "output_tokens": 144,
+      "seconds": 4.17,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 43,
+      "report_ids": [
+        1006,
+        253,
+        2108,
+        1138,
+        2679,
+        1139,
+        1296,
+        593,
+        3607,
+        431,
+        1914,
+        58,
+        2210
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12380,
+      "output_tokens": 374,
+      "seconds": 9.16,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 44,
+      "report_ids": [
+        90,
+        828,
+        88,
+        3614,
+        438,
+        506,
+        2561,
+        1783,
+        3359
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 11463,
+      "output_tokens": 211,
+      "seconds": 7.89,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 45,
+      "report_ids": [
+        289,
+        418,
+        235,
+        2895,
+        2648,
+        1045,
+        1050,
+        1147,
+        3108,
+        3375,
+        162
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12574,
+      "output_tokens": 317,
+      "seconds": 9.3,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 46,
+      "report_ids": [
+        1488,
+        1109,
+        2678,
+        1002,
+        3702,
+        433,
+        1070,
+        653,
+        1459,
+        2204,
+        69
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12097,
+      "output_tokens": 473,
+      "seconds": 8.93,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 47,
+      "report_ids": [
+        1633,
+        1051,
+        279,
+        1071,
+        3931,
+        2407,
+        1364,
+        567,
+        182,
+        2272,
+        3693
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 11879,
+      "output_tokens": 422,
+      "seconds": 9.37,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 48,
+      "report_ids": [
+        898,
+        292,
+        559,
+        3015,
+        643,
+        3684,
+        3110,
+        3498,
+        2280,
+        206,
+        142
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12172,
+      "output_tokens": 183,
+      "seconds": 6.59,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 49,
+      "report_ids": [
+        944,
+        329,
+        2095,
+        2463,
+        2052,
+        215,
+        2899,
+        1854,
+        2318,
+        1101,
+        153,
+        1014,
+        2156
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12738,
+      "output_tokens": 211,
+      "seconds": 7.16,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 50,
+      "report_ids": [
+        80,
+        349,
+        2225,
+        902,
+        1799,
+        674,
+        1320,
+        3724,
+        1963,
+        1043,
+        44,
+        3703
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12784,
+      "output_tokens": 367,
+      "seconds": 9.45,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 51,
+      "report_ids": [
+        2645,
+        1787,
+        2047,
+        422,
+        1036,
+        1872,
+        876,
+        1302,
+        988,
+        1313,
+        1216
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12538,
+      "output_tokens": 386,
+      "seconds": 8.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 52,
+      "report_ids": [
+        2050,
+        622,
+        1262,
+        990,
+        3719,
+        1075,
+        3285,
+        1188,
+        3097,
+        1849,
+        657,
+        665
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12801,
+      "output_tokens": 458,
+      "seconds": 8.02,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 53,
+      "report_ids": [
+        523,
+        1103,
+        2647,
+        3033,
+        3027,
+        3024,
+        2564,
+        2007,
+        2326,
+        136,
+        2063,
+        3537,
+        3158
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12682,
+      "output_tokens": 216,
+      "seconds": 7.99,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 54,
+      "report_ids": [
+        743,
+        274,
+        3936,
+        479,
+        1127,
+        1892,
+        1667,
+        3996,
+        1244,
+        3782,
+        264
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12534,
+      "output_tokens": 122,
+      "seconds": 4.39,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 55,
+      "report_ids": [
+        124,
+        3313,
+        460,
+        556,
+        954,
+        998,
+        834,
+        982,
+        1171,
+        3540
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11712,
+      "output_tokens": 216,
+      "seconds": 8.23,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 56,
+      "report_ids": [
+        2884,
+        3494,
+        1159,
+        2965,
+        1839,
+        305,
+        678,
+        3020,
+        429
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 11833,
+      "output_tokens": 440,
+      "seconds": 6.11,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 57,
+      "report_ids": [
+        393,
+        361,
+        1801,
+        950,
+        1778,
+        1004,
+        2243,
+        2789,
+        335,
+        515,
+        2200
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12274,
+      "output_tokens": 164,
+      "seconds": 5.88,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 58,
+      "report_ids": [
+        941,
+        672,
+        3198,
+        403,
+        565,
+        650,
+        435,
+        1031,
+        1546,
+        1099
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12650,
+      "output_tokens": 172,
+      "seconds": 9.67,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 59,
+      "report_ids": [
+        605,
+        246,
+        1151,
+        3990,
+        1784,
+        1197,
+        533,
+        3705,
+        1952,
+        3686,
+        2223
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12536,
+      "output_tokens": 165,
+      "seconds": 6.71,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 60,
+      "report_ids": [
+        237,
+        1081,
+        291,
+        621,
+        331,
+        2281,
+        1028,
+        3327,
+        3609,
+        1226,
+        2434,
+        3588
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12678,
+      "output_tokens": 235,
+      "seconds": 8.47,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 61,
+      "report_ids": [
+        93,
+        826,
+        3576,
+        456,
+        1803,
+        3120,
+        3811,
+        372,
+        2163,
+        1993,
+        378,
+        1015,
+        3678
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12696,
+      "output_tokens": 400,
+      "seconds": 8.98,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 62,
+      "report_ids": [
+        726,
+        241,
+        628,
+        432,
+        2409,
+        2636,
+        1114,
+        200,
+        40,
+        2287,
+        1438,
+        2392,
+        129,
+        3623
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12815,
+      "output_tokens": 461,
+      "seconds": 8.65,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 63,
+      "report_ids": [
+        396,
+        91,
+        1642,
+        3967,
+        442,
+        1132,
+        2670,
+        4015,
+        2440,
+        190
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12286,
+      "output_tokens": 185,
+      "seconds": 7.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 64,
+      "report_ids": [
+        2029,
+        2981,
+        3765,
+        290,
+        1512,
+        3631,
+        281,
+        2724,
+        1033,
+        2909,
+        2897
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 11728,
+      "output_tokens": 425,
+      "seconds": 7.13,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 65,
+      "report_ids": [
+        879,
+        1386,
+        2494,
+        1130,
+        610,
+        3717,
+        3231,
+        3766,
+        3457,
+        3467,
+        2158,
+        663,
+        1507,
+        1001
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12691,
+      "output_tokens": 168,
+      "seconds": 8.48,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 66,
+      "report_ids": [
+        880,
+        888,
+        947,
+        1685,
+        1439,
+        259,
+        2717,
+        1088,
+        1752,
+        2640,
+        997
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12455,
+      "output_tokens": 204,
+      "seconds": 8.72,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 67,
+      "report_ids": [
+        269,
+        2832,
+        240,
+        508,
+        1146,
+        3808,
+        2851,
+        2671,
+        447,
+        1217,
+        1412
+      ],
+      "n_key_points": 4,
+      "prompt_tokens": 12119,
+      "output_tokens": 389,
+      "seconds": 8.68,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 68,
+      "report_ids": [
+        441,
+        204,
+        962,
+        3581,
+        1813,
+        1887,
+        2525,
+        1152,
+        664,
+        2655,
+        199
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11816,
+      "output_tokens": 207,
+      "seconds": 7.24,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 69,
+      "report_ids": [
+        89,
+        411,
+        1837,
+        827,
+        863,
+        992,
+        1636,
+        693,
+        2014,
+        1063,
+        2141
+      ],
+      "n_key_points": 3,
+      "prompt_tokens": 12545,
+      "output_tokens": 402,
+      "seconds": 8.43,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 70,
+      "report_ids": [
+        1798,
+        630,
+        170,
+        1135,
+        3596,
+        3531,
+        1547,
+        3718,
+        3252,
+        1942,
+        3746,
+        3707
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12207,
+      "output_tokens": 171,
+      "seconds": 7.4,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 71,
+      "report_ids": [
+        864,
+        987,
+        2781,
+        2302,
+        1208,
+        2438,
+        488,
+        2164,
+        2135,
+        2009,
+        2788,
+        1184
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12428,
+      "output_tokens": 246,
+      "seconds": 6.54,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 72,
+      "report_ids": [
+        891,
+        395,
+        3286,
+        260,
+        2677,
+        116,
+        2011,
+        1764,
+        1039,
+        967,
+        1426
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12578,
+      "output_tokens": 348,
+      "seconds": 5.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 73,
+      "report_ids": [
+        87,
+        2853,
+        2759,
+        1325,
+        575,
+        330,
+        505,
+        4026,
+        1190,
+        3628,
+        2732,
+        2713
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12655,
+      "output_tokens": 270,
+      "seconds": 8.17,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 74,
+      "report_ids": [
+        457,
+        1092,
+        1055,
+        732,
+        21,
+        1093,
+        2542,
+        1098,
+        3643,
+        1148,
+        1592,
+        158
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12799,
+      "output_tokens": 235,
+      "seconds": 5.46,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 75,
+      "report_ids": [
+        1681,
+        3569,
+        737,
+        1694,
+        1057,
+        2097,
+        1698,
+        126,
+        286,
+        2948
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11460,
+      "output_tokens": 161,
+      "seconds": 5.14,
+      "failed": false,
+      "unparsed": false
+    }
+  ],
+  "usage_estimate": {
+    "prompt_tokens": 926186,
+    "output_tokens": 23484,
+    "cost_usd": 0.1026,
+    "note": "map 단계 호출의 토큰 추정치. reduce 단계는 포함하지 않는다."
+  },
+  "warnings": [],
+  "pruning": {
+    "question_en": "Which three Enron business units or subsidiaries were covered most frequently?",
+    "n_batches_total": 275,
+    "stop_reason": "no_gain",
+    "gains": [
+      5909,
+      8761,
+      8540
+    ],
+    "order_seconds": 1.6
+  }
+}

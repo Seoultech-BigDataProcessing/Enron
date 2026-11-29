@@ -1,0 +1,1202 @@
+{
+  "id": "Q02",
+  "topic": "주정부 현물 전력 구매의 판매자",
+  "section": "상위 몇 개",
+  "question": "캘리포니아 주정부가 1~5월 현물시장에서 사들인 전력의 판매자 가운데 판매액이 가장 큰 두 곳은 어디이고, 각각 얼마를 받았나?",
+  "prompt": "[답변 지침]\n제공된 커뮤니티 보고서에서 확인할 수 있는 내용으로 답하라. 별도 연도가 없는 날짜는 2001년으로 해석하라. 메일을 기준으로 범위를 정한 질문은 발신일을, 보도·발표·결정을 기준으로 범위를 정한 질문은 해당 사건이나 자료의 날짜를 적용하라. 기간의 양 끝을 포함한다. 각 답변 항목 또는 시기별 설명에 이를 뒷받침하는 보고서 ID를 붙여라. 전망·초안·권고·보도는 그 성격을 밝히고, 나중에 정정된 명칭이나 수치는 문항이 지정한 마지막 자료까지 반영하라.\n지정된 자료에서 같은 기준으로 수치를 비교하라. 각 문항에서 요구한 개수만큼 큰 값부터 적고, 동률인 항목은 같은 순위로 표시하라.\n\n[질문]\n캘리포니아 주정부가 1~5월 현물시장에서 사들인 전력의 판매자 가운데 판매액이 가장 큰 두 곳은 어디이고, 각각 얼마를 받았나?",
+  "settings": {
+    "community_level": 2,
+    "dynamic": false,
+    "response_type": "Multiple Paragraphs",
+    "plain": false,
+    "data_dir": null,
+    "model": "gpt-6-luna",
+    "call_args": {
+      "service_tier": "default"
+    },
+    "pruning": {
+      "wave": 25,
+      "window": 25,
+      "gain": 0.01,
+      "rrf_k": 60
+    }
+  },
+  "started_at": "2026-11-29T21:38:37+09:00",
+  "seconds": 24.7,
+  "status": "answered",
+  "response": "2001년 1~5월 캘리포니아 주정부 현물시장 전력 판매액이 가장 큰 두 곳으로 보고된 업체는 **Sempra Companies(약 429,019,440달러)**와 **Bonneville Power(약 167,543,006달러)**입니다. [Data: Reports (3790, 676)]\n\n다만 다른 보고서에는 Eugene Water & Electric Board와 Grant County PUD가 각각 1·2위로 기재되어 있고, 전체 판매자별 금액을 동일 기준으로 비교할 수 있는 자료는 제시되지 않았습니다. 따라서 위 두 곳은 제공된 보고서 중 상위 2곳을 직접 명시한 기록에 따른 답이며, 보고서 간 순위가 완전히 일치한다고 확인할 수는 없습니다. [Data: Reports (3791, 3793, 3794)]",
+  "cited": {
+    "by_kind": {
+      "Reports": [
+        3790,
+        676,
+        3791,
+        3793,
+        3794
+      ]
+    },
+    "has_more": false
+  },
+  "context": {
+    "n_reports": 534,
+    "n_batches": 50,
+    "n_batches_failed": 0,
+    "n_batches_unparsed": 0,
+    "n_key_points": 10
+  },
+  "key_points": [
+    {
+      "analyst": 1,
+      "score": 100,
+      "answer": "캘리포니아 주정부의 2001년 1~5월 현물시장 전력 판매액이 가장 큰 두 판매자는 Sempra Companies(약 4억 2,901만 9,440달러)와 Bonneville Power(약 1억 6,754만 3,006달러)이다. [Data: Reports (3790, 676)]"
+    },
+    {
+      "analyst": 4,
+      "score": 100,
+      "answer": "제공된 보고서에서 확인되는 판매자와 금액은 City of Burbank의 92,271,904달러입니다. 이 도시는 2001년 1~5월 현물시장 전력 구매 기록에 판매자로 기재되어 있지만, 보고서에는 판매액 기준 전체 순위나 두 번째로 큰 판매자의 금액이 없어 가장 큰 두 곳을 확정할 수 없습니다 [Data: Reports (3791)]."
+    },
+    {
+      "analyst": 5,
+      "score": 100,
+      "answer": "1위는 Eugene Water & Electric Board로, 캘리포니아 현물시장에 94,147,219달러어치의 전력을 판매한 것으로 보고됐다 [Data: Reports (3793)]."
+    },
+    {
+      "analyst": 6,
+      "score": 100,
+      "answer": "제공된 보고서에서 2001년 1~5월 캘리포니아 현물시장 판매액이 가장 큰 판매자는 시애틀시로, 판매액은 2,461,225달러입니다. [Data: Reports (3802, 677)]"
+    },
+    {
+      "analyst": 5,
+      "score": 95,
+      "answer": "2위는 Grant County PUD로, 캘리포니아 현물시장에 49,013,211달러어치의 전력을 판매한 것으로 보고됐다 [Data: Reports (3794)]."
+    },
+    {
+      "analyst": 6,
+      "score": 95,
+      "answer": "보고된 판매자 중 두 번째로 큰 판매액은 타코마시의 2,353,465달러입니다. 비교하면 프레즈노 코제너레이션의 보고 판매액은 214,008달러입니다. [Data: Reports (3779, 3799)]"
+    },
+    {
+      "analyst": 7,
+      "score": 85,
+      "answer": "제공된 보고서에 기재된 판매액을 기준으로 보면, 가장 큰 판매자는 SMUD로 캘리포니아 현물시장에 전력 80,673,353달러어치를 판매하거나 공급한 것으로 보고됐다. [Data: Reports (1633)] 두 번째는 Puget Sound Energy(PSE)로, 캘리포니아 전력 판매와 관련해 24,000,000달러를 받은 판매자로 별도 기재되어 있다. 다만 PSE의 2,400만 달러 항목은 현물시장 판매액이라고 보고서가 명시적으로 특정하지 않으며, 두 보고서 모두 1~5월이라는 기간을 명시하지 않아 해당 기간 기준 순위인지까지는 확인할 수 없다. [Data: Reports (3784)]"
+    },
+    {
+      "analyst": 15,
+      "score": 85,
+      "answer": "보고서에는 Mirant가 2001년 1~5월 캘리포니아에서 약 12억 달러를 받은 주요 역외 전력 공급업체로 기재되어 있습니다. 다만 이 금액이 현물시장 판매액만을 뜻한다고 확인되지는 않습니다. [Data: Reports (1837, 1838)]"
+    },
+    {
+      "analyst": 8,
+      "score": 75,
+      "answer": "제공된 보고서에서 1~5월 캘리포니아 현물 전력 구매의 판매자로 명시되고 금액이 확인되는 곳은 Modesto Irrigation District이며, 판매액은 $87,500입니다. [Data: Reports (3795)]"
+    },
+    {
+      "analyst": 8,
+      "score": 65,
+      "answer": "Anaheim 시는 캘리포니아 현물시장에 $6,707,456 상당의 전력을 공급한 것으로 보고되어 있습니다. 다만 이 금액이 질문에서 지정한 1~5월 기간의 주정부 구매액인지는 보고서에 명시되지 않았고, 해당 기간의 전체 판매자별 금액 자료도 제공되지 않아 두 곳의 순위를 같은 기준으로 확정할 수 없습니다. [Data: Reports (3051, 3795)]"
+    }
+  ],
+  "batches": [
+    {
+      "index": 1,
+      "report_ids": [
+        5,
+        53,
+        269,
+        279,
+        1681,
+        676,
+        3790,
+        1861,
+        3792
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 11836,
+      "output_tokens": 140,
+      "seconds": 2.65,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 2,
+      "report_ids": [
+        266,
+        274,
+        275,
+        268,
+        1616,
+        289,
+        1632,
+        1839
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11787,
+      "output_tokens": 272,
+      "seconds": 4.85,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 3,
+      "report_ids": [
+        276,
+        285,
+        361,
+        1685,
+        1745,
+        1900,
+        1893,
+        1680,
+        3797
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12722,
+      "output_tokens": 202,
+      "seconds": 3.71,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 4,
+      "report_ids": [
+        1615,
+        292,
+        1776,
+        1798,
+        282,
+        1896,
+        1785,
+        1641,
+        3791
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12555,
+      "output_tokens": 172,
+      "seconds": 2.9,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 5,
+      "report_ids": [
+        277,
+        1746,
+        403,
+        1803,
+        674,
+        293,
+        1871,
+        3788,
+        3793,
+        3798,
+        3794
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12058,
+      "output_tokens": 166,
+      "seconds": 3.15,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 6,
+      "report_ids": [
+        10,
+        9,
+        15,
+        272,
+        1787,
+        677,
+        3802,
+        1628,
+        3779,
+        3799
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12487,
+      "output_tokens": 225,
+      "seconds": 3.82,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 7,
+      "report_ids": [
+        267,
+        1633,
+        1650,
+        1694,
+        1655,
+        382,
+        1659,
+        1635,
+        3784
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12356,
+      "output_tokens": 290,
+      "seconds": 6.56,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 8,
+      "report_ids": [
+        2406,
+        1617,
+        492,
+        1642,
+        1856,
+        243,
+        3051,
+        1810,
+        3795,
+        79
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12482,
+      "output_tokens": 285,
+      "seconds": 8.05,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 9,
+      "report_ids": [
+        270,
+        457,
+        400,
+        1884,
+        1618,
+        1773,
+        1636,
+        1753,
+        1852,
+        1885
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12025,
+      "output_tokens": 213,
+      "seconds": 3.87,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 10,
+      "report_ids": [
+        0,
+        14,
+        12,
+        2853,
+        278,
+        291,
+        1801,
+        1784,
+        2401,
+        1770
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12696,
+      "output_tokens": 126,
+      "seconds": 2.51,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 11,
+      "report_ids": [
+        383,
+        1654,
+        1814,
+        456,
+        2563,
+        2595,
+        1697,
+        1904,
+        3831,
+        1666,
+        2361
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12658,
+      "output_tokens": 216,
+      "seconds": 4.02,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 12,
+      "report_ids": [
+        3,
+        1738,
+        1901,
+        1806,
+        1897,
+        297,
+        683,
+        1741,
+        1752,
+        1905
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12592,
+      "output_tokens": 221,
+      "seconds": 3.88,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 13,
+      "report_ids": [
+        105,
+        980,
+        381,
+        239,
+        1816,
+        1813,
+        1777,
+        1867,
+        1499
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12638,
+      "output_tokens": 211,
+      "seconds": 3.72,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 14,
+      "report_ids": [
+        1,
+        1487,
+        290,
+        2850,
+        1808,
+        1841,
+        2894,
+        1684,
+        1781,
+        2305,
+        2218
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11967,
+      "output_tokens": 126,
+      "seconds": 2.28,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 15,
+      "report_ids": [
+        245,
+        237,
+        240,
+        1815,
+        1837,
+        1838,
+        1457,
+        1511,
+        1898,
+        1805,
+        1648
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12722,
+      "output_tokens": 246,
+      "seconds": 5.49,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 16,
+      "report_ids": [
+        413,
+        2631,
+        460,
+        1695,
+        1762,
+        1870,
+        1698,
+        1880,
+        2405,
+        1754
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12175,
+      "output_tokens": 122,
+      "seconds": 3.28,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 17,
+      "report_ids": [
+        4,
+        19,
+        523,
+        1812,
+        1702,
+        1820,
+        1799,
+        1899,
+        1647,
+        1802
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12534,
+      "output_tokens": 135,
+      "seconds": 2.47,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 18,
+      "report_ids": [
+        238,
+        94,
+        1826,
+        2423,
+        1788,
+        2409,
+        2426,
+        1778,
+        1840,
+        681
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12395,
+      "output_tokens": 111,
+      "seconds": 2.52,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 19,
+      "report_ids": [
+        80,
+        691,
+        1819,
+        1828,
+        1703,
+        402,
+        1454,
+        2525,
+        2581,
+        2201,
+        1653
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12648,
+      "output_tokens": 181,
+      "seconds": 2.73,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 20,
+      "report_ids": [
+        743,
+        1701,
+        2895,
+        1343,
+        1872,
+        2493,
+        287,
+        1739,
+        2598,
+        1873,
+        1736,
+        1842,
+        1591
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12576,
+      "output_tokens": 178,
+      "seconds": 3.16,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 21,
+      "report_ids": [
+        348,
+        3868,
+        176,
+        395,
+        1747,
+        1892,
+        3040,
+        1821,
+        1800,
+        1894
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12185,
+      "output_tokens": 185,
+      "seconds": 3.47,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 22,
+      "report_ids": [
+        271,
+        221,
+        248,
+        401,
+        1683,
+        763,
+        3037,
+        2301,
+        86,
+        273
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11624,
+      "output_tokens": 153,
+      "seconds": 2.51,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 23,
+      "report_ids": [
+        415,
+        389,
+        1692,
+        1704,
+        2217,
+        1763,
+        703,
+        1479,
+        2860,
+        1851,
+        1427
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12848,
+      "output_tokens": 138,
+      "seconds": 2.4,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 24,
+      "report_ids": [
+        2195,
+        2644,
+        1720,
+        1822,
+        488,
+        1864,
+        1811,
+        1534,
+        2306,
+        2589,
+        1706
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12875,
+      "output_tokens": 130,
+      "seconds": 2.64,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 25,
+      "report_ids": [
+        81,
+        1415,
+        825,
+        559,
+        251,
+        529,
+        1700,
+        1849,
+        1772,
+        1630
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11934,
+      "output_tokens": 163,
+      "seconds": 2.5,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 26,
+      "report_ids": [
+        59,
+        672,
+        2603,
+        1518,
+        1464,
+        252,
+        1863,
+        1693,
+        2307,
+        2359
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11963,
+      "output_tokens": 304,
+      "seconds": 3.49,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 27,
+      "report_ids": [
+        261,
+        1719,
+        1708,
+        2576,
+        407,
+        3907,
+        1476,
+        1696,
+        1862,
+        2482,
+        2
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12819,
+      "output_tokens": 188,
+      "seconds": 3.42,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 28,
+      "report_ids": [
+        75,
+        399,
+        349,
+        241,
+        1639,
+        1658,
+        316,
+        1400,
+        1789,
+        2578
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12730,
+      "output_tokens": 183,
+      "seconds": 2.77,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 29,
+      "report_ids": [
+        38,
+        406,
+        1180,
+        223,
+        2559,
+        2607,
+        1835,
+        2613,
+        2004,
+        1660
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11877,
+      "output_tokens": 241,
+      "seconds": 3.92,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 30,
+      "report_ids": [
+        24,
+        385,
+        520,
+        1710,
+        280,
+        2562,
+        1444,
+        1539,
+        3200,
+        1520,
+        1640
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12849,
+      "output_tokens": 195,
+      "seconds": 3.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 31,
+      "report_ids": [
+        1576,
+        2225,
+        732,
+        3999,
+        518,
+        3009,
+        1721,
+        1475,
+        281,
+        1807,
+        296
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12904,
+      "output_tokens": 150,
+      "seconds": 2.44,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 32,
+      "report_ids": [
+        388,
+        1669,
+        3167,
+        1619,
+        974,
+        1764,
+        3102,
+        1533,
+        1668,
+        679,
+        1830,
+        1907,
+        2427,
+        1416
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12744,
+      "output_tokens": 127,
+      "seconds": 3.07,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 33,
+      "report_ids": [
+        6,
+        909,
+        1403,
+        3198,
+        483,
+        1496,
+        1879,
+        3766,
+        1316,
+        3197,
+        3825,
+        1769
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12807,
+      "output_tokens": 209,
+      "seconds": 3.32,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 34,
+      "report_ids": [
+        90,
+        353,
+        1732,
+        897,
+        1488,
+        350,
+        2647,
+        1727,
+        1855
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12771,
+      "output_tokens": 191,
+      "seconds": 2.82,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 35,
+      "report_ids": [
+        87,
+        393,
+        438,
+        2651,
+        2302,
+        939,
+        2240,
+        1895,
+        2003,
+        3256,
+        1761,
+        3819
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12842,
+      "output_tokens": 200,
+      "seconds": 2.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 36,
+      "report_ids": [
+        88,
+        416,
+        1656,
+        1691,
+        1740,
+        506,
+        2403,
+        1853,
+        1888,
+        1844,
+        1886
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12847,
+      "output_tokens": 138,
+      "seconds": 3.39,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 37,
+      "report_ids": [
+        2352,
+        205,
+        2648,
+        972,
+        500,
+        1790,
+        1495,
+        1709,
+        2257,
+        1850,
+        924
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12561,
+      "output_tokens": 151,
+      "seconds": 3.0,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 38,
+      "report_ids": [
+        7,
+        396,
+        2529,
+        3120,
+        1817,
+        2461,
+        1474,
+        2450,
+        2372,
+        2439,
+        3315
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12103,
+      "output_tokens": 130,
+      "seconds": 2.7,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 39,
+      "report_ids": [
+        298,
+        1021,
+        218,
+        170,
+        3619,
+        2241,
+        284,
+        3236,
+        1705,
+        1172,
+        1467
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12863,
+      "output_tokens": 185,
+      "seconds": 2.87,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 40,
+      "report_ids": [
+        83,
+        1594,
+        220,
+        1887,
+        1869,
+        2407,
+        2415,
+        2454,
+        1540,
+        1726,
+        3826,
+        1621
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12458,
+      "output_tokens": 108,
+      "seconds": 2.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 41,
+      "report_ids": [
+        482,
+        962,
+        244,
+        555,
+        1667,
+        3000,
+        3990,
+        1417,
+        1442,
+        1220,
+        1519
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12393,
+      "output_tokens": 110,
+      "seconds": 1.77,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 42,
+      "report_ids": [
+        263,
+        91,
+        354,
+        253,
+        1445,
+        1866,
+        2501,
+        1536,
+        1545,
+        2740,
+        1399,
+        3827
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12649,
+      "output_tokens": 128,
+      "seconds": 2.72,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 43,
+      "report_ids": [
+        84,
+        627,
+        2759,
+        731,
+        305,
+        2623,
+        1460,
+        1451,
+        2540,
+        1643,
+        3185
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12426,
+      "output_tokens": 108,
+      "seconds": 2.07,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 44,
+      "report_ids": [
+        384,
+        2282,
+        1622,
+        2510,
+        1435,
+        1670,
+        3233,
+        1532,
+        1672,
+        2196,
+        915,
+        3824,
+        1631
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11922,
+      "output_tokens": 119,
+      "seconds": 2.85,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 45,
+      "report_ids": [
+        246,
+        458,
+        650,
+        21,
+        1531,
+        226,
+        1953,
+        1379,
+        3691,
+        3234
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12398,
+      "output_tokens": 174,
+      "seconds": 3.22,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 46,
+      "report_ids": [
+        938,
+        1443,
+        971,
+        247,
+        519,
+        1208,
+        2629,
+        146,
+        2861,
+        1270,
+        1912
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12364,
+      "output_tokens": 152,
+      "seconds": 3.5,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 47,
+      "report_ids": [
+        419,
+        2530,
+        1480,
+        2239,
+        1513,
+        953,
+        2444,
+        1431,
+        1364,
+        1577,
+        1329
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11988,
+      "output_tokens": 166,
+      "seconds": 2.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 48,
+      "report_ids": [
+        85,
+        33,
+        484,
+        3765,
+        311,
+        1517,
+        1783,
+        3908,
+        2412,
+        3778,
+        2459,
+        1663,
+        1181
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12574,
+      "output_tokens": 158,
+      "seconds": 3.29,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 49,
+      "report_ids": [
+        13,
+        880,
+        235,
+        432,
+        969,
+        1359,
+        1238,
+        682,
+        3814,
+        2507,
+        45,
+        56
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12562,
+      "output_tokens": 114,
+      "seconds": 3.53,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 50,
+      "report_ids": [
+        1203,
+        2511,
+        968,
+        531,
+        1516,
+        1876,
+        1537,
+        2731,
+        470,
+        1748,
+        48
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11881,
+      "output_tokens": 132,
+      "seconds": 3.02,
+      "failed": false,
+      "unparsed": false
+    }
+  ],
+  "usage_estimate": {
+    "prompt_tokens": 621670,
+    "output_tokens": 8668,
+    "cost_usd": 0.0681,
+    "note": "map 단계 호출의 토큰 추정치. reduce 단계는 포함하지 않는다."
+  },
+  "warnings": [],
+  "pruning": {
+    "question_en": "Among the sellers of electricity that the California state government purchased on the spot market from January to May, which two had the highest sales, and how much did each receive?",
+    "n_batches_total": 275,
+    "stop_reason": "no_gain",
+    "gains": [
+      900,
+      900
+    ],
+    "order_seconds": 2.7
+  }
+}

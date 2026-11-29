@@ -1,0 +1,1160 @@
+{
+  "id": "Q16",
+  "topic": "미국 발전소 다중오염물질 규제안",
+  "section": "전부 나열",
+  "question": "8월에 공유된 Clean Power Group의 발전소 규제안에서 의무 배출 상한과 전국 배출권거래를 적용하자고 제안한 오염물질을 모두 나열하라. CO₂ 감축의 성격과 배출권 가격이 기준을 넘을 때 적용하는 조치도 밝혀라.",
+  "prompt": "[답변 지침]\n제공된 커뮤니티 보고서에서 확인할 수 있는 내용으로 답하라. 별도 연도가 없는 날짜는 2001년으로 해석하라. 메일을 기준으로 범위를 정한 질문은 발신일을, 보도·발표·결정을 기준으로 범위를 정한 질문은 해당 사건이나 자료의 날짜를 적용하라. 기간의 양 끝을 포함한다. 각 답변 항목 또는 시기별 설명에 이를 뒷받침하는 보고서 ID를 붙여라. 전망·초안·권고·보도는 그 성격을 밝히고, 나중에 정정된 명칭이나 수치는 문항이 지정한 마지막 자료까지 반영하라.\n각 질문이 지정한 문서와 조건 안에서 해당하는 항목을 빠짐없이 적어라.\n\n[질문]\n8월에 공유된 Clean Power Group의 발전소 규제안에서 의무 배출 상한과 전국 배출권거래를 적용하자고 제안한 오염물질을 모두 나열하라. CO₂ 감축의 성격과 배출권 가격이 기준을 넘을 때 적용하는 조치도 밝혀라.",
+  "settings": {
+    "community_level": 2,
+    "dynamic": false,
+    "response_type": "Multiple Paragraphs",
+    "plain": false,
+    "data_dir": null,
+    "model": "gpt-6-luna",
+    "call_args": {
+      "service_tier": "default"
+    },
+    "pruning": {
+      "wave": 25,
+      "window": 25,
+      "gain": 0.01,
+      "rrf_k": 60
+    }
+  },
+  "started_at": "2026-11-29T21:29:13+09:00",
+  "seconds": 23.6,
+  "status": "answered",
+  "response": "2001년 8월 공유된 제안안에서 **의무 감축 대상**으로 제시된 오염물질은 SO₂(이산화황), NOₓ(질소산화물), 수은입니다. 전국 단위 배출권거래도 제안의 한 요소였지만, 자료는 이를 가능한 요소로 설명하며 각 오염물질에 개별적으로 어떤 상한이 적용되는지는 별도로 확정하지 않습니다. [Data: Reports (3032, 3033, 1192, 183)]\n\n**CO₂ 감축은 의무 사항이 아니었습니다.** EPA가 CO₂를 규제하기로 선택할 경우 감축을 포함할 수 있는 선택 사항이었으며, 의무적 CO₂ 상한을 이 다중오염물질 접근법에 포함하지 않는다는 입장도 보고되어 있습니다. [Data: Reports (3032, 3033, 3028)]\n\n배출권 가격이 정해진 기준, 즉 ‘회로차단기’ 수준을 넘으면 감축을 일시 중단하는 조치가 제안되었습니다. 이는 제안 내용이며 실제 시행을 뜻하지 않습니다. [Data: Reports (3032)]",
+  "cited": {
+    "by_kind": {
+      "Reports": [
+        3032,
+        3033,
+        1192,
+        183,
+        3028
+      ]
+    },
+    "has_more": false
+  },
+  "context": {
+    "n_reports": 522,
+    "n_batches": 50,
+    "n_batches_failed": 0,
+    "n_batches_unparsed": 0,
+    "n_key_points": 4
+  },
+  "key_points": [
+    {
+      "analyst": 1,
+      "score": 100,
+      "answer": "Clean Power Group의 발전소 규제안은 SO₂(이산화황), NOₓ(질소산화물), 수은에 대해 의무적인 배출 감축과 배출권 거래를 제안했다. CO₂는 의무 감축 대상이 아니라, EPA가 규제하기로 선택할 경우 감축을 포함할 수 있는 선택 사항이었다. [Data: Reports (3032, 3033)]"
+    },
+    {
+      "analyst": 13,
+      "score": 100,
+      "answer": "제공된 보고서는 Clean Power Group이 발전 부문 다중오염물질 접근법과 부시 대통령의 입장에 관한 대응·전략 자문을 받았으며, 그 입장은 의무적 CO₂ 상한을 해당 접근법에 포함하지 않는 것이었다고 설명합니다. 그러나 8월에 공유된 발전소 규제안의 오염물질별 의무 상한·전국 배출권거래 목록, CO₂ 감축의 성격, 배출권 가격이 기준을 넘을 때의 조치는 보고서에 제시되어 있지 않아 확인할 수 없습니다. [Data: Reports (3028)]"
+    },
+    {
+      "analyst": 1,
+      "score": 95,
+      "answer": "이 안은 감축을 단계적으로 진행하고 2003년부터 연간 감축을 시작하도록 제안했다. 배출권 가격이 정해진 기준(회로차단기 수준)을 초과하면 감축을 일시 중단하는 조치를 제안했다. 이는 제안의 내용이며, 시행되었다는 뜻은 아니다. [Data: Reports (3032)]"
+    },
+    {
+      "analyst": 3,
+      "score": 85,
+      "answer": "보고서에 언급된 다오염물질 규제안은 NOₓ, SO₂, 수은을 대상으로 하고 CO₂도 포함할 가능성이 있는 것으로 설명됩니다. 전국 단위 배출권거래 역시 가능한 요소로 제시되어 있으나, 자료만으로는 이 오염물질 각각에 의무 배출 상한이 적용된다고 확인할 수 없습니다. [Data: Reports (1192, 183)]"
+    }
+  ],
+  "batches": [
+    {
+      "index": 1,
+      "report_ids": [
+        15,
+        485,
+        208,
+        508,
+        3033,
+        3027,
+        3041,
+        1256,
+        3032,
+        62
+      ],
+      "n_key_points": 2,
+      "prompt_tokens": 12696,
+      "output_tokens": 304,
+      "seconds": 4.98,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 2,
+      "report_ids": [
+        1,
+        5,
+        3,
+        490,
+        1832,
+        3134,
+        3986,
+        713,
+        3365,
+        2919,
+        712
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12784,
+      "output_tokens": 206,
+      "seconds": 3.54,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 3,
+      "report_ids": [
+        183,
+        484,
+        492,
+        240,
+        3015,
+        1192,
+        401,
+        1378,
+        470,
+        711
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12769,
+      "output_tokens": 293,
+      "seconds": 5.61,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 4,
+      "report_ids": [
+        266,
+        278,
+        1457,
+        1639,
+        3967,
+        3059,
+        729,
+        2580,
+        2581
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11806,
+      "output_tokens": 208,
+      "seconds": 3.15,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 5,
+      "report_ids": [
+        1615,
+        10,
+        4,
+        75,
+        239,
+        237,
+        726,
+        1474,
+        3034
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12778,
+      "output_tokens": 181,
+      "seconds": 2.92,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 6,
+      "report_ids": [
+        7,
+        24,
+        2406,
+        209,
+        1262,
+        243,
+        1840,
+        1830,
+        2579,
+        1388,
+        2429
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12474,
+      "output_tokens": 174,
+      "seconds": 2.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 7,
+      "report_ids": [
+        1403,
+        1616,
+        235,
+        2530,
+        1900,
+        1444,
+        3983,
+        3013,
+        3901
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11717,
+      "output_tokens": 126,
+      "seconds": 2.07,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 8,
+      "report_ids": [
+        105,
+        980,
+        383,
+        344,
+        231,
+        2021,
+        3132,
+        2372,
+        273,
+        1631,
+        3140
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11834,
+      "output_tokens": 230,
+      "seconds": 3.78,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 9,
+      "report_ids": [
+        14,
+        381,
+        6,
+        238,
+        275,
+        2423,
+        1856,
+        565,
+        1923,
+        1276
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12620,
+      "output_tokens": 192,
+      "seconds": 2.94,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 10,
+      "report_ids": [
+        277,
+        1415,
+        292,
+        279,
+        1618,
+        1720,
+        212,
+        2426
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11604,
+      "output_tokens": 159,
+      "seconds": 2.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 11,
+      "report_ids": [
+        9,
+        276,
+        396,
+        556,
+        382,
+        2428,
+        2454,
+        3137,
+        2578,
+        1273,
+        71
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12796,
+      "output_tokens": 115,
+      "seconds": 2.01,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 12,
+      "report_ids": [
+        282,
+        1892,
+        483,
+        1808,
+        3000,
+        1628,
+        2001,
+        2404,
+        1844,
+        2305
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11806,
+      "output_tokens": 216,
+      "seconds": 3.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 13,
+      "report_ids": [
+        205,
+        402,
+        3028,
+        512,
+        2387,
+        2629,
+        1833,
+        2613,
+        3042,
+        1663,
+        710,
+        1402
+      ],
+      "n_key_points": 1,
+      "prompt_tokens": 12760,
+      "output_tokens": 238,
+      "seconds": 5.67,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 14,
+      "report_ids": [
+        2352,
+        482,
+        223,
+        3018,
+        2438,
+        1476,
+        3290,
+        1978,
+        2403,
+        3153,
+        1598
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12703,
+      "output_tokens": 193,
+      "seconds": 3.07,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 15,
+      "report_ids": [
+        269,
+        271,
+        384,
+        1777,
+        407,
+        2407,
+        2975,
+        2973,
+        2500,
+        1419
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12152,
+      "output_tokens": 131,
+      "seconds": 2.05,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 16,
+      "report_ids": [
+        399,
+        354,
+        1702,
+        311,
+        1619,
+        2996,
+        2542,
+        1635,
+        1511,
+        480
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12221,
+      "output_tokens": 124,
+      "seconds": 1.93,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 17,
+      "report_ids": [
+        270,
+        1787,
+        1386,
+        2462,
+        280,
+        1697,
+        2590,
+        1345,
+        1314,
+        1689,
+        1770,
+        2361
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12898,
+      "output_tokens": 214,
+      "seconds": 3.87,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 18,
+      "report_ids": [
+        0,
+        481,
+        32,
+        221,
+        2479,
+        1968,
+        3766,
+        2443,
+        3321,
+        1894
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11623,
+      "output_tokens": 230,
+      "seconds": 2.49,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 19,
+      "report_ids": [
+        298,
+        289,
+        1788,
+        1893,
+        611,
+        2558,
+        1901,
+        2617
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11929,
+      "output_tokens": 151,
+      "seconds": 2.26,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 20,
+      "report_ids": [
+        80,
+        203,
+        386,
+        1826,
+        1701,
+        1650,
+        500,
+        3102,
+        1420,
+        397
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12627,
+      "output_tokens": 128,
+      "seconds": 2.18,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 21,
+      "report_ids": [
+        90,
+        59,
+        53,
+        672,
+        2463,
+        1204,
+        1818,
+        1916,
+        3671,
+        1331
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12167,
+      "output_tokens": 239,
+      "seconds": 3.47,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 22,
+      "report_ids": [
+        389,
+        246,
+        1798,
+        1632,
+        3960,
+        1821,
+        2242,
+        2920,
+        2545
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11779,
+      "output_tokens": 112,
+      "seconds": 2.04,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 23,
+      "report_ids": [
+        263,
+        1633,
+        268,
+        1443,
+        385,
+        1801,
+        2533,
+        3535,
+        1355
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12108,
+      "output_tokens": 128,
+      "seconds": 2.48,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 24,
+      "report_ids": [
+        322,
+        274,
+        361,
+        2464,
+        2282,
+        2576,
+        1434,
+        1811,
+        1312,
+        3481
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12636,
+      "output_tokens": 115,
+      "seconds": 3.04,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 25,
+      "report_ids": [
+        2529,
+        1642,
+        1352,
+        217,
+        1513,
+        2363,
+        1417,
+        1869,
+        1450,
+        592,
+        2439
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12468,
+      "output_tokens": 239,
+      "seconds": 2.95,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 26,
+      "report_ids": [
+        1746,
+        25,
+        285,
+        1896,
+        316,
+        2510,
+        1668,
+        2004,
+        1647,
+        2918,
+        296
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12174,
+      "output_tokens": 129,
+      "seconds": 2.24,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 27,
+      "report_ids": [
+        940,
+        293,
+        116,
+        2410,
+        1093,
+        699,
+        1322,
+        1431,
+        818,
+        1451,
+        2826,
+        2497,
+        2036
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12675,
+      "output_tokens": 178,
+      "seconds": 3.07,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 28,
+      "report_ids": [
+        523,
+        393,
+        494,
+        1867,
+        1698,
+        249,
+        1596,
+        510,
+        2218
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11545,
+      "output_tokens": 164,
+      "seconds": 3.14,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 29,
+      "report_ids": [
+        1617,
+        220,
+        1773,
+        1460,
+        3990,
+        2413,
+        2409,
+        1534,
+        1679,
+        153
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12053,
+      "output_tokens": 205,
+      "seconds": 3.11,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 30,
+      "report_ids": [
+        261,
+        411,
+        559,
+        1819,
+        2998,
+        676,
+        2496,
+        3236,
+        1399
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12304,
+      "output_tokens": 147,
+      "seconds": 2.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 31,
+      "report_ids": [
+        897,
+        388,
+        2584,
+        2493,
+        1785,
+        3866,
+        3317,
+        1853,
+        30,
+        600,
+        1271
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12345,
+      "output_tokens": 136,
+      "seconds": 2.08,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 32,
+      "report_ids": [
+        12,
+        1654,
+        686,
+        3198,
+        2603,
+        1866,
+        1400,
+        1229,
+        1849,
+        3066,
+        1766
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12837,
+      "output_tokens": 183,
+      "seconds": 2.68,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 33,
+      "report_ids": [
+        85,
+        1503,
+        1863,
+        464,
+        2966,
+        449,
+        1852,
+        1899,
+        1338,
+        1748,
+        1851,
+        1333
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12058,
+      "output_tokens": 157,
+      "seconds": 2.57,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 34,
+      "report_ids": [
+        19,
+        267,
+        1576,
+        349,
+        1820,
+        390,
+        2489,
+        1435,
+        1857,
+        3045,
+        2383
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12626,
+      "output_tokens": 132,
+      "seconds": 2.59,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 35,
+      "report_ids": [
+        457,
+        219,
+        3313,
+        403,
+        1683,
+        1228,
+        391,
+        1682,
+        1793,
+        1392,
+        3008
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12294,
+      "output_tokens": 130,
+      "seconds": 2.64,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 36,
+      "report_ids": [
+        691,
+        2853,
+        1816,
+        962,
+        479,
+        331,
+        2449,
+        218,
+        287,
+        2401
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12855,
+      "output_tokens": 204,
+      "seconds": 3.49,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 37,
+      "report_ids": [
+        743,
+        2225,
+        460,
+        438,
+        2965,
+        2487,
+        2567,
+        2495,
+        2537,
+        2441,
+        3963,
+        1529
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11980,
+      "output_tokens": 158,
+      "seconds": 1.81,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 38,
+      "report_ids": [
+        93,
+        406,
+        400,
+        1659,
+        3081,
+        3017,
+        1726,
+        3038,
+        3039,
+        1802,
+        3182,
+        2389,
+        1970
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12772,
+      "output_tokens": 142,
+      "seconds": 2.84,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 39,
+      "report_ids": [
+        938,
+        110,
+        343,
+        2553,
+        3001,
+        1267,
+        1897,
+        2444,
+        3297,
+        2467,
+        1387
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12238,
+      "output_tokens": 127,
+      "seconds": 2.94,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 40,
+      "report_ids": [
+        909,
+        290,
+        1710,
+        1838,
+        305,
+        529,
+        1871,
+        1792,
+        3788,
+        2039,
+        2459
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12037,
+      "output_tokens": 146,
+      "seconds": 2.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 41,
+      "report_ids": [
+        87,
+        1922,
+        38,
+        2139,
+        2494,
+        1655,
+        1272,
+        1658,
+        1298,
+        336
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12044,
+      "output_tokens": 143,
+      "seconds": 3.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 42,
+      "report_ids": [
+        323,
+        326,
+        13,
+        3135,
+        2677,
+        1315,
+        488,
+        1784,
+        2501,
+        2526,
+        2515
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12835,
+      "output_tokens": 242,
+      "seconds": 3.24,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 43,
+      "report_ids": [
+        245,
+        1814,
+        1815,
+        442,
+        21,
+        1311,
+        2241,
+        2450,
+        1381,
+        2474
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12505,
+      "output_tokens": 145,
+      "seconds": 2.59,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 44,
+      "report_ids": [
+        1776,
+        1828,
+        253,
+        251,
+        308,
+        1454,
+        1365,
+        3157,
+        3613,
+        2465,
+        378,
+        2427
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12657,
+      "output_tokens": 190,
+      "seconds": 2.98,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 45,
+      "report_ids": [
+        1432,
+        350,
+        247,
+        575,
+        514,
+        1881,
+        1693,
+        1705,
+        1624,
+        2424
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12289,
+      "output_tokens": 163,
+      "seconds": 2.44,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 46,
+      "report_ids": [
+        176,
+        2511,
+        236,
+        674,
+        3843,
+        211,
+        1237,
+        3549,
+        1485,
+        601,
+        2536
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12440,
+      "output_tokens": 143,
+      "seconds": 2.43,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 47,
+      "report_ids": [
+        1487,
+        2490,
+        557,
+        1822,
+        496,
+        1790,
+        2240,
+        1540,
+        2548,
+        1780,
+        3961
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12834,
+      "output_tokens": 122,
+      "seconds": 2.43,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 48,
+      "report_ids": [
+        324,
+        2563,
+        2052,
+        2813,
+        1458,
+        2523,
+        398,
+        659,
+        2540,
+        1577,
+        1920
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11733,
+      "output_tokens": 137,
+      "seconds": 2.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 49,
+      "report_ids": [
+        415,
+        395,
+        419,
+        418,
+        1395,
+        1841,
+        614,
+        2230,
+        1660,
+        1640
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 11715,
+      "output_tokens": 127,
+      "seconds": 1.89,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 50,
+      "report_ids": [
+        1327,
+        291,
+        1685,
+        1704,
+        1745,
+        3358,
+        2466,
+        652,
+        2551,
+        2676
+      ],
+      "n_key_points": 0,
+      "prompt_tokens": 12452,
+      "output_tokens": 150,
+      "seconds": 2.58,
+      "failed": false,
+      "unparsed": false
+    }
+  ],
+  "usage_estimate": {
+    "prompt_tokens": 616052,
+    "output_tokens": 8546,
+    "cost_usd": 0.0675,
+    "note": "map 단계 호출의 토큰 추정치. reduce 단계는 포함하지 않는다."
+  },
+  "warnings": [],
+  "pruning": {
+    "question_en": "List all the pollutants that the Clean Power Group’s power plant regulation proposal, shared in August, proposed to subject to mandatory emissions caps and nationwide emissions trading. Also state the nature of the CO₂ reductions and the measure to be applied when allowance prices exceed the benchmark.",
+    "n_batches_total": 275,
+    "stop_reason": "no_gain",
+    "gains": [
+      380,
+      380
+    ],
+    "order_seconds": 2.4
+  }
+}
