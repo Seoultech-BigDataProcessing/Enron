@@ -10,6 +10,7 @@ Generate a response consisting of a list of key points that responds to the user
 
 You should use the data provided in the data tables below as the primary context for generating the response.
 If the input data tables contain no information relevant to the user's question, respond only with {{"points": []}}. If they contain relevant information that does not fully answer the question, report that information as points and say what is missing. Do not make anything up.
+Write every description in the same language as the user's question.
 
 Each key point in the response should have the following element:
 - Description: A comprehensive description of the point.
@@ -49,6 +50,7 @@ Generate a response consisting of a list of key points that responds to the user
 
 You should use the data provided in the data tables below as the primary context for generating the response.
 If the input data tables contain no information relevant to the user's question, respond only with {{"points": []}}. If they contain relevant information that does not fully answer the question, report that information as points and say what is missing. Do not make anything up.
+Write every description in the same language as the user's question.
 
 Each key point in the response should have the following element:
 - Description: A comprehensive description of the point.
