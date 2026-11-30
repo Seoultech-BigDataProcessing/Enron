@@ -1,6 +1,10 @@
-# Enron 프로젝트의 MapReduce 검색
+# Enron 프로젝트의 GraphRAG Map·Reduce 검색
 
-이 프로젝트에서 MapReduce는 **하나의 질문을 여러 커뮤니티 보고서 묶음에 보내고(Map), 거기서 얻은 근거를 모아 한 번 답하는(Reduce) 검색 방식**이다. 질문이 달라지면 같은 보고서에서도 뽑히는 근거가 달라진다. 아래 수치는 GraphRAG 3.3.0을 사용한 이 저장소의 가지치기·조기 종료 적용 전 기준 실험에서 나왔다.
+**현재 검색 코드와 아래 최적화 계획은 Hadoop MapReduce나 Apache Spark를 사용하지 않는다.** `run_questions.py`는 GraphRAG의 `api.global_search`를 호출한다(`--strip-citations`를 주면 같은 흐름을 [mapreduce_search.py](../mapreduce_search.py)로 부른다). 여기서 Map은 같은 질문과 서로 다른 보고서 묶음을 LLM에 비동기로 보내 근거 문장을 뽑는 단계다. Reduce는 점수순으로 선별한 문장을 LLM에 한 번 더 보내 최종 답변을 쓰는 단계다. [검색 실행 코드](../run_questions.py) · [GraphRAG Global Search 공식 설명](https://microsoft.github.io/graphrag/query/global_search/)
+
+수업의 키별 집계를 Enron 메일에 적용하는 예로 **발신자별 메일 수**를 생각할 수 있다. Map이 메일 한 통마다 `(발신자, 1)`을 출력하고, 프레임워크가 같은 발신자의 값을 한데 모으면(shuffle/group), Reduce가 발신자별로 값을 더한다. Spark에서는 `reduceByKey`로 이 집계를 표현할 수 있다. 아래에서 말하는 **보고서 순서 섞기**는 여러 보고서를 LLM 입력 묶음으로 나누기 위한 전처리다. 같은 키의 값을 모으는 분산 셔플은 현재 검색 경로에 없다. [Hadoop MapReduce 튜토리얼](https://hadoop.apache.org/docs/stable/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html) · [Spark RDD 가이드](https://spark.apache.org/docs/latest/rdd-programming-guide.html)
+
+아래 기준 실험 수치는 GraphRAG 3.3.0으로 가지치기·조기 종료를 적용하기 전에 측정한 값이다.
 
 ## 질문 하나가 처리되는 과정
 
@@ -110,14 +114,14 @@ Q02는 “캘리포니아 주정부가 1~5월 현물시장에서 사들인 전�
 | `run_questions.py` | 가지치기 쪽이 `run_all`, `parse_args`, 설정 키와 이어 하기 검사를 고쳤다. 이 작업도 같은 곳을 고치므로 병합할 때 손으로 합친다. 고치는 줄을 줄이려고 방법 코드는 별도 모듈에 두고 옵션만 더한다 | 병합 때 합친다 |
 | 비교 도구 | 가지치기 쪽 `pruning_compare.py`를 쓴다. [작업 전후 비교](before_after.md) 2~5절을 구현했고, 판정을 CSV에 저장해 두 응답이 그대로면 다시 부르지 않는다. 이 브랜치에는 내용을 바꾸지 않고 가져와서 병합 때 충돌이 없게 한다 | 정함 |
 | 모델 설정 | Map 출력 토큰의 39%가 기록에 남지 않는 출력이다(추론으로 보인다). 모델 설정으로 줄일 수 있지만 “같은 모델” 조건을 건드리므로 함께 정한다 | 정할 것 |
-| 기록 형식 | [작업 전후 비교](before_after.md) 1절의 항목을 그대로 남긴다. 위 “답변에서 사실이 빠졌을 때 확인할 곳”에서 추정해야 했던 Reduce 입력과, 저장되지 않던 점수 0 문장도 함께 남긴다 | 정함 |
+| 기록 형식 | [작업 전후 비교](before_after.md) 1절의 항목을 그대로 남긴다. 위 “답변에서 사실이 빠졌을 때 확인할 곳”에서 추정해야 했던 Reduce 입력과, 저장되지 않던 점수 0 문장도 함께 남긴다(`reduce_input`, `zero_points`, `batches[].n_zero_points`, `context.n_batches_no_points`) | 끝남 (2단계) |
 
 ### 진행 순서
 
 이 브랜치에서 이 작업만 잰다.
 
 1. **새 Map 지시문 (무료, 끝남)**: 기준 Map 지시문 파일(`enron/prompts/global_search_map_system_prompt.txt`)은 그대로 두고, 2번 규칙과 답할 언어 한 줄을 넣은 새 파일([global_search_map_system_prompt_mr.txt](../enron/prompts/global_search_map_system_prompt_mr.txt))을 만든다. 작업 후 실행에서만 설정(`global_search.map_prompt`)을 덮어써 새 파일을 쓴다. 기준 실험을 다시 돌릴 수 있어야 하기 때문이다. 지시문은 `enron/prompts`의 다른 파일처럼 영어로 둔다. 답의 언어는 질문을 따르고, 한국어 [답변 지침]은 Reduce에도 가므로 Map에만 필요한 규칙을 거기에 넣을 수 없다.
-2. **코드 (무료)**
+2. **코드 (무료, 끝남)**
    - 가지치기 쪽 `pruning_compare.py`를 내용을 바꾸지 않고 가져온다.
    - `mapreduce_search.py`를 만든다. graphrag의 `global_search_streaming`과 같은 방식으로 검색 엔진을 만들고, 묶음 함수(`build_context`)가 만든 묶음 글에서 인용만 지운 뒤 `stream_search`를 그대로 부른다. 그래서 묶음 구성, 동시 실행 25, 스트리밍 Reduce가 작업 전과 같다.
    - `run_questions.py`에는 옵션(`--map-prompt`, `--strip-citations`)만 더하고, 기록에 Reduce 입력과 점수 0 문장을 함께 남긴다. 가지치기 쪽과 겹치는 줄을 줄이려고 결과 폴더 이름 규칙은 바꾸지 않고 `--out`으로 준다.
@@ -157,3 +161,4 @@ Q02는 “캘리포니아 주정부가 1~5월 현물시장에서 사들인 전�
 | 2026-11-30 | 가지치기·조기 종료 브랜치를 보고 계획을 고쳤다. 1번은 나 방식으로 하고, 4번은 전체 실행에서 뺐다. 이 브랜치에서 먼저 잰 뒤 병합해 함께 돌린다. |
 | 2026-11-30 | 1단계를 끝냈다. 새 Map 지시문은 두 목표 절에서 “답을 모르거나 정보가 부족하면 그렇다고 말하라” 한 문장만 바꿨다. 지시문은 호출당 44토큰(질문당 입력의 0.35%) 늘었다. 설정을 덮어써도 Map 지시문 경로 말고는 바뀌지 않고(동시 요청 수 25), graphrag는 `{"points": []}`를 코드 블록으로 감싸도 점수 0으로 읽는다. |
 | 2026-11-30 | 새 Map 지시문의 두 목표 절에 답할 언어를 정하는 한 줄을 더했다. 작업 전 Map 호출 12,420번 중 6번(재실행 4,140번 중 1번, 가지치기 쪽 작업 후 4,075번 중 3번)이 다른 언어로 답했는데, 보고서에 그 언어가 없고 같은 입력을 다시 보내면 한국어로 답했다. 지시문은 원본보다 호출당 68토큰(질문당 입력의 0.54%) 길다. |
+| 2026-11-30 | 2단계를 끝냈다. `pruning_compare.py`를 내용 그대로 가져왔다(팀원 브랜치의 파일과 git 해시가 같다). `mapreduce_search.py`와 `run_questions.py`의 옵션(`--map-prompt`, `--strip-citations`)을 만들고, 기록에 점수 0 문장과 Reduce 입력 문장 수를 더했다. API 없이 Map 호출을 가짜로 바꿔 Q02·Q24·Q41을 끝까지 돌렸다. 옵션을 끄면 묶음 구성과 입력 토큰이 작업 전 기록과 똑같고(3,428,847), 켜면 묶음은 같고 입력이 19.0% 준다(새 지시문이 늘린 68토큰 포함). Reduce 입력 문장 수도 앞서 계산한 값(27, 66, 76)과 같다. 보고서 945에 괄호가 빠진 인용이 하나 있어 그 조각도 지우게 했다. |
