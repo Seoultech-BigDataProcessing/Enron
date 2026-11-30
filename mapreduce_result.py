@@ -98,6 +98,15 @@ def row(rec: dict) -> dict:
     }
 
 
+def fisher(a: int, n1: int, c: int, n2: int) -> float:
+    """두 비율(a/n1, c/n2)의 피셔 정확 검정, 양측 p값."""
+    from math import comb
+
+    k, n = a + c, n1 + n2
+    p = lambda x: comb(n1, x) * comb(n2, k - x) / comb(n, k)
+    return sum(p(x) for x in range(max(0, k - n2), min(k, n1) + 1) if p(x) <= p(a) + 1e-12)
+
+
 def med(xs) -> float | None:
     xs = [x for x in xs if x is not None]
     return st.median(xs) if xs else None
@@ -136,6 +145,8 @@ def main() -> None:
     ap.add_argument("--natural", nargs="*", default=[], help="작업 전 방식 재실행 폴더(자연 변동 기준). 최종 답의 단서 표현 수를 비교한다")
     ap.add_argument("--judge", help="작업 전 대 작업 후 판정 CSV (pruning_compare.py)")
     ap.add_argument("--judge-sameday", help="작업 전 대 같은 날 재실행 판정 CSV")
+    ap.add_argument("--judge-natural", nargs="*", default=[],
+                    help="같은 방식을 다시 돌린 판정 CSV들(자연 변동). 작업 후의 `많이 다름` 수와 피셔 정확 검정으로 비교한다")
     args = ap.parse_args()
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8", errors="replace")
@@ -202,6 +213,37 @@ def main() -> None:
         print(f"| 합 | | {fmt(sum(rs[q]['seconds'] for q in qs))} → {fmt(sum(ra[q]['seconds'] for q in qs))} | "
               f"{fmt(sum(rs[q]['map_seconds'] for q in qs))} → {fmt(sum(ra[q]['map_seconds'] for q in qs))} | "
               f"{fmt(sum(rs[q]['lat_sum_25'] for q in qs), 1)} → {fmt(sum(ra[q]['lat_sum_25'] for q in qs), 1)} | | | | |")
+
+    print("\n## 분석\n")
+    if judge and args.judge_natural:
+        nat = [r for path in args.judge_natural for r in csv.DictReader(open(path, encoding="utf-8-sig"))]
+        a, n1 = sum(r["change"] == "많이 다름" for r in judge.values()), len(judge)
+        c, n2 = sum(r["change"] == "많이 다름" for r in nat), len(nat)
+        print(f"- `많이 다름`: 작업 후 {a}/{n1}, 자연 변동 {c}/{n2}. 피셔 정확 검정(양측) p = {fisher(a, n1, c, n2):.2f}")
+    for label, folders in [("작업 후", None)] + [(f"재실행 {Path(f).name}", [f]) for f in args.natural + args.sameday]:
+        d = after if folders is None else load(folders)
+        qs = [q for q in d if q in before and hedges(before[q]) is not None and hedges(d[q]) is not None]
+        if qs:
+            up = sum(hedges(d[q]) > hedges(before[q]) for q in qs)
+            down = sum(hedges(d[q]) < hedges(before[q]) for q in qs)
+            print(f"- 최종 답의 단서 표현이 작업 전보다 늘어난 문항 ({label}): {up}/{len(qs)} ({100 * up / len(qs):.0f}%), 줄어든 문항 {down}")
+    spec = [q for q in ids if int(q[1:]) <= 30]
+    for label, d, qs in (("작업 전, 개별 질문", before, spec), ("작업 후, 개별 질문", after, spec)) + (
+            (("같은 날 재실행", same, [q for q in same if int(q[1:]) <= 30]), ("작업 후, 같은 문항", after, [q for q in same if int(q[1:]) <= 30]))
+            if same else ()):
+        slow = [(e, b["output_tokens"], x) for q in qs
+                for (x, e), b in zip(latencies(d[q]), sorted(d[q]["batches"], key=lambda b: b["index"])) if x > 10]
+        e = [s for s in slow if s[0]]
+        print(f"- 10초 넘는 호출 ({label}, {len(qs)}문항): {len(slow)}개, 그중 근거 없는 호출 {len(e)}개"
+              + (f" (보이는 출력 중앙값 {med([s[1] for s in e]):.0f}토큰, 지연 중앙값 {med([s[2] for s in e]):.1f}초)" if e else ""))
+    over = lambda r: r["map_seconds"] - r["lat_sum_25"]  # Map 단계 가운데 느린 호출이 더한 시간
+    for name, lo, hi in TYPES:
+        qs = [q for q in ids if lo <= int(q[1:]) <= hi]
+        if qs:
+            print(f"- Map 단계 − 호출 시간 합 ÷ 25 ({name}, 중앙값): {fmt(med([over(rb[q]) for q in qs]), 1)} → {fmt(med([over(ra[q]) for q in qs]), 1)}초")
+    for q in sorted(rs):
+        if q in ra:
+            print(f"- Map 단계 − 호출 시간 합 ÷ 25 ({q}, 같은 날 재실행 → 작업 후): {fmt(over(rs[q]), 1)} → {fmt(over(ra[q]), 1)}초")
 
     blocks = query_log_blocks()
     print("\n## query.log (실행마다 API가 센 토큰)\n")
