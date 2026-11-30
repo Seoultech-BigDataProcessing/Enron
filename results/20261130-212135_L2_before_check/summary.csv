@@ -1,0 +1,2 @@
+﻿id,section,topic,status,seconds,n_reports,n_batches,n_batches_failed,n_key_points,n_cited_reports,cited_reports,est_prompt_tokens,est_output_tokens,est_cost_usd,response_chars
+Q24,추세,캘리포니아 도매전력 환급 절차,answered,83.7,4036,276,0,228,10,1873 382 2401 2461 944 2529 2457 2403 948 2378,3428847,103194,0.3815,1568

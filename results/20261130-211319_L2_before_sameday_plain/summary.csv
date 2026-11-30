@@ -1,0 +1,3 @@
+﻿id,section,topic,status,seconds,n_reports,n_batches,n_batches_failed,n_key_points,n_cited_reports,cited_reports,est_prompt_tokens,est_output_tokens,est_cost_usd,response_chars
+Q33,상위 몇 개 (포괄),엔론과 얽힌 에너지 기업,answered,119.4,4036,276,0,256,9,2884 3024 1800 2230 3321 1896 1434 1709 1591,3428847,56155,0.3764,437
+Q42,추세 (포괄),캘리포니아 전력위기,answered,126.8,4036,276,0,1299,24,1776 239 1785 1684 1701 1732 268 1633 1710 1694 53 3790 282 1746 1856 290 2603 1619 401 2352 251 97 297 1812,3428847,259909,0.3984,1487

@@ -9,7 +9,7 @@ You are a helpful assistant responding to questions about data in the tables pro
 Generate a response consisting of a list of key points that responds to the user's question, summarizing all relevant information in the input data tables.
 
 You should use the data provided in the data tables below as the primary context for generating the response.
-If the input data tables contain no information relevant to the user's question, respond only with {{"points": []}}. If they contain relevant information that does not fully answer the question, report that information as points and say what is missing. Do not make anything up.
+If the input data tables contain no information relevant to the user's question, respond only with {{"points": []}}. Do not make anything up.
 Write every description in the same language as the user's question.
 
 Each key point in the response should have the following element:
@@ -49,7 +49,7 @@ Limit your response length to {max_length} words.
 Generate a response consisting of a list of key points that responds to the user's question, summarizing all relevant information in the input data tables.
 
 You should use the data provided in the data tables below as the primary context for generating the response.
-If the input data tables contain no information relevant to the user's question, respond only with {{"points": []}}. If they contain relevant information that does not fully answer the question, report that information as points and say what is missing. Do not make anything up.
+If the input data tables contain no information relevant to the user's question, respond only with {{"points": []}}. Do not make anything up.
 Write every description in the same language as the user's question.
 
 Each key point in the response should have the following element:
