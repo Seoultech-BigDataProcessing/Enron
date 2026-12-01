@@ -8,6 +8,7 @@
   python run_questions.py --pruning --only Q07             # 가지치기와 조기 멈춤을 넣은 방식으로 (pruning_search.py)
   python run_questions.py --only Q07 --strip-citations --map-prompt prompts/global_search_map_system_prompt_mr.txt \
       --out results/<시각>_L2_mr                           # 맵리듀스 작업 방식 (docs/mapreduce.md)
+  python run_questions.py --pruning --strip-citations --only Q07  # 둘을 함께: 가지치기로 고른 묶음에서 인용을 지운다
 
 결과는 results/<시각>_L<층>/ 에 남는다.
   answers.md        사람이 읽는 기록: 질문, 응답, 인용한 보고서
@@ -18,7 +19,8 @@
 
 보내는 프롬프트는 docs/questions_b_2001.md의 공통 지시문 + 유형별 지시문 + 질문이다.
 이 스크립트는 `graphrag query --method global`과 같은 api.global_search를 부른다.
---strip-citations를 주면 같은 흐름을 mapreduce_search.py로 불러, Map에 보내는 묶음 글에서 엔티티·관계 인용을 지운다.
+--strip-citations를 주면 Map에 보내는 묶음 글에서 엔티티·관계 인용을 지운다. 혼자 쓰면 같은 흐름을 mapreduce_search.py로
+부르고, --pruning과 함께 쓰면 pruning_search.py가 묶음을 만든 뒤에 지운다.
 --map-prompt는 Map 지시문 파일만 바꾼다(설정 global_search.map_prompt를 덮어쓴다).
 """
 from __future__ import annotations
@@ -416,7 +418,7 @@ async def run_all(args, config, tables, todo, common, out_dir: Path, settings: d
     if args.pruning:
         import pruning_search
         index = pruning_search.load_index(tables, args.level)
-    if args.strip_citations:  # 같은 흐름에서 Map에 보내는 묶음 글의 인용만 지운다
+    if args.strip_citations:  # 가지치기 없이 돌릴 때: 같은 흐름에서 Map에 보내는 묶음 글의 인용만 지운다
         import mapreduce_search
         search = mapreduce_search.global_search
     else:
@@ -433,7 +435,7 @@ async def run_all(args, config, tables, todo, common, out_dir: Path, settings: d
         try:
             if args.pruning:
                 response, pruning = await pruning_search.search(config, tables, args.level, args.response_type, prompt,
-                                                                q["question"], index, [collector])
+                                                                q["question"], index, [collector], strip=args.strip_citations)
                 context = {"reports": {"id": [i for c in collector.chunks for i in batch_report_ids(c)]}}
             else:
                 response, context = await search(
@@ -491,7 +493,8 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--map-prompt", help="Map 지시문 파일. --root 기준 경로 (예: prompts/global_search_map_system_prompt_mr.txt). "
                                          "주지 않으면 settings.yaml의 것을 쓴다")
     ap.add_argument("--strip-citations", action="store_true",
-                    help="Map에 보내는 묶음 글에서 엔티티·관계 인용 번호를 지운다 (mapreduce_search.py). 묶음 구성은 그대로다")
+                    help="Map에 보내는 묶음 글에서 엔티티·관계 인용 번호를 지운다 (mapreduce_search.py). "
+                         "묶음을 만든 뒤 지우므로 묶음 구성은 그대로다. --pruning과 함께 쓸 수 있다")
     ap.add_argument("--out", help="결과 폴더. 기본은 results/<시각>_L<층>. 기존 폴더를 주면 이어서 실행한다")
     ap.add_argument("--force", action="store_true", help="이미 끝난 문항도 다시 돌린다 (돈이 든다)")
     ap.add_argument("--dry-run", action="store_true", help="API를 부르지 않고 계획만 출력한다")

@@ -7,6 +7,8 @@ graphrag의 global 검색과 다른 점은 두 가지다. 규칙과 값을 고�
         읽는 동안 G가 GAIN(비율) 넘게 늘지 않았으면 남은 묶음을 보내지 않는다. 핵심 문장이 하나도 없으면
         2 × WAVE묶음까지 읽고 멈춘다. (graphrag는 모든 묶음을 보낸다.)
 묶음을 만드는 방법, map과 reduce의 프롬프트와 호출은 graphrag 3.3.0의 것을 그대로 쓴다.
+strip=True(`--pruning --strip-citations`)면 묶음을 만든 뒤 map에 보낼 글에서 엔티티·관계 인용 번호를 지운다
+(mapreduce_search.py, docs/mapreduce.md). 묶음 구성과 읽는 순서는 그대로다.
 """
 from __future__ import annotations
 
@@ -65,7 +67,7 @@ def reduce_gain(engine, results: list) -> int:
 
 
 async def search(config, tables: dict, level: int, response_type: str, query: str, question: str,
-                 index: Graph, callbacks: list) -> tuple[str, dict]:
+                 index: Graph, callbacks: list, strip: bool = False) -> tuple[str, dict]:
     """query(지시문을 붙인 프롬프트)에 답한다. 읽는 순서는 question(질문 문장)으로 정한다. (응답, 기록에 더할 값)을 돌려준다."""
     # graphrag의 api.global_search와 같은 준비
     init_loggers(config=config, verbose=False, filename="query.log")
@@ -90,6 +92,9 @@ async def search(config, tables: dict, level: int, response_type: str, query: st
     order_seconds = time.perf_counter() - t0
     context = await engine.context_builder.build_context(query=query, **{**engine.context_builder_params, "shuffle_data": False})
     chunks = context.context_chunks
+    if strip:  # 맵리듀스 작업: 묶음을 만든 뒤 엔티티·관계 인용 번호만 지운다 (mapreduce_search.py)
+        from mapreduce_search import strip_citations
+        chunks = [strip_citations(c) for c in chunks]
 
     # 멈춤 규칙
     results, gains, reason = [], [], "all_read"
