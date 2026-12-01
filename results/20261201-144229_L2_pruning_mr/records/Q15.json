@@ -1,0 +1,1434 @@
+{
+  "id": "Q15",
+  "topic": "9월 출장 직원 귀가 지원",
+  "section": "전부 나열",
+  "question": "9·11 이후 귀가가 어려워진 출장 직원에게 엔론은 어디에서 정보를 구하라고 했고, 이동 비용과 체류 연장에 관해 어떤 지원을 안내했나? 후속 여행 지원 현황에서 보고한 예약과 주말 운영 조치도 모두 적어라.",
+  "prompt": "[답변 지침]\n제공된 커뮤니티 보고서에서 확인할 수 있는 내용으로 답하라. 별도 연도가 없는 날짜는 2001년으로 해석하라. 메일을 기준으로 범위를 정한 질문은 발신일을, 보도·발표·결정을 기준으로 범위를 정한 질문은 해당 사건이나 자료의 날짜를 적용하라. 기간의 양 끝을 포함한다. 각 답변 항목 또는 시기별 설명에 이를 뒷받침하는 보고서 ID를 붙여라. 전망·초안·권고·보도는 그 성격을 밝히고, 나중에 정정된 명칭이나 수치는 문항이 지정한 마지막 자료까지 반영하라.\n각 질문이 지정한 문서와 조건 안에서 해당하는 항목을 빠짐없이 적어라.\n\n[질문]\n9·11 이후 귀가가 어려워진 출장 직원에게 엔론은 어디에서 정보를 구하라고 했고, 이동 비용과 체류 연장에 관해 어떤 지원을 안내했나? 후속 여행 지원 현황에서 보고한 예약과 주말 운영 조치도 모두 적어라.",
+  "settings": {
+    "community_level": 2,
+    "dynamic": false,
+    "response_type": "Multiple Paragraphs",
+    "plain": false,
+    "data_dir": null,
+    "model": "gpt-6-luna",
+    "call_args": {
+      "service_tier": "default"
+    },
+    "map_prompt": null,
+    "strip_citations": true,
+    "pruning": {
+      "wave": 25,
+      "window": 25,
+      "gain": 0.01,
+      "rrf_k": 60
+    }
+  },
+  "started_at": "2026-12-01T14:51:00+09:00",
+  "seconds": 17.2,
+  "status": "answered",
+  "response": "9·11 이후 귀가가 어려워진 출장 직원은 **Enron의 Travel Agency in the Park에 전화로 문의**하라는 안내를 받았다. Tracy Ramsey는 도움이 필요한 직원은 자신에게 알리라고 했고, Ramsey의 직원들도 여행사와 협력해 출장자들이 안전하게 귀가하도록 지원하겠다고 밝혔다. 여행사는 항공편과 숙박을 마련하고 전화 지원을 제공한다고 안내했다. [Data: Reports (1144)]\n\n이동 비용을 누가 부담하거나 지원하는지, 체류 연장을 어떻게 처리하는지에 관한 구체적인 안내는 보고서에 없다. 후속 여행 지원 현황에 대해서도 완료되었거나 진행 중인 예약의 건수·내역은 확인되지 않는다. 확인되는 운영 조치는 여행사가 전담 비상 인력을 두고 24시간 운영한다는 것이다. [Data: Reports (1144)]",
+  "cited": {
+    "by_kind": {
+      "Reports": [
+        1144
+      ]
+    },
+    "has_more": false
+  },
+  "context": {
+    "n_reports": 548,
+    "n_batches": 50,
+    "n_batches_failed": 0,
+    "n_batches_unparsed": 0,
+    "n_batches_no_points": 0,
+    "n_key_points": 2,
+    "n_zero_points": 50
+  },
+  "key_points": [
+    {
+      "analyst": 1,
+      "score": 95,
+      "answer": "9·11 이후 귀가가 어려운 출장 직원은 Enron의 Travel Agency in the Park에 전화로 문의할 수 있었고, Tracy Ramsey는 직원들에게 도움이 필요하면 알리겠다고 했으며 Ramsey의 직원들도 여행사와 협력해 출장자들이 안전하게 귀가하도록 지원하겠다고 안내했다. 여행사는 항공편과 숙박을 마련하고 전화 지원을 제공하며 전담 비상 인력과 함께 24시간 운영한다고 밝혔다. [Data: Reports (1144)]"
+    },
+    {
+      "analyst": 1,
+      "score": 85,
+      "answer": "제공된 보고서에는 이동 비용의 부담·지원 방식이나 체류 연장에 관한 구체적인 안내가 없다. 후속 현황에서 완료 또는 진행 중인 예약의 건수·내역도 확인되지 않는다. 다만 여행사가 24시간 문을 열고 전담 비상 직원을 두겠다고 한 운영 조치는 확인된다. [Data: Reports (1144)]"
+    }
+  ],
+  "reduce_input": {
+    "n_points": 2,
+    "tokens": 347,
+    "max_tokens": 12000,
+    "note": "key_points의 앞 n_points개가 Reduce에 들어간 문장이다 (graphrag와 같은 규칙과 토크나이저로 셌다)."
+  },
+  "zero_points": [
+    {
+      "analyst": 2,
+      "answer": "제공된 보고서만으로는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용 지원, 체류 연장 지원, 후속 예약 현황 및 주말 운영 조치를 확인할 수 없습니다. 관련 보고서는 9·11의 영향으로 휴스턴 거래소 일부가 대피했다는 내용과 소매 포지션에 미칠 규제 영향을 평가하라는 업무를 다룰 뿐, 출장 직원의 여행 지원은 설명하지 않습니다. [Data: Reports (353, 3931)]"
+    },
+    {
+      "analyst": 3,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 예약 현황 및 주말 운영 조치가 기재되어 있지 않습니다. 따라서 해당 내용을 확인할 수 없습니다."
+    },
+    {
+      "analyst": 4,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 어디에서 정보를 구하라고 했는지, 이동 비용이나 체류 연장에 어떤 지원을 안내했는지, 후속 여행 지원에서 어떤 예약과 주말 운영 조치를 보고했는지에 관한 내용이 없습니다. 여행 관련 기록은 앨런의 워싱턴 D.C. 방문 일정만 언급하며, 질문한 지원 내용은 확인할 수 없습니다 [Data: Reports (2159)]."
+    },
+    {
+      "analyst": 5,
+      "answer": "제공된 보고서에는 9·11 이후 귀가가 어려워진 엔론 출장 직원에게 안내한 정보 출처, 이동 비용 지원이나 체류 연장 방침, 후속 여행 지원 현황의 예약 내역 및 주말 운영 조치가 나와 있지 않습니다. 보고서 300은 공격 이후 여행과 사업 운영에 차질이 있었다고만 설명하며, 엔론 직원 대상의 구체적인 안내나 조치는 제시하지 않습니다. [Data: Reports (300)]"
+    },
+    {
+      "analyst": 6,
+      "answer": "제공된 보고서만으로는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용 지원, 체류 연장 지원이나 후속 예약 현황 및 주말 운영 조치를 확인할 수 없습니다. 확인되는 일반 여행 관련 내용은 TAP가 엔론의 선호 여행사였고 직원들의 출장 항공권 예약 및 호텔 비용 절감에 활용될 수 있었다는 점뿐이며, 이는 해당 직원에 대한 9·11 이후 지원 안내나 후속 현황을 설명하지 않습니다 [Data: Reports (1092)]."
+    },
+    {
+      "analyst": 7,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용 및 체류 연장 지원, 후속 여행 지원의 예약 현황이나 주말 운영 조치가 나와 있지 않아 답변할 수 없습니다."
+    },
+    {
+      "analyst": 8,
+      "answer": "제공된 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 확인처, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 및 주말 운영 조치가 나와 있지 않아 확인할 수 없습니다. 보고서 1930은 항공 수요 감소로 Midway Airlines가 향후 운항을 중단했다고 설명하지만, 엔론 직원 지원에 관한 세부 내용은 제공하지 않습니다. [Data: Reports (1930)]"
+    },
+    {
+      "analyst": 9,
+      "answer": "제공된 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용 지원이나 체류 연장 지원 내용이 없습니다. 후속 여행 지원 현황의 예약 내역과 주말 운영 조치도 확인할 수 없어, 질문에 해당하는 항목을 빠짐없이 열거할 수 없습니다. 보고서는 9·11이 항공 여행과 업무에 영향을 미쳤다고만 설명합니다 [Data: Reports (1931)]."
+    },
+    {
+      "analyst": 10,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 확인되지 않습니다. 따라서 해당 내용을 빠짐없이 답할 수 없습니다."
+    },
+    {
+      "analyst": 11,
+      "answer": "제공된 보고서에서는 9·11 테러가 여행·운송에 영향을 미쳤다는 일반적인 내용만 확인됩니다. 출장 직원에게 정보를 구할 곳, 이동 비용이나 체류 연장 지원, 후속 예약 현황 및 주말 운영 조치에 관한 구체적인 내용은 확인할 수 없습니다. [Data: Reports (481)]"
+    },
+    {
+      "analyst": 12,
+      "answer": "제공된 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 기록되어 있지 않습니다. 확인되는 내용은 스티브의 뉴욕 출장 계획과 일정 조율뿐이며, 질문에 필요한 지원 세부사항은 보고서에서 확인할 수 없습니다 [Data: Reports (1051)]."
+    },
+    {
+      "analyst": 13,
+      "answer": "제공된 보고서에는 9·11 이후 귀가가 어려워진 출장 직원이 어디에서 정보를 얻으라는 안내를 받았는지, 이동 비용이나 체류 연장에 관해 어떤 지원을 받았는지, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 무엇이었는지에 대한 내용이 없습니다. 따라서 해당 항목을 확인할 수 없습니다. [Data: Reports (24)]"
+    },
+    {
+      "analyst": 14,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가에 어려움을 겪은 출장 직원에게 안내한 정보 출처, 이동 비용 또는 체류 연장 지원, 후속 여행 지원 현황의 예약 수와 주말 운영 조치가 나와 있지 않습니다. 따라서 해당 내용을 확인할 수 없습니다. [Data: Reports (2352, 32, 220, 168, 1082, +more)]"
+    },
+    {
+      "analyst": 15,
+      "answer": "제공된 커뮤니티 보고서에서는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치를 확인할 수 없습니다."
+    },
+    {
+      "analyst": 16,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 및 주말 운영 조치가 나와 있지 않아 확인할 수 없습니다. 관련 보고서는 일반 항공편·여행 일정만 다루며 해당 안내나 조치의 근거가 되지 않습니다 [Data: Reports (534, 1164)]."
+    },
+    {
+      "analyst": 17,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 예약 현황 및 주말 운영 조치가 나와 있지 않아 답할 수 없습니다. 세계무역센터 테러 이후 기업들이 거래 업무를 뉴저지·코네티컷으로 옮겼다는 별도의 내용은 있으나, 직원 여행 지원에 관한 정보는 아닙니다 [Data: Reports (1395)]."
+    },
+    {
+      "analyst": 18,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원이 정보를 구할 곳, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 및 주말 운영 조치에 관한 내용이 없습니다. 따라서 질문의 세부 사항을 확인할 수 없습니다."
+    },
+    {
+      "analyst": 19,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 및 주말 운영 조치가 나와 있지 않아 답변할 수 없습니다."
+    },
+    {
+      "analyst": 20,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원이 정보를 구하라고 안내받은 곳, 이동 비용이나 체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 수록되어 있지 않아 답변할 수 없습니다."
+    },
+    {
+      "analyst": 21,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 및 주말 운영 조치가 기재되어 있지 않아 확인할 수 없습니다."
+    },
+    {
+      "analyst": 22,
+      "answer": "제공된 커뮤니티 보고서만으로는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원 현황의 예약 내역 및 주말 운영 조치를 확인할 수 없다. 보고서 118은 NYC attacks를 언급하지만 출장 직원 지원에 관한 내용은 담고 있지 않다 [Data: Reports (118)]."
+    },
+    {
+      "analyst": 23,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 및 주말 운영 조치가 나와 있지 않아 확인할 수 없습니다."
+    },
+    {
+      "analyst": 24,
+      "answer": "제공된 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 정보 확인을 안내한 장소, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 및 주말 운영 조치가 기록되어 있지 않아 구체적으로 답할 수 없습니다. 보고서 3271은 United 항공편 일정과 일부 항공 계약 정보를 다루지만, 질문한 사후 여행 지원 내용은 포함하지 않습니다. [Data: Reports (3271)]"
+    },
+    {
+      "analyst": 25,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 및 주말 운영 조치가 나와 있지 않아 확인할 수 없습니다."
+    },
+    {
+      "analyst": 26,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용 지원이나 체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 나와 있지 않아 답변을 확인할 수 없습니다."
+    },
+    {
+      "analyst": 27,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보처, 이동 비용 및 체류 연장 지원, 후속 여행 지원의 예약 현황이나 주말 운영 조치가 기재되어 있지 않아 확인할 수 없습니다."
+    },
+    {
+      "analyst": 28,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용 또는 체류 연장 지원, 후속 여행 지원 현황의 예약 건수, 주말 운영 조치가 포함되어 있지 않습니다. 따라서 해당 내용을 확인할 수 없습니다."
+    },
+    {
+      "analyst": 29,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 또는 주말 운영 조치에 관한 내용이 없습니다."
+    },
+    {
+      "analyst": 30,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 나와 있지 않습니다. 따라서 해당 내용을 확인할 수 없습니다."
+    },
+    {
+      "analyst": 31,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용 지원, 체류 연장 지원, 또는 후속 여행 지원 현황의 예약 및 주말 운영 조치가 나와 있지 않습니다. 따라서 요청하신 세부 사항은 확인할 수 없습니다. [Data: Reports (1244)]"
+    },
+    {
+      "analyst": 32,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 기재되어 있지 않아 확인할 수 없습니다. 보고서 3015는 9·11이 당시 정책·업무 환경의 맥락이었다고만 설명합니다. [Data: Reports (3015)]"
+    },
+    {
+      "analyst": 33,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용 지원이나 체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 포함되어 있지 않아 답할 수 없습니다."
+    },
+    {
+      "analyst": 34,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용·체류 연장 지원, 후속 예약 현황 또는 주말 운영 조치가 나와 있지 않아 답할 수 없습니다."
+    },
+    {
+      "analyst": 35,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용 지원, 체류 연장 지원에 관한 내용이 없습니다. 보고서 1976은 뉴욕에서 9·11 참사가 발생했다는 맥락과 별도의 귀국 항공편 기록을 언급하지만, 직원 지원 안내는 제시하지 않습니다. [Data: Reports (1976)]"
+    },
+    {
+      "analyst": 35,
+      "answer": "후속 여행 지원 현황의 예약 내역이나 주말 운영 조치도 제공된 보고서에서 확인할 수 없습니다. 보고서 943에는 출장 지원이 아닌 회의 일정·장소 등 행정 조율이 기록되어 있어, 질문의 예약 및 주말 조치로 볼 근거가 없습니다. [Data: Reports (943)]"
+    },
+    {
+      "analyst": 36,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 기재되어 있지 않습니다. 따라서 해당 내용을 확인할 수 없습니다."
+    },
+    {
+      "analyst": 37,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보처, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 및 주말 운영 조치가 나와 있지 않아 확인할 수 없습니다."
+    },
+    {
+      "analyst": 38,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원이 어디에서 정보를 얻도록 안내받았는지, 이동 비용이나 체류 연장 지원이 무엇이었는지, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 무엇이었는지에 관한 정보가 없습니다."
+    },
+    {
+      "analyst": 39,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용 지원 및 체류 연장 지원, 또는 후속 여행 지원 현황의 예약·주말 운영 조치가 수록되어 있지 않습니다. 따라서 해당 내용을 확인할 수 없습니다."
+    },
+    {
+      "analyst": 40,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용·체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 기재되어 있지 않습니다. 따라서 질문의 세부 내용은 확인할 수 없습니다."
+    },
+    {
+      "analyst": 41,
+      "answer": "제공된 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용 지원이나 체류 연장 방안, 후속 예약 현황 및 주말 운영 조치가 나와 있지 않아 답할 수 없습니다. 보고서 700은 Austin 관련 항공편 일정만 기록하며, 해당 지원 안내나 후속 조치는 설명하지 않습니다. [Data: Reports (700)]"
+    },
+    {
+      "analyst": 42,
+      "answer": "제공된 보고서에서는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 예약 현황 및 주말 운영 조치를 확인할 수 없습니다. 보고서 2162는 2001년 10월 Ron Slimp의 휴스턴 방문 계획을 다루지만, 해당 지원 내용은 기록하지 않습니다. [Data: Reports (2162)]"
+    },
+    {
+      "analyst": 43,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처와 이동 비용·체류 연장 지원, 또는 후속 여행 지원 현황의 예약 및 주말 운영 조치가 나와 있지 않습니다. 따라서 해당 내용을 확인할 수 없습니다."
+    },
+    {
+      "analyst": 44,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 확인처, 이동 비용 지원이나 체류 연장 지원, 후속 여행 지원 현황의 예약 건수 및 주말 운영 조치가 기재되어 있지 않습니다. 따라서 요청하신 세부 사항을 확인할 수 없습니다."
+    },
+    {
+      "analyst": 45,
+      "answer": "제공된 커뮤니티 보고서에서는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 정보를 어디서 구하라고 했는지, 이동 비용이나 체류 연장에 어떤 지원을 안내했는지, 후속 여행 지원 현황에서 어떤 예약과 주말 운영 조치를 보고했는지 확인할 수 없습니다. 보고서 1934는 공격 이후의 구호 기부 약속만 언급하며 출장 직원 지원이나 여행 예약·운영 조치는 다루지 않습니다. [Data: Reports (1934)]"
+    },
+    {
+      "analyst": 46,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원의 예약 현황 및 주말 운영 조치가 나와 있지 않아 답변할 수 없습니다."
+    },
+    {
+      "analyst": 47,
+      "answer": "제공된 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원에서의 예약 현황 및 주말 운영 조치가 나와 있지 않아 답할 수 없습니다. 보고서의 9·11 언급은 각각 직원에 대한 편견 여부와 전력망 보안 관련 논의로, 질문한 여행 지원 내용과는 무관합니다 [Data: Reports (3925, 2832)]."
+    },
+    {
+      "analyst": 48,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용이나 체류 연장 지원, 후속 여행 지원 현황의 예약 및 주말 운영 조치가 포함되어 있지 않아 확인할 수 없습니다."
+    },
+    {
+      "analyst": 49,
+      "answer": "제공된 커뮤니티 보고서에서는 9·11 이후 귀가가 어려워진 출장 직원에게 엔론이 안내한 정보 출처, 이동 비용 지원, 체류 연장 지원, 후속 예약 현황 또는 주말 여행 지원 운영 조치를 확인할 수 없습니다. 확인 가능한 보고서는 테러 공격 이후 미국 금융시장이 폐쇄되어 캘리포니아의 57억 달러 수익예납증권 매각이 연기되었다는 내용뿐이며, 직원 출장 지원에 관한 정보는 포함하지 않습니다. [Data: Reports (1933)]"
+    },
+    {
+      "analyst": 50,
+      "answer": "제공된 커뮤니티 보고서에는 9·11 이후 귀가가 어려워진 출장 직원에게 안내한 정보 출처, 이동 비용 지원이나 체류 연장 방침, 후속 여행 지원 현황의 예약 내역 및 주말 운영 조치가 나와 있지 않아 답변할 수 없습니다."
+    }
+  ],
+  "batches": [
+    {
+      "index": 1,
+      "report_ids": [
+        1,
+        105,
+        980,
+        9,
+        75,
+        2254,
+        149,
+        1144,
+        2256
+      ],
+      "n_key_points": 2,
+      "n_zero_points": 0,
+      "prompt_tokens": 9395,
+      "output_tokens": 364,
+      "seconds": 4.34,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 2,
+      "report_ids": [
+        108,
+        33,
+        353,
+        1035,
+        720,
+        217,
+        3931,
+        1141,
+        1313
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9044,
+      "output_tokens": 231,
+      "seconds": 3.18,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 3,
+      "report_ids": [
+        7,
+        15,
+        115,
+        12,
+        122,
+        1155,
+        2631,
+        1105,
+        1140,
+        3582
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9942,
+      "output_tokens": 122,
+      "seconds": 2.8,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 4,
+      "report_ids": [
+        3,
+        183,
+        423,
+        413,
+        339,
+        654,
+        2159,
+        1145,
+        2698,
+        2337,
+        1017
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9840,
+      "output_tokens": 220,
+      "seconds": 3.35,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 5,
+      "report_ids": [
+        0,
+        6,
+        1080,
+        300,
+        4026,
+        4005,
+        1046,
+        3097,
+        2364,
+        374,
+        1124,
+        373
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9320,
+      "output_tokens": 203,
+      "seconds": 3.33,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 6,
+      "report_ids": [
+        348,
+        2696,
+        1048,
+        347,
+        1092,
+        2188,
+        653,
+        738,
+        733
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9397,
+      "output_tokens": 244,
+      "seconds": 5.03,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 7,
+      "report_ids": [
+        2195,
+        140,
+        2119,
+        340,
+        124,
+        1129,
+        1143,
+        3718,
+        2633
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 8646,
+      "output_tokens": 135,
+      "seconds": 2.5,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 8,
+      "report_ids": [
+        5,
+        622,
+        329,
+        627,
+        425,
+        1142,
+        3720,
+        1930,
+        3114,
+        2713
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9882,
+      "output_tokens": 202,
+      "seconds": 3.05,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 9,
+      "report_ids": [
+        10,
+        381,
+        167,
+        732,
+        1931,
+        1197,
+        1139,
+        504,
+        3745,
+        3270,
+        3904
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9294,
+      "output_tokens": 205,
+      "seconds": 2.74,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 10,
+      "report_ids": [
+        266,
+        722,
+        38,
+        344,
+        351,
+        3724,
+        499,
+        98,
+        2272,
+        986
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9232,
+      "output_tokens": 154,
+      "seconds": 3.18,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 11,
+      "report_ids": [
+        1615,
+        90,
+        85,
+        481,
+        3935,
+        327,
+        422,
+        648,
+        44
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9528,
+      "output_tokens": 134,
+      "seconds": 2.33,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 12,
+      "report_ids": [
+        14,
+        2981,
+        941,
+        89,
+        1051,
+        485,
+        209,
+        306,
+        989,
+        1049,
+        1007
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9751,
+      "output_tokens": 197,
+      "seconds": 2.9,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 13,
+      "report_ids": [
+        24,
+        897,
+        477,
+        609,
+        3027,
+        678,
+        2034,
+        1039,
+        1098,
+        39,
+        3898
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9550,
+      "output_tokens": 176,
+      "seconds": 2.79,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 14,
+      "report_ids": [
+        2352,
+        32,
+        220,
+        168,
+        1082,
+        173,
+        1196,
+        723,
+        3260,
+        2216,
+        663
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9813,
+      "output_tokens": 156,
+      "seconds": 1.98,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 15,
+      "report_ids": [
+        2945,
+        1074,
+        2177,
+        236,
+        2668,
+        661,
+        1182,
+        3811,
+        1114,
+        538,
+        3743,
+        2275
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9868,
+      "output_tokens": 111,
+      "seconds": 2.06,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 16,
+      "report_ids": [
+        324,
+        53,
+        1087,
+        3521,
+        534,
+        2202,
+        3616,
+        3612,
+        1147,
+        1164
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9410,
+      "output_tokens": 193,
+      "seconds": 2.88,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 17,
+      "report_ids": [
+        2050,
+        279,
+        349,
+        3581,
+        1199,
+        626,
+        216,
+        1395,
+        647
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9501,
+      "output_tokens": 202,
+      "seconds": 3.36,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 18,
+      "report_ids": [
+        743,
+        203,
+        503,
+        1192,
+        1034,
+        1084,
+        2247,
+        3605,
+        2711,
+        2131
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9470,
+      "output_tokens": 146,
+      "seconds": 2.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 19,
+      "report_ids": [
+        80,
+        383,
+        113,
+        2406,
+        3107,
+        1204,
+        1839,
+        742,
+        4034,
+        117
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9677,
+      "output_tokens": 120,
+      "seconds": 2.24,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 20,
+      "report_ids": [
+        326,
+        1201,
+        3576,
+        418,
+        350,
+        1138,
+        3592,
+        3946,
+        1146,
+        3467,
+        1001
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9643,
+      "output_tokens": 126,
+      "seconds": 2.32,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 21,
+      "report_ids": [
+        176,
+        2225,
+        417,
+        2047,
+        1262,
+        106,
+        2239,
+        3686,
+        3942,
+        664,
+        184
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9394,
+      "output_tokens": 134,
+      "seconds": 2.28,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 22,
+      "report_ids": [
+        83,
+        323,
+        81,
+        828,
+        2108,
+        380,
+        2097,
+        2285,
+        118,
+        4003,
+        3746
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 10124,
+      "output_tokens": 179,
+      "seconds": 2.62,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 23,
+      "report_ids": [
+        459,
+        1071,
+        1055,
+        1050,
+        1259,
+        3684,
+        652,
+        727,
+        1963,
+        665,
+        171
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9999,
+      "output_tokens": 117,
+      "seconds": 2.18,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 24,
+      "report_ids": [
+        2093,
+        25,
+        2094,
+        2660,
+        1194,
+        1037,
+        3593,
+        931,
+        1314,
+        3271,
+        112,
+        2206,
+        3588
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 10224,
+      "output_tokens": 199,
+      "seconds": 3.55,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 25,
+      "report_ids": [
+        59,
+        621,
+        1045,
+        1103,
+        998,
+        1059,
+        2702,
+        3719,
+        364,
+        3971
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 10021,
+      "output_tokens": 132,
+      "seconds": 2.75,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 26,
+      "report_ids": [
+        82,
+        837,
+        488,
+        1044,
+        1311,
+        1177,
+        1028,
+        3371,
+        3224,
+        715,
+        2348,
+        3970
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9843,
+      "output_tokens": 139,
+      "seconds": 2.71,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 27,
+      "report_ids": [
+        874,
+        298,
+        484,
+        1159,
+        836,
+        2032,
+        1163,
+        1200,
+        2747,
+        1312,
+        151
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 10028,
+      "output_tokens": 132,
+      "seconds": 2.07,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 28,
+      "report_ids": [
+        84,
+        88,
+        566,
+        210,
+        2687,
+        646,
+        3808,
+        3673,
+        2208,
+        3608,
+        2635,
+        2637,
+        3678
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9760,
+      "output_tokens": 147,
+      "seconds": 2.12,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 29,
+      "report_ids": [
+        1180,
+        2169,
+        926,
+        643,
+        1195,
+        1130,
+        514,
+        3683,
+        1009,
+        996,
+        139,
+        3524
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 10049,
+      "output_tokens": 135,
+      "seconds": 2.85,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 30,
+      "report_ids": [
+        19,
+        267,
+        1203,
+        2658,
+        734,
+        3937,
+        585,
+        4011,
+        36,
+        3704
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9252,
+      "output_tokens": 146,
+      "seconds": 2.22,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 31,
+      "report_ids": [
+        110,
+        3018,
+        355,
+        1036,
+        1309,
+        1135,
+        304,
+        3682,
+        1244,
+        3039,
+        2253,
+        1950
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9593,
+      "output_tokens": 153,
+      "seconds": 2.0,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 32,
+      "report_ids": [
+        386,
+        1021,
+        2884,
+        3015,
+        3028,
+        2164,
+        1152,
+        136,
+        2317,
+        3944,
+        4001
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9477,
+      "output_tokens": 190,
+      "seconds": 3.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 33,
+      "report_ids": [
+        4,
+        899,
+        1617,
+        726,
+        2463,
+        343,
+        1959,
+        2194,
+        1095
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9008,
+      "output_tokens": 142,
+      "seconds": 2.36,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 34,
+      "report_ids": [
+        1091,
+        1076,
+        902,
+        650,
+        1128,
+        1193,
+        2174,
+        1308,
+        1961,
+        4015,
+        1008
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9784,
+      "output_tokens": 112,
+      "seconds": 1.96,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 35,
+      "report_ids": [
+        1006,
+        205,
+        1976,
+        943,
+        992,
+        1107,
+        697,
+        356,
+        1160,
+        2163,
+        1341,
+        2639
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 2,
+      "prompt_tokens": 10048,
+      "output_tokens": 314,
+      "seconds": 3.48,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 36,
+      "report_ids": [
+        94,
+        3021,
+        479,
+        1086,
+        1118,
+        905,
+        894,
+        1133,
+        1202,
+        1150,
+        3821,
+        3116
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 10167,
+      "output_tokens": 143,
+      "seconds": 2.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 37,
+      "report_ids": [
+        938,
+        3577,
+        983,
+        1072,
+        2965,
+        736,
+        73,
+        988,
+        3326,
+        680,
+        2373
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9512,
+      "output_tokens": 115,
+      "seconds": 2.72,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 38,
+      "report_ids": [
+        322,
+        223,
+        731,
+        829,
+        218,
+        3967,
+        442,
+        286,
+        2392,
+        1340,
+        134
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9581,
+      "output_tokens": 141,
+      "seconds": 2.36,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 39,
+      "report_ids": [
+        388,
+        237,
+        3936,
+        569,
+        354,
+        2689,
+        360,
+        2785,
+        2135,
+        352,
+        1975,
+        2042
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 10047,
+      "output_tokens": 153,
+      "seconds": 2.4,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 40,
+      "report_ids": [
+        2029,
+        891,
+        131,
+        3614,
+        311,
+        1315,
+        1123,
+        2319,
+        3943,
+        3810,
+        2063,
+        142
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9890,
+      "output_tokens": 132,
+      "seconds": 2.19,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 41,
+      "report_ids": [
+        523,
+        624,
+        3578,
+        4023,
+        700,
+        1198,
+        2703,
+        357,
+        31,
+        1030,
+        3945,
+        2191,
+        2214
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9420,
+      "output_tokens": 177,
+      "seconds": 3.45,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 42,
+      "report_ids": [
+        873,
+        268,
+        1776,
+        724,
+        1260,
+        363,
+        2162,
+        904,
+        1412,
+        2205,
+        3211,
+        135,
+        16
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 10041,
+      "output_tokens": 175,
+      "seconds": 2.73,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 43,
+      "report_ids": [
+        2020,
+        830,
+        415,
+        985,
+        3569,
+        982,
+        1132,
+        330,
+        1078,
+        160
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9111,
+      "output_tokens": 133,
+      "seconds": 2.09,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 44,
+      "report_ids": [
+        886,
+        275,
+        276,
+        1681,
+        583,
+        3455,
+        2484,
+        2323,
+        1174
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9113,
+      "output_tokens": 145,
+      "seconds": 2.58,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 45,
+      "report_ids": [
+        898,
+        109,
+        1327,
+        3378,
+        1137,
+        1077,
+        3631,
+        1934,
+        187,
+        1033,
+        2158,
+        2185,
+        69
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 10033,
+      "output_tokens": 218,
+      "seconds": 3.51,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 46,
+      "report_ids": [
+        13,
+        981,
+        365,
+        3948,
+        3694,
+        2278,
+        1175,
+        527,
+        126,
+        984,
+        1264,
+        3119
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9802,
+      "output_tokens": 135,
+      "seconds": 1.97,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 47,
+      "report_ids": [
+        888,
+        623,
+        2832,
+        3925,
+        630,
+        1808,
+        560,
+        923,
+        3744,
+        162
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9806,
+      "output_tokens": 188,
+      "seconds": 3.94,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 48,
+      "report_ids": [
+        277,
+        942,
+        1083,
+        581,
+        505,
+        1042,
+        317,
+        1054,
+        3806,
+        1101,
+        51,
+        3459
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9505,
+      "output_tokens": 139,
+      "seconds": 1.92,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 49,
+      "report_ids": [
+        2025,
+        3585,
+        2346,
+        432,
+        3895,
+        2266,
+        1359,
+        1027,
+        2110,
+        175,
+        189,
+        1933,
+        1938,
+        2882
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 10105,
+      "output_tokens": 246,
+      "seconds": 3.02,
+      "failed": false,
+      "unparsed": false
+    },
+    {
+      "index": 50,
+      "report_ids": [
+        396,
+        1052,
+        331,
+        556,
+        253,
+        506,
+        3290,
+        3991,
+        2650,
+        1624,
+        3660
+      ],
+      "n_key_points": 0,
+      "n_zero_points": 1,
+      "prompt_tokens": 9118,
+      "output_tokens": 141,
+      "seconds": 2.31,
+      "failed": false,
+      "unparsed": false
+    }
+  ],
+  "usage_estimate": {
+    "prompt_tokens": 482058,
+    "output_tokens": 8393,
+    "cost_usd": 0.053,
+    "note": "map 단계 호출의 토큰 추정치. reduce 단계는 포함하지 않는다."
+  },
+  "warnings": [],
+  "pruning": {
+    "question_en": "After 9/11, where did Enron tell employees traveling on business who were having difficulty getting home to seek information, and what support did it say was available for travel costs and extended stays? Also list all the bookings and weekend operating measures reported in the follow-up travel support update.",
+    "n_batches_total": 275,
+    "stop_reason": "no_gain",
+    "gains": [
+      180,
+      180
+    ],
+    "order_seconds": 2.1
+  }
+}
