@@ -6,15 +6,20 @@
   python run_questions.py                                  # 질문 문서의 모든 문항, 2층 (문항 수와 예상 비용은 --dry-run으로 확인)
   python run_questions.py --out results/20261124-1530_L2   # 중단된 실행을 이어서 (끝난 문항은 건너뛴다)
   python run_questions.py --pruning --only Q07             # 가지치기와 조기 멈춤을 넣은 방식으로 (pruning_search.py)
+  python run_questions.py --only Q07 --strip-citations --map-prompt prompts/global_search_map_system_prompt_mr.txt \
+      --out results/<시각>_L2_mr                           # 맵리듀스 작업 방식 (docs/mapreduce.md)
 
 결과는 results/<시각>_L<층>/ 에 남는다.
   answers.md        사람이 읽는 기록: 질문, 응답, 인용한 보고서
   summary.csv       문항별 한 줄 요약 (엑셀로 열 수 있다)
-  records/Q05.json  문항별 전체 기록: 실제로 보낸 프롬프트, 응답, 묶음별 보고서 번호, 점수가 붙은 핵심 문장
+  records/Q05.json  문항별 전체 기록: 실제로 보낸 프롬프트, 응답, 묶음별 보고서 번호, 점수가 붙은 핵심 문장,
+                    점수 0 문장, Reduce에 들어간 핵심 문장 수
   run.json          실행 조건과 합계
 
 보내는 프롬프트는 docs/questions_b_2001.md의 공통 지시문 + 유형별 지시문 + 질문이다.
 이 스크립트는 `graphrag query --method global`과 같은 api.global_search를 부른다.
+--strip-citations를 주면 같은 흐름을 mapreduce_search.py로 불러, Map에 보내는 묶음 글에서 엔티티·관계 인용을 지운다.
+--map-prompt는 Map 지시문 파일만 바꾼다(설정 global_search.map_prompt를 덮어쓴다).
 """
 from __future__ import annotations
 
@@ -164,12 +169,29 @@ def make_collector():
     return Collector()
 
 
+def reduce_input_size(key_points: list[dict], tokenizer, max_data_tokens: int) -> dict:
+    """점수순으로 정렬된 key_points 가운데 Reduce에 들어가는 앞부분의 문장 수와 토큰.
+
+    graphrag의 Reduce와 같은 규칙이다: 문장마다 "----Analyst n----", "Importance Score: s", 문장을 줄바꿈으로 이어
+    모델 토크나이저로 세고, 더하면 max_data_tokens를 넘는 문장에서 멈춘다. 동점은 묶음 순서라 정렬도 같다.
+    """
+    n_points = tokens = 0
+    for p in key_points:
+        n = len(tokenizer.encode(f"----Analyst {p['analyst']}----\nImportance Score: {p['score']}\n{p['answer']}"))
+        if tokens + n > max_data_tokens:
+            break
+        tokens += n
+        n_points += 1
+    return {"n_points": n_points, "tokens": tokens, "max_tokens": max_data_tokens,
+            "note": "key_points의 앞 n_points개가 Reduce에 들어간 문장이다 (graphrag와 같은 규칙과 토크나이저로 셌다)."}
+
+
 def build_record(q: dict, prompt: str, response, context, collector, seconds: float, started: str,
-                 settings: dict, usd_per_mtok: float) -> dict:
+                 settings: dict, usd_per_mtok: float, tokenizer=None, max_data_tokens: int | None = None) -> dict:
     if not isinstance(response, str):
         response = json.dumps(response, ensure_ascii=False)
 
-    batches, key_points = [], []
+    batches, key_points, zero_points = [], [], []
     n_failed = n_unparsed = 0
     for i, r in enumerate(collector.map_results):
         resp = r.response if isinstance(r.response, list) else []
@@ -178,7 +200,15 @@ def build_record(q: dict, prompt: str, response, context, collector, seconds: fl
             for p in resp
             if isinstance(p, dict) and isinstance(p.get("score"), (int, float)) and p["score"] > 0
         ]
+        # 점수 0인데 글이 있는 문장(예: "관련 정보가 없다"). graphrag는 빈 목록 {"points": []}과 해석하지 못한 응답을
+        # 글이 빈 점수 0 하나로 바꾸므로, 그런 묶음은 여기에도 핵심 문장에도 들지 않는다.
+        zeros = [
+            {"analyst": i + 1, "answer": p["answer"]}
+            for p in resp
+            if isinstance(p, dict) and p.get("score") == 0 and str(p.get("answer", "")).strip()
+        ]
         key_points.extend(pts)
+        zero_points.extend(zeros)
         # 호출이 예외로 실패하면 graphrag는 오류를 삼키고 점수 0으로 대체한다. 이때 출력 토큰이 0이다.
         failed = r.output_tokens == 0
         unparsed = (not failed) and resp == []
@@ -188,6 +218,7 @@ def build_record(q: dict, prompt: str, response, context, collector, seconds: fl
             "index": i + 1,
             "report_ids": batch_report_ids(collector.chunks[i]) if i < len(collector.chunks) else [],
             "n_key_points": len(pts),
+            "n_zero_points": len(zeros),
             "prompt_tokens": r.prompt_tokens,
             "output_tokens": r.output_tokens,
             "seconds": round(r.completion_time, 2),
@@ -228,9 +259,13 @@ def build_record(q: dict, prompt: str, response, context, collector, seconds: fl
             "n_batches": len(batches),
             "n_batches_failed": int(n_failed),
             "n_batches_unparsed": int(n_unparsed),
+            "n_batches_no_points": sum(b["n_key_points"] == 0 and b["n_zero_points"] == 0 and not b["failed"] for b in batches),
             "n_key_points": len(key_points),
+            "n_zero_points": len(zero_points),
         },
         "key_points": key_points,
+        "reduce_input": reduce_input_size(key_points, tokenizer, max_data_tokens) if tokenizer and max_data_tokens else None,
+        "zero_points": zero_points,
         "batches": batches,
         "usage_estimate": {
             "prompt_tokens": est_prompt,
@@ -260,6 +295,9 @@ def render_answers_md(run: dict, records: list[dict], rep_index: dict) -> str:
         f"- 설정: 층 {s['community_level']} · 동적 선택 {'켬' if s['dynamic'] else '끔'} · 응답 형식 {s['response_type']} · "
         f"{'질문만 전송' if s['plain'] else '공통 지시문 + 유형별 지시문 + 질문 전송'} · 모델 {s['model']}"
     )
+    if s.get("map_prompt") or s.get("strip_citations"):
+        L.append(f"- 맵리듀스 작업: Map 지시문 `{s.get('map_prompt') or '설정 그대로'}` · "
+                 f"묶음 글의 엔티티·관계 인용 {'지움' if s.get('strip_citations') else '그대로'} (docs/mapreduce.md)")
     L.append(f"- 진행: {t['done']} / {run['n_selected']}문항 기록 (응답 {t['answered']}, 답 없음 {t['no_data']})")
     L.append(
         f"- 추정 사용량: 입력 {t['est_prompt_tokens']:,} · 출력 {t['est_output_tokens']:,} 토큰 ≈ ${t['est_cost_usd']:.2f} "
@@ -330,14 +368,19 @@ def finalize(out_dir: Path, run: dict, rep_index: dict) -> dict:
 
 # ───────────────────────── graphrag 로딩과 실행 ─────────────────────────
 
-def load_graph(root: Path, data: Path | None):
-    """graphrag query 명령과 같은 방식으로 설정과 인덱스 표를 읽는다. (load_config는 작업 폴더를 root로 바꾼다.)"""
+def load_graph(root: Path, data: Path | None, map_prompt: str | None = None):
+    """graphrag query 명령과 같은 방식으로 설정과 인덱스 표를 읽는다. (load_config는 작업 폴더를 root로 바꾼다.)
+
+    map_prompt를 주면 설정의 global_search.map_prompt만 그 파일로 바꾼다. 다른 global_search 설정은 그대로다.
+    """
     from graphrag.config.load_config import load_config
     from graphrag.data_model.data_reader import DataReader
     from graphrag_storage import create_storage
     from graphrag_storage.tables.table_provider_factory import create_table_provider
 
     overrides = {"output_storage": {"base_dir": str(data)}} if data else {}
+    if map_prompt:
+        overrides["global_search"] = {"map_prompt": map_prompt}
     config = load_config(root_dir=root, cli_overrides=overrides)
     reader = DataReader(create_table_provider(config.table_provider, storage=create_storage(config.output_storage)))
     tables = {n: asyncio.run(getattr(reader, n)()) for n in ("entities", "communities", "community_reports")}
@@ -353,6 +396,13 @@ def model_info(config) -> dict:
         return {"model": "unknown", "call_args": {}}
 
 
+def load_tokenizer(config):
+    """graphrag가 Map 묶음과 Reduce 예산을 셀 때 쓰는 토크나이저(모델의 LiteLLM 토크나이저). 이 모델에서는 cl100k_base와 같다."""
+    from graphrag_llm.completion import create_completion
+
+    return create_completion(config.get_completion_model_config(config.global_search.completion_model_id)).tokenizer
+
+
 def count_reports(tables: dict, level: int) -> int:
     from graphrag.query.indexer_adapters import read_indexer_reports
 
@@ -366,6 +416,12 @@ async def run_all(args, config, tables, todo, common, out_dir: Path, settings: d
     if args.pruning:
         import pruning_search
         index = pruning_search.load_index(tables, args.level)
+    if args.strip_citations:  # 같은 흐름에서 Map에 보내는 묶음 글의 인용만 지운다
+        import mapreduce_search
+        search = mapreduce_search.global_search
+    else:
+        search = api.global_search
+    tokenizer = load_tokenizer(config)
 
     consecutive_errors = 0
     for n, q in enumerate(todo, 1):
@@ -380,7 +436,7 @@ async def run_all(args, config, tables, todo, common, out_dir: Path, settings: d
                                                                 q["question"], index, [collector])
                 context = {"reports": {"id": [i for c in collector.chunks for i in batch_report_ids(c)]}}
             else:
-                response, context = await api.global_search(
+                response, context = await search(
                     config=config,
                     entities=tables["entities"],
                     communities=tables["communities"],
@@ -403,7 +459,8 @@ async def run_all(args, config, tables, todo, common, out_dir: Path, settings: d
             continue
         consecutive_errors = 0
 
-        rec = build_record(q, prompt, response, context, collector, time.perf_counter() - t0, started, settings, args.usd_per_mtok)
+        rec = build_record(q, prompt, response, context, collector, time.perf_counter() - t0, started, settings, args.usd_per_mtok,
+                           tokenizer, config.global_search.data_max_tokens)
         if args.pruning:
             rec["pruning"] = pruning
         write_json(out_dir / "records" / f"{q['id']}.json", rec)
@@ -413,6 +470,8 @@ async def run_all(args, config, tables, todo, common, out_dir: Path, settings: d
         c, u = rec["context"], rec["usage_estimate"]
         print(f"        → {STATUS_KO[rec['status']]} | 보고서 {c['n_reports']:,}개 · 묶음 {c['n_batches']}개 · 핵심 문장 {c['n_key_points']}개"
               f" | {rec['seconds']:.0f}초 | 입력≈{u['prompt_tokens'] / 1e6:.2f}M 토큰 ≈ ${u['cost_usd']:.2f}(캐시 미반영)", flush=True)
+        print(f"          문장 없는 묶음 {c['n_batches_no_points']}개 · 점수 0 문장 {c['n_zero_points']}개 · "
+              f"Reduce 입력 {rec['reduce_input']['n_points']}문장", flush=True)
         for w in rec["warnings"]:
             print(f"        ⚠ {w}", flush=True)
 
@@ -429,6 +488,10 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--plain", action="store_true", help="지시문 없이 질문만 보낸다")
     ap.add_argument("--pruning", action="store_true",
                     help="가지치기와 조기 멈춤을 넣은 방식으로 실행한다 (pruning_search.py). --data, --dynamic과 함께 쓸 수 없다")
+    ap.add_argument("--map-prompt", help="Map 지시문 파일. --root 기준 경로 (예: prompts/global_search_map_system_prompt_mr.txt). "
+                                         "주지 않으면 settings.yaml의 것을 쓴다")
+    ap.add_argument("--strip-citations", action="store_true",
+                    help="Map에 보내는 묶음 글에서 엔티티·관계 인용 번호를 지운다 (mapreduce_search.py). 묶음 구성은 그대로다")
     ap.add_argument("--out", help="결과 폴더. 기본은 results/<시각>_L<층>. 기존 폴더를 주면 이어서 실행한다")
     ap.add_argument("--force", action="store_true", help="이미 끝난 문항도 다시 돌린다 (돈이 든다)")
     ap.add_argument("--dry-run", action="store_true", help="API를 부르지 않고 계획만 출력한다")
@@ -454,6 +517,8 @@ def main() -> None:
     if args.pruning and (data or args.dynamic):
         sys.exit("--pruning은 --data, --dynamic과 함께 쓸 수 없다.")
     questions_path = Path(args.questions).resolve()
+    if args.map_prompt and not (root / args.map_prompt).is_file():
+        sys.exit(f"Map 지시문 파일이 없다: {root / args.map_prompt} (--map-prompt는 --root 기준 경로다)")
 
     common, questions = parse_questions(questions_path)
     if not questions:
@@ -461,7 +526,7 @@ def main() -> None:
     selected = select_questions(questions, args.only)
 
     try:
-        config, tables = load_graph(root, data)
+        config, tables = load_graph(root, data, args.map_prompt)
     except Exception as e:  # noqa: BLE001
         sys.exit(f"graphrag 설정이나 인덱스를 읽지 못했다: {type(e).__name__}: {e}\n"
                  "enron/.env에 GRAPHRAG_API_KEY가 있는지, --root/--data 경로가 맞는지 확인한다.")
@@ -471,6 +536,7 @@ def main() -> None:
     settings = {
         "community_level": args.level, "dynamic": args.dynamic, "response_type": args.response_type, "plain": args.plain,
         "data_dir": str(data) if data else None, "model": mi["model"], "call_args": mi["call_args"],
+        "map_prompt": args.map_prompt, "strip_citations": args.strip_citations,  # 맵리듀스 작업. None·False면 작업 전과 같다
     }
     if args.pruning:
         import pruning_search
@@ -487,6 +553,8 @@ def main() -> None:
     if prev_run and not args.force:
         keys = ("community_level", "dynamic", "response_type", "plain", "data_dir", "pruning")
         diff = [k for k in keys if prev_run["settings"].get(k) != settings.get(k)]
+        # 맵리듀스 작업의 설정. 이 설정이 생기기 전의 폴더에는 값이 없으므로 기본값(작업 전과 같음)으로 본다
+        diff += [k for k, d in (("map_prompt", None), ("strip_citations", False)) if prev_run["settings"].get(k, d) != settings[k]]
         if diff:
             sys.exit(f"이 폴더의 이전 실행과 설정이 다르다 ({', '.join(diff)}). 새 --out 폴더를 쓰거나, 다시 돌릴 거면 --force.")
 
@@ -495,6 +563,8 @@ def main() -> None:
 
     print(f"질문 {len(selected)}개 선택 · 층 {args.level} · "
           f"{'질문만 전송' if args.plain else '지시문 포함'} · 모델 {mi['model']}")
+    if args.map_prompt or args.strip_citations:
+        print(f"맵리듀스 작업: Map 지시문 {args.map_prompt or '설정 그대로'} · 묶음 글의 인용 {'지움' if args.strip_citations else '그대로'}")
     if n_reports is not None:
         print(f"읽는 보고서 {n_reports:,}개 → 질문당 입력 약 {per_q_tokens / 1e6:.1f}M 토큰, 약 ${per_q_cost:.2f} (캐시 없는 단가 기준 추정)")
         print(f"이번에 돌릴 문항 {len(todo)}개 → 최대 약 ${per_q_cost * len(todo):.2f} (이미 끝난 문항 {len(selected) - len(todo)}개 제외. "

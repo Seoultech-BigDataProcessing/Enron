@@ -1,0 +1,4 @@
+﻿id,section,topic,status,seconds,n_reports,n_batches,n_batches_failed,n_key_points,n_cited_reports,cited_reports,est_prompt_tokens,est_output_tokens,est_cost_usd,response_chars
+Q03,상위 몇 개,캘리포니아 전력 환급 논의 금액,answered,51.8,4036,276,0,28,6,2401 1746 2459 382 79 1753,3428847,55517,0.3763,501
+Q12,전부 나열,DWR 장기계약 비용,answered,46.8,4036,276,0,2,2,1735 439,3428847,53302,0.3761,394
+Q24,추세,캘리포니아 도매전력 환급 절차,answered,87.8,4036,276,0,212,12,1873 2401 382 2403 2461 2529 2457 1798 1461 1409 237 2378,3428847,101592,0.3813,1557

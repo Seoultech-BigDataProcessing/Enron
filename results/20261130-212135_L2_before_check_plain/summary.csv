@@ -1,0 +1,2 @@
+﻿id,section,topic,status,seconds,n_reports,n_batches,n_batches_failed,n_key_points,n_cited_reports,cited_reports,est_prompt_tokens,est_output_tokens,est_cost_usd,response_chars
+Q42,추세 (포괄),캘리포니아 전력위기,answered,129.9,4036,276,0,1286,17,1684 1701 1732 210 1695 267 1697 1856 276 1879 3037 1648 2860 1632 2352 401 1400,3428847,256316,0.398,1765

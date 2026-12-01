@@ -1,0 +1,4 @@
+﻿id,section,topic,status,seconds,n_reports,n_batches,n_batches_failed,n_key_points,n_cited_reports,cited_reports,est_prompt_tokens,est_output_tokens,est_cost_usd,response_chars
+Q01,상위 몇 개,발전 프로젝트의 설비용량,answered,38.1,4036,276,0,51,1,734,2777924,10235,0.3011,363
+Q07,상위 몇 개,다볼 발전회사 지분,answered,37.5,4036,276,0,68,4,2696 418 2677 2636,2777924,14365,0.3016,336
+Q24,추세,캘리포니아 도매전력 환급 절차,answered,77.5,4036,276,0,470,6,1695 1220 1635 2456 1639 1787,2777924,102749,0.3111,461
