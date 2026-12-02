@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가지치기와 조기 멈춤: pruning-early-stop 브랜치에서 한 일</title>
+<style>
+:root{
+  --bg:#f6f6f3; --surface:#ffffff; --ink:#1c1f24; --muted:#59626e; --line:#d9dce1; --soft:#eef0f3;
+  --before:#6b7685; --after:#2563eb; --afterbg:#e6efff; --beforebg:#eef0f3;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#14171b; --surface:#1c2025; --ink:#e8eaed; --muted:#a3abb6; --line:#363c45; --soft:#262b32;
+    --before:#8e99a8; --after:#5b9bff; --afterbg:#1d2a45; --beforebg:#262b32;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+h2{font-size:26px;line-height:1.35;margin:0 0 10px}
+h3{font-size:20px;margin:30px 0 10px}
+section{margin:56px 0}
+p{margin:8px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:12px 0}
+code{font:14px Consolas,monospace;background:var(--soft);padding:1px 5px;border-radius:4px;word-break:break-all}
+ol.short{margin:10px 0 16px;padding-left:24px}ol.short li{margin:6px 0}
+.eq{font-size:18px;font-weight:700;background:var(--soft);border-radius:8px;padding:12px 16px;text-align:center;margin:12px 0}
+.btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 16px;border-radius:6px;font:inherit;font-size:16px;cursor:pointer}
+.btn:hover{background:var(--soft)}
+.btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--after);outline-offset:1px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+svg{max-width:100%;height:auto;display:block}
+svg text{fill:var(--ink);font-family:inherit}
+svg .m{fill:var(--muted)}
+.rtitle{font-weight:700;margin:0}
+.rsub{font-size:15px;margin:0 0 4px}
+.stopline{font-weight:700;font-size:19px;margin:6px 0 10px}
+.row25{display:grid;grid-template-columns:60px 500px 1fr;gap:10px;align-items:center;margin:3px 0}
+.row25 .rl{font-size:15px}
+.row25 .cells{display:grid;grid-template-columns:repeat(25,1fr);gap:2px}
+.row25 .rt{font-size:16px;font-variant-numeric:tabular-nums}
+.row25 .rt.stop{font-weight:700}
+.row25 .rt.dim{color:var(--muted)}
+.cell{aspect-ratio:1;border-radius:2px;border:1px solid var(--line);background:transparent}
+.cell.r0{background:color-mix(in srgb,var(--after) 22%,var(--surface));border-color:color-mix(in srgb,var(--after) 40%,var(--line))}
+.cell.rk{background:var(--after);border-color:var(--after)}
+@media (prefers-color-scheme:dark){.cell.r0,.legend i.r0{background:color-mix(in srgb,var(--after) 40%,var(--surface))}}
+.legend{font-size:15px;margin:10px 0 0}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin:0 4px 0 8px;border:1px solid var(--line)}
+.legend i:first-child{margin-left:0}
+.legend i.rk{background:var(--after);border-color:var(--after)}
+.legend i.r0{background:color-mix(in srgb,var(--after) 22%,var(--surface));border-color:color-mix(in srgb,var(--after) 40%,var(--line))}
+.bstrip{display:flex;gap:1px;margin:8px 0}
+.bstrip i{flex:1;height:26px;background:var(--soft);border-radius:1px}
+.bstrip i.k{background:var(--before)}
+.thin{border:0;border-top:1px solid var(--line);margin:16px 0 12px}
+.chip{display:inline-block;width:30px;height:28px;line-height:28px;border-radius:6px;color:#fff;font-weight:700;text-align:center;font-size:15px}
+.chip.A{background:#d97706}.chip.B{background:#15803d}.chip.C{background:#7c3aed}.chip.D{background:#be185d}
+.extag{display:inline-block;font-size:13px;font-weight:700;border:1px solid var(--muted);color:var(--muted);border-radius:5px;padding:0 7px;margin-left:6px}
+.mid{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:start;margin-top:8px}
+table.rk3{border-collapse:collapse;width:100%;font-size:16px}
+table.rk3 th{background:var(--soft);padding:8px 10px;text-align:center}
+table.rk3 td{padding:7px 10px;border-top:1px solid var(--line);text-align:center}
+table.rk3 td.b{font-weight:700}
+.order{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:10px 0;font-size:16px}
+.order .it{display:flex;align-items:center;gap:8px;background:var(--soft);border-radius:8px;padding:6px 12px}
+.order .ar{color:var(--muted);font-size:20px}
+.flow2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}
+.flow2 .card{padding:12px 14px;margin:0}
+footer{margin:40px 0 60px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:900px){
+  .row25{grid-template-columns:50px minmax(0,1fr)}
+  .row25 .rt{grid-column:2}
+  .flow2{grid-template-columns:1fr}
+  .mid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap" style="padding-top:36px">
+
+<section id="s1" style="margin-top:0">
+<h2>1. 가지치기: 읽는 순서를 정한다</h2>
+<p>GraphRAG는 질문이 들어오면 메일을 주제별로 요약한 보고서 4,036개를 모두 LLM에게 읽힌다. 이 작업은 질문과 관련 있는 보고서부터 읽도록 순서를 정한다.</p>
+
+<h3>1.1 순서를 정하는 과정</h3>
+<div class="card">
+  <svg id="figTop" viewBox="0 0 1000 330" role="img" aria-label="질문, 영어로 옮김, 임베딩 세 단계"></svg>
+  <hr class="thin">
+  <p class="rtitle">④ 보고서마다 질문과 얼마나 비슷한지 세 가지로 잰다</p>
+  <div class="mid">
+    <div>
+      <svg id="figMid" viewBox="0 0 560 270" role="img" aria-label="질문 임베딩을 보고서 A의 본문, 연결된 메일, 속한 사람·조직과 각각 비교한다"></svg>
+      <p class="rsub" style="font-size:16px">보고서 4,036개를 모두 재고, 세 기준마다 순위를 매긴다.</p>
+    </div>
+    <div>
+      <p class="rtitle" style="margin-bottom:6px">세 기준의 순위 <span class="extag">예시</span></p>
+      <table class="rk3" id="rkTbl"></table>
+    </div>
+  </div>
+  <hr class="thin">
+  <p class="rtitle">⑤ 세 순위를 합쳐 읽는 순서를 정한다 (RRF)</p>
+  <div class="order" id="orderRow"></div>
+  <p class="rsub" style="font-size:16px">A는 본문 1위지만, 세 기준 모두 앞에 있는 B가 먼저 읽힌다. 합치는 식은 1.2에 있다.</p>
+  <hr class="thin">
+  <p class="rtitle">결과 (Q07): 작업 전 답이 근거로 쓴 보고서 9개는 몇 번째 묶음에 있었나</p>
+  <p class="rsub">묶음 = LLM에게 한 번에 읽히는 보고서 약 15개. 질문마다 276묶음.</p>
+  <svg id="figBand" viewBox="0 0 1000 240" role="img" aria-label="작업 전에는 흩어져 있던 보고서가 작업 후에는 맨 앞 두 묶음에 모인다"></svg>
+</div>
+
+<h3>1.2 RRF란</h3>
+<p>여러 순위를 하나로 합치는 방법이다(Reciprocal Rank Fusion). 순위마다 1/(60 + 순위)를 구해 더하고, 값이 큰 보고서부터 읽는다. 60은 RRF에서 흔히 쓰는 값이다.</p>
+<div class="eq">값 = 1/(60 + 본문 순위) + 1/(60 + 메일 순위) + 1/(60 + 사람·조직 순위)</div>
+<p>세 순위가 모두 앞일수록 값이 크다. 위 예시에서 B(2위·1위·1위)가 A(1위·2위·3위)보다 앞선다.</p>
+</section>
+
+<section id="s2">
+<h2>2. 조기 멈춤: 충분히 읽었으면 멈춘다</h2>
+<p>정한 순서대로 25묶음씩 읽다가, 더 읽어도 답에 쓸 내용이 거의 늘지 않으면 멈춘다.</p>
+<ol class="short">
+<li>25묶음을 한 번에 읽는다(한 차례).</li>
+<li>LLM은 묶음마다 답 후보 문장을 점수(0~100)와 함께 낸다. 점수가 높은 후보부터 12,000토큰까지만 마지막 답에 쓰인다. 그 후보들의 점수 합을 G라고 한다. 점수가 높지만 긴 후보가 들어와 짧은 후보 여러 개를 한도 밖으로 밀어내면 G가 줄 수도 있다.</li>
+<li>차례마다 늘어난 양(지금 G − 직전 차례 G)을 본다. 늘어난 양이 지금 G의 1% 이하이면 멈춘다. G가 그대로이거나 줄어도 멈춘다. 답 후보가 하나도 없으면 두 차례 뒤에 멈춘다.</li>
+</ol>
+
+<h3>실제 기록</h3>
+<div class="tabs" id="simTabs"></div>
+<div class="card">
+  <p class="stopline" id="simStop"></p>
+  <div id="smGrid"></div>
+  <p class="legend"><i class="rk"></i>답 후보가 나온 묶음<i class="r0"></i>읽었지만 답 후보 없음<i></i>읽지 않음 · 괄호 안 % = 늘어난 양 ÷ 지금 G</p>
+  <hr style="border:0;border-top:1px solid var(--line);margin:18px 0 12px">
+  <p class="rtitle">같은 질문을 작업 전 순서로 읽으면</p>
+  <div class="bstrip" id="bfStrip"></div>
+  <p id="bfTxt" style="margin:4px 0 0"></p>
+</div>
+</section>
+
+<section id="s3">
+<h2>3. 작업 전과 작업 후</h2>
+<p>회색 = 같음, 파랑 = 바뀜, 파랑 점선 = 새로 더함. map 칸은 묶음 하나가 한 칸이고 칠한 칸이 읽은 묶음이다(작업 후는 Q07).</p>
+<div class="flow2">
+  <div class="card"><svg id="flowBefore" viewBox="0 0 500 860" role="img" aria-label="작업 전 과정"></svg></div>
+  <div class="card"><svg id="flowAfter" viewBox="0 0 500 860" role="img" aria-label="작업 후 과정"></svg></div>
+</div>
+<p style="margin-top:16px">결과: 질문 45개에서 LLM이 읽은 묶음 12,420개 → 4,075개(33%). 응답이 달라진 정도와 한계는 <a href="pruning_result.html">pruning_result.html</a>에 있다.</p>
+</section>
+
+<footer>코드와 문서: <code>pruning_search.py</code>(작업 후 검색), <code>pruning_method.py</code>(순서 계산, <code>Graph.scores</code>), <code>run_questions.py --pruning</code>(실행), <code>docs/pruning_method.md</code>(규칙과 값을 고른 근거), <code>docs/pruning_result.html</code>(결과)</footer>
+</div>
+
+<script>
+const D = {"Q07":{"before":{"n_batches":276,"key_points_per_batch":[1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"after":{"n_batches_total":275,"key_points_per_batch":[2,1,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"rounds":[{"round":1,"batches_read":25,"G":435,"increase":435,"increase_pct_of_G":100.0},{"round":2,"batches_read":50,"G":535,"increase":100,"increase_pct_of_G":18.69},{"round":3,"batches_read":75,"G":535,"increase":0,"increase_pct_of_G":0.0}],"stop_reason":"no_gain"},"reports_cited_by_before_answer":[{"title":"Enron–Dabhol Project and Maharashtra Payment Dispute","batch_before":3,"batch_after":2},{"title":"Enron, Dabhol, and India’s Power-Sector Dispute","batch_before":12,"batch_after":2},{"title":"Dabhol Power Project: Enron, DPC, and MSEB","batch_before":131,"batch_after":1},{"title":"Dabhol Power Company, Enron, and the MSEB Dispute","batch_before":68,"batch_after":1},{"title":"Enron, Dabhol, and India’s Power-Sector Dispute","batch_before":1,"batch_after":1},{"title":"Enron, Dabhol Power Co. and the MSEB Dispute","batch_before":113,"batch_after":2},{"title":"Maharashtra Government and Dabhol Power Dispute","batch_before":164,"batch_after":1},{"title":"Dabhol Power Dispute and Indian Government","batch_before":120,"batch_after":1},{"title":"Dabhol Power Company, Enron, and the Maharashtra Dispute","batch_before":142,"batch_after":2}]},"Q24":{"before":{"n_batches":276,"key_points_per_batch":[0,1,2,1,1,0,2,0,0,0,1,0,0,0,0,3,0,1,0,0,0,4,1,0,0,2,0,0,0,0,0,0,2,0,0,0,0,0,1,0,3,1,0,2,2,0,0,0,1,0,0,0,5,4,1,0,0,0,0,0,0,0,0,0,0,2,2,0,0,1,0,3,1,1,1,0,0,0,0,0,1,0,0,1,0,1,1,0,0,0,4,0,0,0,0,0,0,0,0,4,0,0,0,1,0,1,0,2,0,1,4,1,0,2,0,0,0,1,0,0,0,0,0,2,0,0,3,0,0,0,0,1,0,2,3,0,0,1,2,0,0,4,2,0,0,5,1,3,0,0,1,0,0,0,0,1,4,2,4,0,5,1,1,0,0,0,0,0,1,4,3,0,0,4,1,0,5,0,2,0,2,1,1,0,0,1,1,0,0,0,1,0,1,0,1,0,0,0,0,2,4,0,0,1,0,0,0,0,3,0,0,4,3,1,0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,0,3,0,0,0,0,0,4,1,0,0,0,0,2,0,1,1,0,0,0,0,0,0,1,3,1,0,0,4,1,3,3,2,0,0,1,0,0,0,1,4,0,0,0,0,0]},"after":{"n_batches_total":276,"key_points_per_batch":[5,4,2,4,5,3,4,2,5,2,4,3,1,0,4,2,1,2,1,0,0,0,0,0,2,2,1,3,1,1,2,2,2,0,0,0,4,1,0,0,1,0,2,0,2,1,0,3,0,0,1,0,1,0,1,1,3,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,3,0,1,0,0,0,0,3,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0],"rounds":[{"round":1,"batches_read":25,"G":3757,"increase":3757,"increase_pct_of_G":100.0},{"round":2,"batches_read":50,"G":4482,"increase":725,"increase_pct_of_G":16.18},{"round":3,"batches_read":75,"G":4617,"increase":135,"increase_pct_of_G":2.92},{"round":4,"batches_read":100,"G":4657,"increase":40,"increase_pct_of_G":0.86}],"stop_reason":"no_gain"},"reports_cited_by_before_answer":[]},"Q05":{"before":{"n_batches":276,"key_points_per_batch":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"after":{"n_batches_total":275,"key_points_per_batch":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"rounds":[{"round":1,"batches_read":25,"G":0,"increase":0,"increase_pct_of_G":null},{"round":2,"batches_read":50,"G":0,"increase":0,"increase_pct_of_G":null}],"stop_reason":"no_key_points"},"reports_cited_by_before_answer":[]},"Q41":{"before":{"n_batches":276,"key_points_per_batch":[5,3,6,5,5,6,4,4,5,5,5,5,5,4,5,5,6,4,4,4,3,5,5,5,5,5,5,5,5,3,5,4,6,4,5,4,3,5,4,5,4,5,5,5,6,4,4,3,5,5,4,4,5,4,5,4,5,4,4,5,3,4,4,5,5,5,5,5,4,6,5,5,5,5,5,4,5,6,5,5,5,5,5,5,5,4,5,3,4,5,5,5,4,5,5,4,4,3,6,5,5,5,5,5,4,4,5,5,4,5,5,5,4,4,5,4,5,3,3,5,5,3,4,6,4,4,5,5,5,5,5,4,4,5,5,5,5,4,3,4,4,5,5,5,5,6,5,5,4,5,4,4,5,5,5,5,5,4,3,3,5,5,5,5,4,4,5,4,5,5,5,5,5,3,5,3,4,4,4,5,4,4,5,2,5,4,4,4,5,5,5,5,5,6,5,4,5,5,5,4,4,5,5,5,5,5,5,1,5,5,4,5,4,5,4,3,5,5,5,5,4,5,5,5,4,5,4,5,5,6,5,4,5,5,4,5,5,5,4,3,5,5,5,5,4,5,5,5,5,5,5,4,5,5,3,5,5,5,4,5,5,3,5,5,5,4,5,6,5,5,5,4,5,6,4,0]},"after":{"n_batches_total":275,"key_points_per_batch":[5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,5,5,5,6,5,5,5,5,5,4,5,4,5,5,5,4,5,5,5,4,5,6,5,5,5,5,5,5,5,6,5,5,6,6,5,5,5,3,6,5,5,5,5,4,4,4,5,5,5,6,5,5,5,5,6,4,5,6,4,6,5,4,5,5,4,5,5,5,5,5,5,5,5,6,6,5,5,5,5,5,5,5,5,5,4,5,6,6,4,5,5,6,5,5,4,4,5,5,4,5,5,5,6,5,4,5,4,5,5,4,3,4,4,5,5,4,5,6,5,5,5,4,5,4,5,5,5,4,5,5,5,3,5,6,3,5,5,5,5,4,5,5,5,5,3,5,5,4,3,3,0,0,1,3,5,1,4,3,2,5,3,5,4,4,4,5,2,5,5,4,4,3,3,4,3,4,1,3,3,2,2,3,5,4,1,1,4,0,3,0,3,3,4,0,4,4,0,0,2,3,0,3,2,0,0,0,0,0,0,0,5,1,0,3,0,2,0,1,0,2,0,3,0,5,0,3,1,4,2,0,2,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"rounds":[{"round":1,"batches_read":25,"G":5416,"increase":5416,"increase_pct_of_G":100.0},{"round":2,"batches_read":50,"G":5473,"increase":57,"increase_pct_of_G":1.04},{"round":3,"batches_read":75,"G":5626,"increase":153,"increase_pct_of_G":2.72},{"round":4,"batches_read":100,"G":5787,"increase":161,"increase_pct_of_G":2.78},{"round":5,"batches_read":125,"G":5943,"increase":156,"increase_pct_of_G":2.62},{"round":6,"batches_read":150,"G":6180,"increase":237,"increase_pct_of_G":3.83},{"round":7,"batches_read":175,"G":6640,"increase":460,"increase_pct_of_G":6.93},{"round":8,"batches_read":200,"G":6990,"increase":350,"increase_pct_of_G":5.01},{"round":9,"batches_read":225,"G":7320,"increase":330,"increase_pct_of_G":4.51},{"round":10,"batches_read":250,"G":7545,"increase":225,"increase_pct_of_G":2.98},{"round":11,"batches_read":275,"G":7550,"increase":5,"increase_pct_of_G":0.07}],"stop_reason":"no_gain"},"reports_cited_by_before_answer":[]}};
+const $ = s => document.querySelector(s);
+const fmt = n => n.toLocaleString('en-US');
+const H = new URLSearchParams(location.hash.slice(1));
+
+/* ---------- 1.1 process figure ---------- */
+const CH={A:'#d97706',B:'#15803d',C:'#7c3aed',D:'#be185d'};
+(function(){
+  const t=(x,y,s,o='')=>`<text x="${x}" y="${y}" font-size="14.5" ${o}>${s}</text>`;
+  const cols=[0,360,720], W=280;
+  const titles=['① 질문','② 영어로 옮긴다','③ 임베딩한다'];
+  let s=`<defs><marker id="apr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="var(--muted)"/></marker></defs>`;
+  cols.forEach((x,i)=>{
+    s+=t(x,24,titles[i],'font-weight="700" font-size="16"')+`<rect x="${x}" y="40" width="${W}" height="190" rx="8" fill="var(--soft)"/>`;
+    if(i<2) s+=`<path d="M${x+W+8},135 L${cols[i+1]-8},135" stroke="var(--muted)" stroke-width="2" fill="none" marker-end="url(#apr)"/>`;
+  });
+  ['다볼 발전회사 지분 구조에서','가장 큰 주주 두 곳은?'].forEach((l,j)=>s+=t(16,120+j*26,l,'font-size="15.5"'));
+  s+=t(0,256,'Q07 (줄임)');
+  ['…Dabol Power Company …','which two shareholders …?'].forEach((l,j)=>s+=t(376,120+j*26,l,'font-size="15.5"'));
+  s+=t(360,256,'보고서가 영어라서');
+  for(let i=0;i<40;i++){const v=(Math.sin(i*1.7)+Math.sin(i*0.53+1)+2.1)/4.2,h=20+v*130;s+=`<rect x="${736+i*6.4}" y="${222-h}" width="4.6" height="${h}" rx="1" fill="var(--after)"/>`;}
+  s+=t(720,256,'글을 숫자 목록으로 바꾼다.')+t(720,276,'뜻이 비슷하면 숫자도 비슷하다');
+  s+=`<path d="M860,288 L860,322" stroke="var(--muted)" stroke-width="2" fill="none" marker-end="url(#apr)"/>`;
+  $('#figTop').innerHTML=s;
+
+  // middle
+  const tm=(x,y,s,o='')=>`<text x="${x}" y="${y}" font-size="15" ${o}>${s}</text>`;
+  let m=`<defs><marker id="apr2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="var(--muted)"/></marker></defs>`;
+  m+=`<rect x="0" y="95" width="130" height="80" rx="8" fill="var(--afterbg)" stroke="var(--after)" stroke-width="1.6"/>`+tm(65,130,'질문','text-anchor="middle" font-weight="700"')+tm(65,152,'(임베딩)','text-anchor="middle"');
+  m+=`<rect x="250" y="6" width="310" height="258" rx="10" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.6"/>`;
+  m+=`<rect x="266" y="16" width="30" height="28" rx="6" fill="${CH.A}"/><text x="281" y="36" font-size="15" font-weight="700" text-anchor="middle" style="fill:#fff">A</text>`+tm(304,36,'보고서 A','font-weight="700"');
+  [['본문 (요약 글)',''],['연결된 메일 →','가장 비슷한 하나'],['속한 사람·조직 등 →','가장 비슷한 하나']].forEach((r,j)=>{
+    const y=58+j*68, cy=y+30;
+    m+=`<rect x="266" y="${y}" width="278" height="60" rx="8" fill="var(--soft)"/>`;
+    if(r[1]){m+=tm(280,y+25,r[0])+tm(280,y+46,r[1]);} else m+=tm(280,y+36,r[0]);
+    m+=`<path d="M132,135 L${262},${cy}" stroke="var(--muted)" stroke-width="1.6" fill="none" marker-end="url(#apr2)"/>`;
+  });
+  m+=tm(146,92,'각각 비교','class="m" font-weight="700"');
+  $('#figMid').innerHTML=m;
+
+  const rk={A:[1,2,3],B:[2,1,1],C:[3,4,2],D:[4,3,4]};
+  let h='<tr><th>보고서</th><th>본문</th><th>메일</th><th>사람·조직</th></tr>';
+  Object.keys(rk).forEach(k=>{h+=`<tr><td><span class="chip ${k}">${k}</span></td>`+rk[k].map(v=>`<td class="${v===1?'b':''}">${v}위</td>`).join('')+'</tr>';});
+  $('#rkTbl').innerHTML=h;
+
+  const ord=Object.keys(rk).map(k=>({k,v:rk[k].reduce((a,r)=>a+1/(60+r),0)})).sort((a,b)=>b.v-a.v);
+  $('#orderRow').innerHTML=ord.map((o,i)=>`${i?'<span class="ar">→</span>':''}<span class="it"><b>${i+1}번째</b><span class="chip ${o.k}">${o.k}</span>(${o.v.toFixed(4)})</span>`).join('');
+})();
+
+/* ---------- 1.1 result band ---------- */
+(function(){
+  const cited=D.Q07.reports_cited_by_before_answer, X0=90, W=710, u=W/276;
+  const x=b=>X0+(b-0.5)*u;
+  let s='';
+  [['작업 전','batch_before','var(--before)',30,'흩어져 있다'],['작업 후','batch_after','var(--after)',126,'모두 맨 앞 두 묶음']].forEach(r=>{
+    const y=r[3],h=80;
+    s+=`<text x="0" y="${y+h/2+6}" font-size="16" font-weight="700">${r[0]}</text><rect x="${X0}" y="${y}" width="${W}" height="${h}" fill="var(--soft)" stroke="var(--line)"/>`;
+    [1,100,200,276].forEach(k=>s+=`<line x1="${x(k)}" x2="${x(k)}" y1="${y}" y2="${y+h}" stroke="var(--line)"/>`);
+    const cnt={};
+    cited.forEach(c=>{const b=c[r[1]],k=cnt[b]=(cnt[b]||0)+1;
+      s+=`<circle cx="${x(b)+(r[1]==='batch_after'?(b===1?-6:b===2?6:0):(b===1?-4:b===3?4:0))}" cy="${r[1]==='batch_before'?y+h/2:y+h-10-(k-1)*14}" r="6" fill="${r[2]}" stroke="var(--surface)" stroke-width="1.5"><title>${b}번째 묶음</title></circle>`;});
+    s+=`<text x="${X0+W+14}" y="${y+h/2+6}" font-size="16" font-weight="700">${r[4]}</text>`;
+  });
+  [1,100,200,276].forEach(k=>s+=`<text x="${x(k)}" y="228" font-size="14" text-anchor="${k===1?'start':k===276?'end':'middle'}" class="m">${k}</text>`);
+  $('#figBand').innerHTML=s;
+})();
+
+/* ---------- 2 records ---------- */
+const LAB={Q07:'Q07 · 특정 질문',Q24:'Q24 · 특정 질문',Q05:'Q05 · 답 없음',Q41:'Q41 · 포괄 질문'};
+let sq = D[H.get('q')] ? H.get('q') : 'Q07';
+const pct=x=>x===0?'0':(x<1||Math.abs(x-1)<0.1)?x.toFixed(2):x.toFixed(1);
+function sim(){
+  const d=D[sq], a=d.after, rounds=a.rounds, tot=a.n_batches_total, read=rounds[rounds.length-1].batches_read, kp=a.key_points_per_batch;
+  $('#simTabs').innerHTML=Object.keys(LAB).map(k=>`<button class="btn" data-q="${k}" aria-pressed="${k===sq}">${LAB[k]}</button>`).join('');
+  document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{sq=b.dataset.q;H.set('q',sq);history.replaceState(null,'','#'+H);sim()});
+  const none=sq==='Q05', all=read>=tot;
+  $('#simStop').textContent= all?`${read} / ${tot}묶음, 끝까지 읽음: 이 방법이 줄이지 못한 경우`:`${read} / ${tot}묶음에서 멈춤${none?' (답 후보 없음)':''}`;
+  let g='';
+  for(let r=0;r<Math.ceil(tot/25);r++){
+    let c='';
+    for(let i=r*25;i<Math.min(tot,r*25+25);i++){
+      if(i>=read) c+=`<div class="cell" title="${i+1}번째 묶음: 읽지 않음"></div>`;
+      else if(kp[i]===0) c+=`<div class="cell r0" title="${i+1}번째 묶음: 답 후보 0개"></div>`;
+      else c+=`<div class="cell rk" title="${i+1}번째 묶음: 답 후보 ${kp[i]}개"></div>`;
+    }
+    let txt='',cls='rt';
+    if(r<rounds.length){
+      const R=rounds[r], last=r===rounds.length-1;
+      if(R.G===0){ txt=last?'G 0 → 멈춤 (답 후보 없음)':'G 0'; if(last)cls+=' stop'; }
+      else if(r===0) txt=`G ${fmt(R.G)}`;
+      else{
+        txt=`G ${fmt(R.G)} · +${fmt(R.increase)} (${pct(R.increase_pct_of_G)}%) → ${last?'멈춤':'계속'}`;
+        if(last){cls+=' stop'; if(all)txt+=' (남은 묶음 없음)';}
+      }
+    } else if(r===rounds.length && !all){ txt=`여기부터 읽지 않음 (${tot-read}묶음)`; cls+=' dim'; }
+    g+=`<div class="row25"><span class="rl">${r<rounds.length?(r+1)+'차례':''}</span><div class="cells">${c}</div><span class="${cls}">${txt}</span></div>`;
+  }
+  $('#smGrid').innerHTML=g;
+  const b=d.before.key_points_per_batch, nz=b.map((x,i)=>x?i+1:0).filter(Boolean);
+  $('#bfStrip').innerHTML=b.map((x,i)=>`<i class="${x?'k':''}" title="${i+1}번째 묶음: 답 후보 ${x}개"></i>`).join('');
+  $('#bfTxt').textContent=!nz.length?'작업 전에도 답 후보가 없었다.'
+    :nz.length>=0.9*b.length?`${b.length}묶음 가운데 ${nz.length}묶음에서 답 후보가 나왔다. 이런 질문은 순서를 바꿔도 줄이기 어렵다.`
+    :`답 후보가 나온 묶음 ${nz.length}개가 ${nz[0]}~${nz[nz.length-1]}번째에 흩어져 있다. 작업 전 순서는 질문과 상관없이 늘 같아서, 앞부분만 읽고 멈출 수 없다.`;
+}
+sim();
+
+/* ---------- 3 flow ---------- */
+(function(){
+  const X=20, W=420, CX=230;
+  const box=(y,h,kind,title,subs=[],tag='')=>{
+    const st=kind==='same'?'fill="var(--beforebg)" stroke="var(--before)"':`fill="var(--afterbg)" stroke="var(--after)"${kind==='new'?' stroke-dasharray="6 4"':''}`;
+    let s=`<rect x="${X}" y="${y}" width="${W}" height="${h}" rx="8" ${st} stroke-width="1.6"/>`, tx=X+14;
+    if(tag){const tw=tag==='새'?26:40;
+      s+=`<rect x="${X+12}" y="${y+10}" width="${tw}" height="19" rx="4" fill="${tag==='새'?'var(--after)':'var(--surface)'}" stroke="var(--after)"/><text x="${X+12+tw/2}" y="${y+24}" font-size="12" font-weight="700" text-anchor="middle" style="fill:${tag==='새'?'#fff':'var(--after)'}">${tag}</text>`;
+      tx+=tw+6;}
+    s+=`<text x="${tx}" y="${y+25}" font-size="15" font-weight="700">${title}</text>`;
+    subs.forEach((t,i)=>{s+=`<text x="${X+14}" y="${y+46+i*17}" font-size="12.5" class="m">${t}</text>`;});
+    return s;};
+  const arr=(id,y1,y2)=>`<path d="M${CX},${y1} L${CX},${y2-3}" stroke="var(--muted)" stroke-width="1.6" fill="none" marker-end="url(#${id})"/>`;
+  const mk=id=>`<defs><marker id="${id}" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="var(--muted)"/></marker></defs>`;
+  const cells=(n,read,color)=>{let s='';for(let i=0;i<n;i++){const c=i%25,r=Math.floor(i/25),on=i<read;
+    s+=`<rect x="${245+c*7.4}" y="${430+r*7.4}" width="6" height="6" rx="1" fill="${on?color:'var(--surface)'}" stroke="${on?'none':'var(--line)'}" stroke-width="0.7"/>`;}return s;};
+  const head=(t,c)=>`<text x="${X}" y="22" font-size="16" font-weight="700" style="fill:${c}">${t}</text>`;
+  const tail=id=>arr(id,716,746)+box(746,36,'same','LLM이 답을 쓴다 (reduce)')+arr(id,782,812)+box(812,36,'same','응답');
+  const reduceIn=box(660,56,'same','점수 높은 답 후보를 고른다',['12,000토큰까지']);
+
+  let b=mk('mkB')+head('작업 전: graphrag global search 그대로','var(--before)');
+  b+=box(40,40,'same','질문')+arr('mkB',80,160);
+  b+=box(160,70,'same','보고서 4,036개를 섞는다',['질문과 상관없이 늘 같은 순서'])+arr('mkB',230,310);
+  b+=box(310,50,'same','12,000토큰씩 276묶음으로 나눈다')+arr('mkB',360,390);
+  b+=box(390,130,'same','LLM이 묶음을 읽는다 (map)',['276묶음 모두','25개씩 동시에'])+cells(276,276,'var(--before)');
+  b+=arr('mkB',520,660)+`<text x="244" y="588" font-size="13" class="m">멈추는 단계가 없다</text><text x="244" y="606" font-size="12.5" class="m">(모두 읽은 뒤에 넘어간다)</text>`;
+  b+=reduceIn+tail('mkB');
+  $('#flowBefore').innerHTML=b;
+
+  let a=mk('mkA')+head('작업 후: 이 브랜치','var(--after)');
+  a+=box(40,40,'same','질문')+arr('mkA',80,110);
+  a+=box(110,44,'new','영어로 옮긴다',[],'새')+`<text x="300" y="139" font-size="12.5" class="m">LLM 호출 1번</text>`+arr('mkA',154,172);
+  a+=box(172,44,'new','질문을 임베딩한다',[],'새')+`<text x="300" y="201" font-size="12.5" class="m">임베딩 호출 1번</text>`+arr('mkA',216,234);
+  a+=box(234,46,'new','세 순위를 RRF로 합쳐 순서를 정한다',[],'새')+arr('mkA',280,310);
+  a+=box(310,50,'chg','그 순서대로 12,000토큰씩 묶는다',[],'바뀜')+`<text x="34" y="352" font-size="12.5" class="m">섞지 않는다. 묶는 방법은 같다</text>`+arr('mkA',360,390);
+  a+=box(390,130,'chg','LLM이 25묶음씩 읽는다 (map)',['Q07: 3차례, 75 / 275묶음'],'바뀜')+cells(275,75,'var(--after)');
+  a+=arr('mkA',520,550);
+  a+=box(550,80,'new','G가 1% 넘게 늘었나?',['G = 고를 답 후보의 점수 합','(답 후보가 없으면 두 차례 뒤에 멈춘다)'],'새');
+  a+=`<path d="M440,590 L476,590 L476,455 L443,455" stroke="var(--after)" stroke-width="1.8" fill="none" marker-end="url(#mkA)"/><text transform="translate(492,522) rotate(-90)" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--after)">예: 다음 차례</text>`;
+  a+=arr('mkA',630,660)+`<text x="242" y="650" font-size="12.5" font-weight="700" style="fill:var(--after)">아니오: 멈춘다</text>`;
+  a+=reduceIn+tail('mkA');
+  $('#flowAfter').innerHTML=a;
+})();
+
+</script>
+</body>
+</html>
